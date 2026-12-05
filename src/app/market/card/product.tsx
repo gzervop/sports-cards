@@ -66,7 +66,7 @@ function Product({ index, variant }: { index: MarketSetIndex; variant: Variant }
     <>
       <Breadcrumbs
         items={[
-          { href: "/market", label: "Marketplace" },
+          { href: "/", label: "Marketplace" },
           { href: `/sets/${set.slug}`, label: set.name },
           { href: `/sets/${set.slug}/${subset.slug}`, label: subset.name },
           { label: card.n ? `#${card.n}` : card.p },

@@ -39,7 +39,7 @@ export function CartView() {
       <>
         <h1 className="mb-4 text-2xl font-semibold tracking-tight">Shopping cart</h1>
         <p className="text-sm">
-          Your cart is empty. <Link href="/market" className="link">Browse the marketplace</Link>.
+          Your cart is empty. <Link href="/" className="link">Browse the marketplace</Link>.
         </p>
       </>
     );
