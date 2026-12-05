@@ -14,11 +14,11 @@ export const metadata: Metadata = {
   description: "Checklists for sports card sets: every subset, insert, autograph and parallel with print runs.",
 };
 
-/** Main navigation. Add the rarities & parallels guide here when its page lands. */
+/** Main navigation. */
 const NAV = [
   { href: "/", label: "Marketplace" },
   { href: "/sets", label: "Sets" },
-  // { href: "/rarities", label: "Rarities" },
+  { href: "/rarities", label: "Rarity guide" },
   { href: "/market/sell", label: "Sell" },
 ];
 
