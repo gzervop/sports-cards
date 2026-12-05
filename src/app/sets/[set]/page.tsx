@@ -1,18 +1,18 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { Suspense } from "react";
-import { Badge, Breadcrumbs, Loading, Table, Td } from "@/components/ui";
-import { getSet, printRunLabel, SUBSET_TYPE_LABELS, SUBSET_TYPE_ORDER } from "@/lib/catalog";
+import { Badge, Breadcrumbs, Table, Td } from "@/components/ui";
+import { getSet, listSets, printRunLabel, SUBSET_TYPE_LABELS, SUBSET_TYPE_ORDER } from "@/lib/catalog";
 
-export default function SetPage({ params }: PageProps<"/sets/[set]">) {
-  return (
-    <Suspense fallback={<Loading />}>
-      <SetView params={params} />
-    </Suspense>
-  );
+export async function generateStaticParams() {
+  return (await listSets()).map((s) => ({ set: s.slug }));
 }
 
-async function SetView({ params }: { params: PageProps<"/sets/[set]">["params"] }) {
+export async function generateMetadata({ params }: PageProps<"/sets/[set]">) {
+  const set = await getSet((await params).set);
+  return { title: set?.name };
+}
+
+export default async function SetPage({ params }: PageProps<"/sets/[set]">) {
   const { set: slug } = await params;
   const set = await getSet(slug);
   if (!set) notFound();

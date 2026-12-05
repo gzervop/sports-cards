@@ -1,19 +1,23 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { Suspense } from "react";
 import { ParallelsTable } from "@/components/parallels-table";
-import { Badge, Breadcrumbs, Loading } from "@/components/ui";
-import { getCard, printRunLabel, SUBSET_TYPE_LABELS } from "@/lib/catalog";
+import { Badge, Breadcrumbs } from "@/components/ui";
+import { IS_STATIC_EXPORT } from "@/lib/env";
+import { allCardIds, getCard, printRunLabel, SUBSET_TYPE_LABELS } from "@/lib/catalog";
 
-export default function CardPage({ params }: PageProps<"/cards/[id]">) {
-  return (
-    <Suspense fallback={<Loading />}>
-      <CardView params={params} />
-    </Suspense>
-  );
+export async function generateStaticParams() {
+  const ids = await allCardIds();
+  // The static site skips card pages (see src/lib/env.ts), but `output: "export"` needs at least
+  // one generated path per dynamic route, so it gets a single sample page.
+  return (IS_STATIC_EXPORT ? ids.slice(0, 1) : ids).map((id) => ({ id }));
 }
 
-async function CardView({ params }: { params: PageProps<"/cards/[id]">["params"] }) {
+export async function generateMetadata({ params }: PageProps<"/cards/[id]">) {
+  const card = await getCard(Number((await params).id));
+  return { title: card && `${card.cardNumber ? `#${card.cardNumber} ` : ""}${card.playerLabel} · ${card.setName}` };
+}
+
+export default async function CardPage({ params }: PageProps<"/cards/[id]">) {
   const { id } = await params;
   const cardId = Number(id);
   if (!Number.isInteger(cardId) || cardId <= 0) notFound();

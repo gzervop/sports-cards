@@ -1,0 +1,9 @@
+/**
+ * True when building the static GitHub Pages site. Card pages are skipped there to keep the site
+ * small (one page per card would be ~14k pages); card links point at the row in the subset page.
+ */
+export const IS_STATIC_EXPORT = process.env.STATIC_EXPORT === "1";
+
+export function cardHref(c: { id: number; setSlug: string; subsetSlug: string }) {
+  return IS_STATIC_EXPORT ? `/sets/${c.setSlug}/${c.subsetSlug}#card-${c.id}` : `/cards/${c.id}`;
+}

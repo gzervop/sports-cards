@@ -9,7 +9,7 @@ Connect, ratings, disputes). See the project plan for the full roadmap.
 
 ## Stack
 
-- Next.js 16 (App Router, TypeScript, Cache Components) + Tailwind CSS
+- Next.js 16 (App Router, TypeScript) + Tailwind CSS
 - PostgreSQL 16 with Drizzle ORM (`src/db/schema.ts`, migrations in `drizzle/`)
 - Python importer for official manufacturer checklists (`tools/importer/`)
 
@@ -24,8 +24,23 @@ npm run db:seed               # load every set in data/sets/
 npm run dev                   # http://localhost:3000
 ```
 
+Live site: https://gzervop.github.io/sports-cards/ (static build, redeployed on every push to `main`).
+
 Pages: `/` (sets by sport), `/sets/<set>`, `/sets/<set>/<subset>`, `/cards/<id>` (every variant of a
 card), `/players/<slug>`, `/search?q=`.
+
+## How pages are built
+
+The catalog is read-only, so every page is generated at build time from Postgres
+(`generateStaticParams`). That means **`npm run build` needs a seeded database**; `npm run dev` reads it
+live.
+
+- `npm run build:static` (`STATIC_EXPORT=1`) writes a plain static site to `out/`. That's what
+  `.github/workflows/pages.yml` deploys to GitHub Pages, with `NEXT_PUBLIC_BASE_PATH=/sports-cards`.
+  To keep the site small it skips the one-page-per-card routes; card links jump to the card's row in
+  its subset page instead. Search runs in the browser over `search-index.json`.
+- `npm run build && npm start` is the server build with card pages, for when the app moves to a
+  host with a server (needed anyway for accounts and the marketplace).
 
 ## Data model
 
@@ -76,7 +91,8 @@ copyrighted, so the catalog shows none for now.
 
 | Command | Does |
 |---|---|
-| `npm run dev` / `build` / `start` | Next.js |
+| `npm run dev` / `build` / `start` | Next.js (build needs a seeded DB) |
+| `npm run build:static` | Static site in `out/` (GitHub Pages) |
 | `npm run lint` / `typecheck` | ESLint / tsc |
 | `npm run db:generate` | Generate a migration from the schema |
 | `npm run db:migrate` | Apply migrations |

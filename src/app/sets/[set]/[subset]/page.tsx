@@ -1,21 +1,21 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { Suspense } from "react";
 import { ParallelsTable } from "@/components/parallels-table";
-import { Badge, Breadcrumbs, Loading, Table, Td } from "@/components/ui";
-import { getSubset, printRunLabel, SUBSET_TYPE_LABELS } from "@/lib/catalog";
+import { Badge, Breadcrumbs, Table, Td } from "@/components/ui";
+import { cardHref } from "@/lib/env";
+import { allSubsetParams, getSubset, printRunLabel, SUBSET_TYPE_LABELS } from "@/lib/catalog";
 
-type Params = PageProps<"/sets/[set]/[subset]">["params"];
-
-export default function SubsetPage({ params }: PageProps<"/sets/[set]/[subset]">) {
-  return (
-    <Suspense fallback={<Loading />}>
-      <SubsetView params={params} />
-    </Suspense>
-  );
+export async function generateStaticParams() {
+  return allSubsetParams();
 }
 
-async function SubsetView({ params }: { params: Params }) {
+export async function generateMetadata({ params }: PageProps<"/sets/[set]/[subset]">) {
+  const { set, subset } = await params;
+  const sub = await getSubset(set, subset);
+  return { title: sub && `${sub.name} · ${sub.setName}` };
+}
+
+export default async function SubsetPage({ params }: PageProps<"/sets/[set]/[subset]">) {
   const { set, subset: slug } = await params;
   const sub = await getSubset(set, slug);
   if (!sub) notFound();
@@ -52,9 +52,9 @@ async function SubsetView({ params }: { params: Params }) {
         <h2 className="mb-2 text-lg font-semibold">Checklist</h2>
         <Table head={["#", "Player", "Team", ""]}>
           {sub.cards.map((c) => (
-            <tr key={c.id}>
+            <tr key={c.id} id={`card-${c.id}`} className="target:bg-amber-100 dark:target:bg-amber-900/40">
               <Td className="font-mono text-xs whitespace-nowrap">
-                <Link href={`/cards/${c.id}`} className="link">
+                <Link href={cardHref({ id: c.id, setSlug: sub.setSlug, subsetSlug: sub.slug })} className="link">
                   {c.cardNumber || "—"}
                 </Link>
               </Td>

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Geist, Geist_Mono } from "next/font/google";
+import { SearchBox } from "@/components/search-box";
 import "./globals.css";
 
 const geistSans = Geist({ variable: "--font-geist-sans", subsets: ["latin"] });
@@ -20,15 +21,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
             <Link href="/" className="font-semibold tracking-tight">
               Card Catalog
             </Link>
-            <form action="/search" className="ml-auto w-full max-w-sm">
-              <input
-                name="q"
-                type="search"
-                placeholder="Search players or sets"
-                aria-label="Search players or sets"
-                className="w-full rounded-md border border-black/15 bg-transparent px-3 py-1.5 text-sm dark:border-white/20"
-              />
-            </form>
+            <SearchBox />
           </div>
         </header>
         <main className="mx-auto w-full max-w-6xl flex-1 px-4 py-8">{children}</main>

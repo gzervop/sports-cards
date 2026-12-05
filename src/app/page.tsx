@@ -1,25 +1,19 @@
 import Link from "next/link";
-import { Suspense } from "react";
-import { connection } from "next/server";
-import { Loading } from "@/components/ui";
 import { listSets } from "@/lib/catalog";
 
-export default function Home() {
+export default async function Home() {
   return (
     <>
       <h1 className="mb-2 text-2xl font-semibold tracking-tight">Sets</h1>
       <p className="mb-8 text-sm text-black/60 dark:text-white/60">
         Every subset, insert, autograph and parallel, with print runs where known.
       </p>
-      <Suspense fallback={<Loading />}>
-        <SetList />
-      </Suspense>
+      <SetList />
     </>
   );
 }
 
 async function SetList() {
-  await connection(); // read the DB at request time, not at build time
   const sets = await listSets();
   if (!sets.length) return <p>No sets yet. Run <code>npm run db:seed</code>.</p>;
   const bySport = Map.groupBy(sets, (s) => s.sport);

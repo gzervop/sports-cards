@@ -1,11 +1,11 @@
 import "server-only";
-import { and, asc, eq, ilike, inArray, or, sql } from "drizzle-orm";
-import { cacheLife, cacheTag } from "next/cache";
+import { and, asc, eq, inArray, sql } from "drizzle-orm";
+import { cache } from "react";
 import { db, schema as s } from "@/db";
 
 /**
- * Read-only catalog queries. Each one is cached (Cache Components `use cache`) and tagged
- * "catalog", so after re-seeding you can call revalidateTag("catalog") or restart the server.
+ * Read-only catalog queries. Pages are generated at build time, so these run during
+ * `next build`; React `cache` dedupes calls shared by a page and its metadata.
  */
 
 export const SUBSET_TYPE_LABELS: Record<string, string> = {
@@ -19,9 +19,6 @@ export const SUBSET_TYPE_LABELS: Record<string, string> = {
 export const SUBSET_TYPE_ORDER = Object.keys(SUBSET_TYPE_LABELS);
 
 export async function listSets() {
-  "use cache";
-  cacheLife("hours");
-  cacheTag("catalog");
   return db
     .select({
       slug: s.sets.slug,
@@ -39,10 +36,7 @@ export async function listSets() {
     .orderBy(asc(s.sets.sport), sql`${s.sets.releaseDate} desc nulls last`, asc(s.sets.name));
 }
 
-export async function getSet(slug: string) {
-  "use cache";
-  cacheLife("hours");
-  cacheTag("catalog");
+export const getSet = cache(async (slug: string) => {
   const [set] = await db
     .select({
       id: s.sets.id,
@@ -84,7 +78,7 @@ export async function getSet(slug: string) {
       .orderBy(asc(s.subsets.sortOrder)),
   ]);
   return { ...set, formats: formats.map(({ msrpUsd, ...f }) => ({ ...f, msrpUsd })), subsets };
-}
+});
 
 async function formatsByParallel(parallelIds: number[]) {
   if (!parallelIds.length) return new Map<number, string[]>();
@@ -109,10 +103,7 @@ async function parallelsFor(subsetId: number) {
   return rows.map((p) => ({ ...p, formats: fmts.get(p.id) ?? [] }));
 }
 
-export async function getSubset(setSlug: string, subsetSlug: string) {
-  "use cache";
-  cacheLife("hours");
-  cacheTag("catalog");
+export const getSubset = cache(async (setSlug: string, subsetSlug: string) => {
   const [row] = await db
     .select({
       id: s.subsets.id,
@@ -156,12 +147,9 @@ export async function getSubset(setSlug: string, subsetSlug: string) {
       .where(eq(s.subsetFormats.subsetId, row.id)),
   ]);
   return { ...row, parallels, cards, exclusiveTo: exclusive.map((e) => e.name) };
-}
+});
 
-export async function getCard(id: number) {
-  "use cache";
-  cacheLife("hours");
-  cacheTag("catalog");
+export const getCard = cache(async (id: number) => {
   const [card] = await db
     .select({
       id: s.cards.id,
@@ -194,12 +182,9 @@ export async function getCard(id: number) {
     parallelsFor(card.subsetId),
   ]);
   return { ...card, players, parallels };
-}
+});
 
-export async function getPlayer(slug: string) {
-  "use cache";
-  cacheLife("hours");
-  cacheTag("catalog");
+export const getPlayer = cache(async (slug: string) => {
   const [player] = await db.select().from(s.players).where(eq(s.players.slug, slug));
   if (!player) return null;
   const cards = await db
@@ -224,36 +209,45 @@ export async function getPlayer(slug: string) {
     .where(eq(s.cardPlayers.playerId, player.id))
     .orderBy(sql`${s.sets.releaseDate} desc nulls last`, asc(s.sets.name), asc(s.subsets.sortOrder), asc(s.cards.sortOrder));
   return { ...player, cards };
-}
+});
 
-export async function search(q: string) {
-  "use cache";
-  cacheLife("minutes");
-  cacheTag("catalog");
-  const term = `%${q.replace(/[%_\\]/g, (m) => `\\${m}`)}%`;
-  const [players, sets] = await Promise.all([
-    db
-      .select({
-        slug: s.players.slug,
-        name: s.players.name,
-        cardCount: sql<number>`(select count(*)::int from card_players cp where cp.player_id = players.id)`,
-      })
-      .from(s.players)
-      .where(ilike(s.players.name, term))
-      .orderBy(asc(s.players.name))
-      .limit(50),
-    db
-      .select({ slug: s.sets.slug, name: s.sets.name })
-      .from(s.sets)
-      .innerJoin(s.brands, eq(s.brands.id, s.sets.brandId))
-      .where(or(ilike(s.sets.name, term), ilike(s.brands.name, term)))
-      .orderBy(asc(s.sets.name))
-      .limit(20),
-  ]);
-  return { players, sets };
-}
 
 export function printRunLabel(printRun: number | null | undefined) {
   if (printRun == null) return "Unnumbered";
   return printRun === 1 ? "1/1" : `/${printRun}`;
 }
+
+/** Every route param, for generateStaticParams. */
+export async function allSubsetParams() {
+  return db
+    .select({ set: s.sets.slug, subset: s.subsets.slug })
+    .from(s.subsets)
+    .innerJoin(s.sets, eq(s.sets.id, s.subsets.setId));
+}
+export async function allCardIds() {
+  return (await db.select({ id: s.cards.id }).from(s.cards)).map((r) => String(r.id));
+}
+export async function allPlayerSlugs() {
+  return (await db.select({ slug: s.players.slug }).from(s.players)).map((r) => r.slug);
+}
+
+/** Small index the client-side search loads: players and sets. */
+export async function searchIndex() {
+  const [players, sets] = await Promise.all([
+    db
+      .select({
+        slug: s.players.slug,
+        name: s.players.name,
+        cards: sql<number>`(select count(*)::int from card_players cp where cp.player_id = players.id)`,
+      })
+      .from(s.players)
+      .orderBy(asc(s.players.name)),
+    db
+      .select({ slug: s.sets.slug, name: s.sets.name, brand: s.brands.name })
+      .from(s.sets)
+      .innerJoin(s.brands, eq(s.brands.id, s.sets.brandId))
+      .orderBy(asc(s.sets.name)),
+  ]);
+  return { players, sets };
+}
+export type SearchIndex = Awaited<ReturnType<typeof searchIndex>>;
