@@ -105,6 +105,7 @@ export default async function CardPage({ params }: PageProps<"/cards/[id]">) {
         <ParallelsTable
           parallels={card.parallels}
           baseLabel={card.numberedTo ? printRunLabel(card.numberedTo) : "Unnumbered"}
+          setName={card.setName}
         />
       </section>
     </>

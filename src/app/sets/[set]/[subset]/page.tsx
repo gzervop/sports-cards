@@ -66,6 +66,7 @@ export default async function SubsetPage({ params }: PageProps<"/sets/[set]/[sub
           <ParallelsTable
             parallels={sub.parallels}
             baseLabel={sub.numberedTo ? printRunLabel(sub.numberedTo) : "Unnumbered"}
+            setName={sub.setName}
           />
         ) : (
           <p className="text-sm text-black/60 dark:text-white/60">

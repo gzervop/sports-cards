@@ -273,3 +273,62 @@ export async function searchIndex() {
   return { players, sets };
 }
 export type SearchIndex = Awaited<ReturnType<typeof searchIndex>>;
+
+/**
+ * Data for the rarity guide: each set's main parallel ladder (the base subset with the most
+ * parallels), every distinct parallel name, and one real example photo per parallel name where
+ * the catalog has one (seller or licensed uploads), which replaces the illustration.
+ */
+export const getRarityGuide = cache(async () => {
+  const rows = await db
+    .select({
+      id: s.parallels.id,
+      name: s.parallels.name,
+      printRun: s.parallels.printRun,
+      subsetId: s.subsets.id,
+      subsetSlug: s.subsets.slug,
+      subsetName: s.subsets.name,
+      subsetType: s.subsets.type,
+      subsetNumberedTo: s.subsets.numberedTo,
+      setSlug: s.sets.slug,
+      setName: s.sets.name,
+    })
+    .from(s.parallels)
+    .innerJoin(s.subsets, eq(s.subsets.id, s.parallels.subsetId))
+    .innerJoin(s.sets, eq(s.sets.id, s.subsets.setId))
+    .orderBy(asc(s.sets.name), asc(s.subsets.sortOrder), asc(s.parallels.sortOrder));
+
+  const bySubset = new Map<number, typeof rows>();
+  for (const r of rows) if (r.subsetType === "base") bySubset.set(r.subsetId, [...(bySubset.get(r.subsetId) ?? []), r]);
+  const ladders = new Map<string, typeof rows>();
+  for (const list of bySubset.values()) {
+    const cur = ladders.get(list[0].setSlug);
+    if (!cur || list.length > cur.length) ladders.set(list[0].setSlug, list);
+  }
+  const fmts = await formatsByParallel([...ladders.values()].flat().map((r) => r.id));
+
+  const photos = await db
+    .selectDistinctOn([s.parallels.name], {
+      name: s.parallels.name,
+      url: s.cardImages.url,
+      thumbUrl: s.cardImages.thumbUrl,
+      credit: s.cardImages.credit,
+    })
+    .from(s.cardImages)
+    .innerJoin(s.parallels, eq(s.parallels.id, s.cardImages.parallelId))
+    .where(eq(s.cardImages.side, "front"))
+    .orderBy(asc(s.parallels.name), asc(s.cardImages.id));
+
+  return {
+    ladders: [...ladders.values()].map((list) => ({
+      setSlug: list[0].setSlug,
+      setName: list[0].setName,
+      subsetSlug: list[0].subsetSlug,
+      subsetName: list[0].subsetName,
+      baseNumberedTo: list[0].subsetNumberedTo,
+      parallels: list.map((p) => ({ id: p.id, name: p.name, printRun: p.printRun, formats: fmts.get(p.id) ?? [] })),
+    })),
+    parallelNames: [...new Set(rows.map((r) => r.name))],
+    photos: new Map(photos.map((p) => [p.name, { url: p.url, credit: p.credit }])),
+  };
+});

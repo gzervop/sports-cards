@@ -27,6 +27,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
               <Link href="/" className="rounded-md px-2 py-1 hover:bg-black/5 dark:hover:bg-white/10">
                 Sets
               </Link>
+              <Link href="/rarities" className="rounded-md px-2 py-1 hover:bg-black/5 dark:hover:bg-white/10">
+                Rarity guide
+              </Link>
               <Link href="/market" className="rounded-md px-2 py-1 hover:bg-black/5 dark:hover:bg-white/10">
                 Marketplace
               </Link>
