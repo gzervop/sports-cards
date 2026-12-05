@@ -126,6 +126,9 @@ from checklist or price-guide sites.
   (see `ImageFile` in `scripts/seed.ts`). Rows are matched by subset name + card number (+ parallel
   name), and unmatched rows are reported.
 - Cards without an image show a card-shaped placeholder, on subset, player and card pages.
+- In live mode, a seller's listing photos become the card's image (front, then back) when that card
+  version has none yet: `onListingPhotosSaved` in `src/lib/market/server/listings.ts`, source
+  `seller`, credited to the seller's handle.
 
 ```json
 {
