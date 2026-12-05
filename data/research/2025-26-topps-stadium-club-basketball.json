@@ -1,0 +1,2381 @@
+{
+  "id": "2025-26-topps-stadium-club-basketball",
+  "manufacturer": "Topps (Fanatics)",
+  "brand": "Topps Stadium Club",
+  "name": "2025-26 Topps Stadium Club Basketball",
+  "sport": "basketball",
+  "league": "NBA",
+  "season": "2025-26",
+  "release_date": "2026-11-25",
+  "release_notes": "Members Only box 2026-12-03",
+  "sources": [
+    "https://cardsmithsbreaks.com/full-checklist/2025-26-topps-stadium-club-basketball/"
+  ],
+  "data_status": "Research draft. Several autograph sets lack counts/parallels in source; nulls mean unknown.",
+  "totals": {
+    "cards_reported": 1554,
+    "subsets_reported": 38,
+    "base": 400,
+    "inserts": 651,
+    "autographs": 503
+  },
+  "formats": [
+    {
+      "code": "hobby",
+      "name": "Hobby Box",
+      "packs_per_box": 16,
+      "cards_per_pack": 8,
+      "boxes_per_case": 12,
+      "guaranteed": "1 auto",
+      "msrp_usd": null
+    },
+    {
+      "code": "mega",
+      "name": "Mega Box",
+      "packs_per_box": 10,
+      "cards_per_pack": 10,
+      "boxes_per_case": 20,
+      "guaranteed": null,
+      "msrp_usd": null
+    },
+    {
+      "code": "value",
+      "name": "Value Box",
+      "packs_per_box": 6,
+      "cards_per_pack": 10,
+      "boxes_per_case": 40,
+      "guaranteed": null,
+      "msrp_usd": null
+    },
+    {
+      "code": "members_only",
+      "name": "Members Only Box",
+      "packs_per_box": 3,
+      "cards_per_pack": 5,
+      "boxes_per_case": 6,
+      "guaranteed": "2 autos",
+      "msrp_usd": null
+    },
+    {
+      "code": "fat_pack",
+      "name": "Fat Pack",
+      "packs_per_box": 1,
+      "cards_per_pack": 24,
+      "boxes_per_case": 108,
+      "guaranteed": null,
+      "msrp_usd": null
+    }
+  ],
+  "subsets": [
+    {
+      "name": "Base",
+      "type": "base",
+      "card_count": 200,
+      "parallels": [
+        {
+          "name": "Night Vision",
+          "print_run": null,
+          "exclusive_to_formats": [
+            "hobby"
+          ]
+        },
+        {
+          "name": "Bronze",
+          "print_run": null,
+          "exclusive_to_formats": [
+            "hobby"
+          ]
+        },
+        {
+          "name": "Light Blue",
+          "print_run": null,
+          "exclusive_to_formats": [
+            "mega"
+          ]
+        },
+        {
+          "name": "Lime Green",
+          "print_run": null,
+          "exclusive_to_formats": [
+            "value"
+          ]
+        },
+        {
+          "name": "Pink",
+          "print_run": null,
+          "exclusive_to_formats": [
+            "fat_pack"
+          ]
+        },
+        {
+          "name": "Turquoise",
+          "print_run": null
+        },
+        {
+          "name": "Gray",
+          "print_run": 250
+        },
+        {
+          "name": "Yellow",
+          "print_run": 199
+        },
+        {
+          "name": "Blue",
+          "print_run": 150
+        },
+        {
+          "name": "Green",
+          "print_run": 99
+        },
+        {
+          "name": "Purple",
+          "print_run": 75
+        },
+        {
+          "name": "Gold",
+          "print_run": 50
+        },
+        {
+          "name": "Orange",
+          "print_run": 25
+        },
+        {
+          "name": "Black",
+          "print_run": 10
+        },
+        {
+          "name": "Club Reserve",
+          "print_run": 10
+        },
+        {
+          "name": "Gold Rainbow Foilboard",
+          "print_run": 1
+        }
+      ],
+      "notes": "#1-200; rookies #121-170; legends ~#171-200"
+    },
+    {
+      "name": "Base Members Only",
+      "type": "base",
+      "card_count": 100,
+      "exclusive_to_formats": [
+        "members_only"
+      ],
+      "parallels": [
+        {
+          "name": "Pink",
+          "print_run": null,
+          "exclusive_to_formats": [
+            "members_only"
+          ]
+        },
+        {
+          "name": "Light Blue",
+          "print_run": null,
+          "exclusive_to_formats": [
+            "members_only"
+          ]
+        },
+        {
+          "name": "Lime Green",
+          "print_run": null,
+          "exclusive_to_formats": [
+            "members_only"
+          ]
+        },
+        {
+          "name": "Lavender",
+          "print_run": null,
+          "exclusive_to_formats": [
+            "members_only"
+          ]
+        },
+        {
+          "name": "Indigo",
+          "print_run": null,
+          "exclusive_to_formats": [
+            "members_only"
+          ]
+        },
+        {
+          "name": "Donuts",
+          "print_run": null,
+          "exclusive_to_formats": [
+            "members_only"
+          ]
+        },
+        {
+          "name": "Blue",
+          "print_run": 150,
+          "exclusive_to_formats": [
+            "members_only"
+          ]
+        },
+        {
+          "name": "Green",
+          "print_run": 99,
+          "exclusive_to_formats": [
+            "members_only"
+          ]
+        },
+        {
+          "name": "Purple",
+          "print_run": 75,
+          "exclusive_to_formats": [
+            "members_only"
+          ]
+        },
+        {
+          "name": "Gold",
+          "print_run": 50,
+          "exclusive_to_formats": [
+            "members_only"
+          ]
+        },
+        {
+          "name": "Pulsar",
+          "print_run": 30,
+          "exclusive_to_formats": [
+            "members_only"
+          ]
+        },
+        {
+          "name": "Orange",
+          "print_run": 25,
+          "exclusive_to_formats": [
+            "members_only"
+          ]
+        },
+        {
+          "name": "Black",
+          "print_run": 10,
+          "exclusive_to_formats": [
+            "members_only"
+          ]
+        },
+        {
+          "name": "Red",
+          "print_run": 5,
+          "exclusive_to_formats": [
+            "members_only"
+          ]
+        },
+        {
+          "name": "SuperFractor",
+          "print_run": 1,
+          "exclusive_to_formats": [
+            "members_only"
+          ]
+        }
+      ],
+      "notes": "#1-100"
+    },
+    {
+      "name": "Base Members Only II",
+      "type": "base",
+      "card_count": 100,
+      "exclusive_to_formats": [
+        "members_only"
+      ],
+      "parallels": [
+        {
+          "name": "Pink",
+          "print_run": null,
+          "exclusive_to_formats": [
+            "members_only"
+          ]
+        },
+        {
+          "name": "Light Blue",
+          "print_run": null,
+          "exclusive_to_formats": [
+            "members_only"
+          ]
+        },
+        {
+          "name": "Lime Green",
+          "print_run": null,
+          "exclusive_to_formats": [
+            "members_only"
+          ]
+        },
+        {
+          "name": "Lavender",
+          "print_run": null,
+          "exclusive_to_formats": [
+            "members_only"
+          ]
+        },
+        {
+          "name": "Indigo",
+          "print_run": null,
+          "exclusive_to_formats": [
+            "members_only"
+          ]
+        },
+        {
+          "name": "Donuts",
+          "print_run": null,
+          "exclusive_to_formats": [
+            "members_only"
+          ]
+        },
+        {
+          "name": "Blue",
+          "print_run": 150,
+          "exclusive_to_formats": [
+            "members_only"
+          ]
+        },
+        {
+          "name": "Green",
+          "print_run": 99,
+          "exclusive_to_formats": [
+            "members_only"
+          ]
+        },
+        {
+          "name": "Purple",
+          "print_run": 75,
+          "exclusive_to_formats": [
+            "members_only"
+          ]
+        },
+        {
+          "name": "Gold",
+          "print_run": 50,
+          "exclusive_to_formats": [
+            "members_only"
+          ]
+        },
+        {
+          "name": "Pulsar",
+          "print_run": 30,
+          "exclusive_to_formats": [
+            "members_only"
+          ]
+        },
+        {
+          "name": "Orange",
+          "print_run": 25,
+          "exclusive_to_formats": [
+            "members_only"
+          ]
+        },
+        {
+          "name": "Black",
+          "print_run": 10,
+          "exclusive_to_formats": [
+            "members_only"
+          ]
+        },
+        {
+          "name": "Red",
+          "print_run": 5,
+          "exclusive_to_formats": [
+            "members_only"
+          ]
+        },
+        {
+          "name": "SuperFractor",
+          "print_run": 1,
+          "exclusive_to_formats": [
+            "members_only"
+          ]
+        }
+      ],
+      "notes": "#101-200"
+    },
+    {
+      "name": "Base Design Variation",
+      "type": "variation",
+      "card_count": 50,
+      "parallels": []
+    },
+    {
+      "name": "Base Image Variation",
+      "type": "variation",
+      "card_count": 50,
+      "parallels": []
+    },
+    {
+      "name": "Members Only Rookie Photo Variation",
+      "type": "variation",
+      "card_count": 10,
+      "exclusive_to_formats": [
+        "members_only"
+      ],
+      "parallels": []
+    },
+    {
+      "name": "Coming Into Focus",
+      "type": "insert",
+      "card_count": 25,
+      "parallels": [
+        {
+          "name": "Blue",
+          "print_run": 150
+        },
+        {
+          "name": "Green",
+          "print_run": 99
+        },
+        {
+          "name": "Gold",
+          "print_run": 50
+        },
+        {
+          "name": "Orange",
+          "print_run": 25
+        },
+        {
+          "name": "Black",
+          "print_run": 10
+        },
+        {
+          "name": "Red",
+          "print_run": 5
+        },
+        {
+          "name": "Gold Rainbow Foilboard",
+          "print_run": 1
+        }
+      ]
+    },
+    {
+      "name": "Concentration",
+      "type": "insert",
+      "card_count": 25,
+      "parallels": [
+        {
+          "name": "Blue",
+          "print_run": 150
+        },
+        {
+          "name": "Green",
+          "print_run": 99
+        },
+        {
+          "name": "Gold",
+          "print_run": 50
+        },
+        {
+          "name": "Orange",
+          "print_run": 25
+        },
+        {
+          "name": "Black",
+          "print_run": 10
+        },
+        {
+          "name": "Red",
+          "print_run": 5
+        },
+        {
+          "name": "Gold Rainbow Foilboard",
+          "print_run": 1
+        }
+      ]
+    },
+    {
+      "name": "Framed Greatness",
+      "type": "insert",
+      "card_count": 25,
+      "parallels": [
+        {
+          "name": "Blue",
+          "print_run": 150
+        },
+        {
+          "name": "Green",
+          "print_run": 99
+        },
+        {
+          "name": "Gold",
+          "print_run": 50
+        },
+        {
+          "name": "Orange",
+          "print_run": 25
+        },
+        {
+          "name": "Black",
+          "print_run": 10
+        },
+        {
+          "name": "Red",
+          "print_run": 5
+        },
+        {
+          "name": "Gold Rainbow Foilboard",
+          "print_run": 1
+        },
+        {
+          "name": "Gold Metal Frame",
+          "print_run": null
+        }
+      ]
+    },
+    {
+      "name": "In Case of Emergency",
+      "type": "insert",
+      "card_count": 25,
+      "parallels": [
+        {
+          "name": "Blue",
+          "print_run": 150
+        },
+        {
+          "name": "Green",
+          "print_run": 99
+        },
+        {
+          "name": "Gold",
+          "print_run": 50
+        },
+        {
+          "name": "Orange",
+          "print_run": 25
+        },
+        {
+          "name": "Black",
+          "print_run": 10
+        },
+        {
+          "name": "Red",
+          "print_run": 5
+        },
+        {
+          "name": "Gold Rainbow Foilboard",
+          "print_run": 1
+        }
+      ]
+    },
+    {
+      "name": "Net Effect",
+      "type": "insert",
+      "card_count": 40,
+      "parallels": [
+        {
+          "name": "Green",
+          "print_run": 99
+        },
+        {
+          "name": "Purple",
+          "print_run": 75
+        },
+        {
+          "name": "Gold",
+          "print_run": 50
+        },
+        {
+          "name": "Pulsar",
+          "print_run": 30
+        },
+        {
+          "name": "Orange",
+          "print_run": 25
+        },
+        {
+          "name": "Black",
+          "print_run": 10
+        },
+        {
+          "name": "Red",
+          "print_run": 5
+        },
+        {
+          "name": "SuperFractor",
+          "print_run": 1
+        }
+      ]
+    },
+    {
+      "name": "The Follow Through",
+      "type": "insert",
+      "card_count": 20,
+      "parallels": [
+        {
+          "name": "Green",
+          "print_run": 99
+        },
+        {
+          "name": "Purple",
+          "print_run": 75
+        },
+        {
+          "name": "Gold",
+          "print_run": 50
+        },
+        {
+          "name": "Pulsar",
+          "print_run": 30
+        },
+        {
+          "name": "Orange",
+          "print_run": 25
+        },
+        {
+          "name": "Black",
+          "print_run": 10
+        },
+        {
+          "name": "Red",
+          "print_run": 5
+        },
+        {
+          "name": "SuperFractor",
+          "print_run": 1
+        }
+      ]
+    },
+    {
+      "name": "The Main Stage",
+      "type": "insert",
+      "card_count": 40,
+      "parallels": [
+        {
+          "name": "Green",
+          "print_run": 99
+        },
+        {
+          "name": "Purple",
+          "print_run": 75
+        },
+        {
+          "name": "Gold",
+          "print_run": 50
+        },
+        {
+          "name": "Pulsar",
+          "print_run": 30
+        },
+        {
+          "name": "Orange",
+          "print_run": 25
+        },
+        {
+          "name": "Black",
+          "print_run": 10
+        },
+        {
+          "name": "Red",
+          "print_run": 5
+        },
+        {
+          "name": "SuperFractor",
+          "print_run": 1
+        }
+      ]
+    },
+    {
+      "name": "Triumvirates",
+      "type": "insert",
+      "card_count": 30,
+      "parallels": [
+        {
+          "name": "Gold",
+          "print_run": 50
+        },
+        {
+          "name": "Orange",
+          "print_run": 25
+        },
+        {
+          "name": "Black",
+          "print_run": 10
+        },
+        {
+          "name": "Platinum Blue",
+          "print_run": 1
+        }
+      ]
+    },
+    {
+      "name": "Triumvirates Nicknames",
+      "type": "insert",
+      "card_count": 15,
+      "parallels": [
+        {
+          "name": "Gold",
+          "print_run": 50
+        },
+        {
+          "name": "Orange",
+          "print_run": 25
+        },
+        {
+          "name": "Black",
+          "print_run": 10
+        },
+        {
+          "name": "Platinum Blue",
+          "print_run": 1
+        }
+      ]
+    },
+    {
+      "name": "Stadium Squad",
+      "type": "insert",
+      "card_count": 15,
+      "parallels": [
+        {
+          "name": "Gold",
+          "print_run": 50
+        },
+        {
+          "name": "Orange",
+          "print_run": 25
+        },
+        {
+          "name": "Black",
+          "print_run": 10
+        },
+        {
+          "name": "Platinum Blue",
+          "print_run": 1
+        }
+      ]
+    },
+    {
+      "name": "Let's Go",
+      "type": "insert",
+      "card_count": 5,
+      "parallels": [
+        {
+          "name": "Red",
+          "print_run": 5
+        },
+        {
+          "name": "SuperFractor",
+          "print_run": 1
+        }
+      ]
+    },
+    {
+      "name": "Beam Team",
+      "type": "insert",
+      "card_count": 20,
+      "parallels": []
+    },
+    {
+      "name": "Pure Focus",
+      "type": "insert",
+      "card_count": 20,
+      "parallels": []
+    },
+    {
+      "name": "Rookie Shot",
+      "type": "insert",
+      "card_count": 10,
+      "parallels": []
+    },
+    {
+      "name": "Rookie Takeover",
+      "type": "insert",
+      "card_count": 10,
+      "parallels": []
+    },
+    {
+      "name": "Members Only Cuts",
+      "type": "insert",
+      "card_count": 20,
+      "exclusive_to_formats": [
+        "members_only"
+      ],
+      "parallels": []
+    },
+    {
+      "name": "Oversized Stadium Club Basketball Card",
+      "type": "insert",
+      "card_count": 16,
+      "parallels": []
+    },
+    {
+      "name": "Stadium Club Collection Base Card",
+      "type": "insert",
+      "card_count": 90,
+      "parallels": []
+    },
+    {
+      "name": "Stadium Club Collection Chrome Base Card",
+      "type": "insert",
+      "card_count": 90,
+      "parallels": []
+    },
+    {
+      "name": "Base Cards I Autograph Variation",
+      "type": "autograph",
+      "card_count": 98,
+      "parallels": [
+        {
+          "name": "Yellow",
+          "print_run": 199
+        },
+        {
+          "name": "Blue",
+          "print_run": 150
+        },
+        {
+          "name": "Turquoise",
+          "print_run": 99
+        },
+        {
+          "name": "Gold",
+          "print_run": 50
+        },
+        {
+          "name": "Orange",
+          "print_run": 25
+        },
+        {
+          "name": "Black",
+          "print_run": 10
+        },
+        {
+          "name": "Gold Rainbow Foilboard",
+          "print_run": 1
+        }
+      ]
+    },
+    {
+      "name": "Base Members Only Photo Variation Autographs",
+      "type": "autograph",
+      "card_count": 49,
+      "exclusive_to_formats": [
+        "members_only"
+      ],
+      "parallels": [
+        {
+          "name": "Green",
+          "print_run": 99
+        },
+        {
+          "name": "Purple",
+          "print_run": 75
+        },
+        {
+          "name": "Gold",
+          "print_run": 50
+        },
+        {
+          "name": "Orange",
+          "print_run": 25
+        },
+        {
+          "name": "Black",
+          "print_run": 10
+        },
+        {
+          "name": "SuperFractor",
+          "print_run": 1
+        }
+      ]
+    },
+    {
+      "name": "Co-Signers",
+      "type": "autograph",
+      "card_count": 25,
+      "parallels": [
+        {
+          "name": "Turquoise",
+          "print_run": 99
+        },
+        {
+          "name": "Gold",
+          "print_run": 50
+        },
+        {
+          "name": "Orange",
+          "print_run": 25
+        },
+        {
+          "name": "Black",
+          "print_run": 10
+        },
+        {
+          "name": "Gold Rainbow Foilboard",
+          "print_run": 1
+        }
+      ]
+    },
+    {
+      "name": "Fresh Frames Autographs",
+      "type": "autograph",
+      "card_count": 20,
+      "parallels": [
+        {
+          "name": "Turquoise",
+          "print_run": 99
+        },
+        {
+          "name": "Gold",
+          "print_run": 50
+        },
+        {
+          "name": "Orange",
+          "print_run": 25
+        },
+        {
+          "name": "Black",
+          "print_run": 10
+        },
+        {
+          "name": "Gold Rainbow Foilboard",
+          "print_run": 1
+        }
+      ]
+    },
+    {
+      "name": "Rookie Photoshoot Polaroid Signatures",
+      "type": "autograph",
+      "card_count": 40,
+      "base_numbered_to": 1,
+      "parallels": []
+    },
+    {
+      "name": "Rookie Takeover Autographs",
+      "type": "autograph",
+      "card_count": 9,
+      "parallels": []
+    },
+    {
+      "name": "Stadium Club Collection Chrome Base Card Autographs",
+      "type": "autograph",
+      "card_count": 23,
+      "parallels": []
+    },
+    {
+      "name": "Base Cards II Autograph Variation",
+      "type": "autograph",
+      "card_count": null,
+      "parallels": []
+    },
+    {
+      "name": "Abstract Autographs",
+      "type": "autograph",
+      "card_count": null,
+      "parallels": []
+    },
+    {
+      "name": "Ink Exposure",
+      "type": "autograph",
+      "card_count": null,
+      "parallels": []
+    },
+    {
+      "name": "Legends of the Lens Autographs",
+      "type": "autograph",
+      "card_count": null,
+      "parallels": []
+    },
+    {
+      "name": "Lonestar Autographs",
+      "type": "autograph",
+      "card_count": null,
+      "parallels": []
+    }
+  ],
+  "base_checklist": [
+    {
+      "card_number": "1",
+      "player": "Victor Wembanyama",
+      "team": "San Antonio Spurs",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "2",
+      "player": "De'Aaron Fox",
+      "team": "San Antonio Spurs",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "3",
+      "player": "Stephon Castle",
+      "team": "San Antonio Spurs",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "4",
+      "player": "Devin Vassell",
+      "team": "San Antonio Spurs",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "5",
+      "player": "Herbert Jones",
+      "team": "New Orleans Pelicans",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "6",
+      "player": "Trey Murphy III",
+      "team": "New Orleans Pelicans",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "7",
+      "player": "Jordan Poole",
+      "team": "New Orleans Pelicans",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "8",
+      "player": "Zion Williamson",
+      "team": "New Orleans Pelicans",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "9",
+      "player": "Ja Morant",
+      "team": "Memphis Grizzlies",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "10",
+      "player": "Jaren Jackson Jr.",
+      "team": "Utah Jazz",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "11",
+      "player": "Jaylen Wells",
+      "team": "Memphis Grizzlies",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "12",
+      "player": "Cam Spencer",
+      "team": "Memphis Grizzlies",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "13",
+      "player": "Alperen Sengun",
+      "team": "Houston Rockets",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "14",
+      "player": "Amen Thompson",
+      "team": "Houston Rockets",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "15",
+      "player": "Reed Sheppard",
+      "team": "Houston Rockets",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "16",
+      "player": "Kevin Durant",
+      "team": "Houston Rockets",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "17",
+      "player": "Kyrie Irving",
+      "team": "Dallas Mavericks",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "18",
+      "player": "Patrick Ewing",
+      "team": "New York Knicks",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "19",
+      "player": "Klay Thompson",
+      "team": "Dallas Mavericks",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "20",
+      "player": "Max Christie",
+      "team": "Dallas Mavericks",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "21",
+      "player": "DeMar DeRozan",
+      "team": "Sacramento Kings",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "22",
+      "player": "Zach LaVine",
+      "team": "Sacramento Kings",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "23",
+      "player": "Domantas Sabonis",
+      "team": "Sacramento Kings",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "24",
+      "player": "Russell Westbrook",
+      "team": "Sacramento Kings",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "25",
+      "player": "Devin Booker",
+      "team": "Phoenix Suns",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "26",
+      "player": "Dillon Brooks",
+      "team": "Phoenix Suns",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "27",
+      "player": "Jalen Green",
+      "team": "Phoenix Suns",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "28",
+      "player": "Collin Gillespie",
+      "team": "Phoenix Suns",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "29",
+      "player": "LeBron James",
+      "team": "Los Angeles Lakers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "30",
+      "player": "Austin Reaves",
+      "team": "Los Angeles Lakers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "31",
+      "player": "Luka Dončić",
+      "team": "Los Angeles Lakers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "32",
+      "player": "Rui Hachimura",
+      "team": "Los Angeles Lakers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "33",
+      "player": "Kawhi Leonard",
+      "team": "Los Angeles Clippers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "34",
+      "player": "James Harden",
+      "team": "Cleveland Cavaliers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "35",
+      "player": "Ivica Zubac",
+      "team": "Indiana Pacers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "36",
+      "player": "John Collins",
+      "team": "Los Angeles Clippers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "37",
+      "player": "Stephen Curry",
+      "team": "Golden State Warriors",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "38",
+      "player": "Jimmy Butler III",
+      "team": "Golden State Warriors",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "39",
+      "player": "Draymond Green",
+      "team": "Golden State Warriors",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "40",
+      "player": "Moses Moody",
+      "team": "Golden State Warriors",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "41",
+      "player": "Lauri Markkanen",
+      "team": "Utah Jazz",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "42",
+      "player": "Keyonte George",
+      "team": "Utah Jazz",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "43",
+      "player": "Brice Sensabaugh",
+      "team": "Utah Jazz",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "44",
+      "player": "Isaiah Collier",
+      "team": "Utah Jazz",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "45",
+      "player": "Scoot Henderson",
+      "team": "Portland Trail Blazers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "46",
+      "player": "Shaedon Sharpe",
+      "team": "Portland Trail Blazers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "47",
+      "player": "Toumani Camara",
+      "team": "Portland Trail Blazers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "48",
+      "player": "Deni Avdija",
+      "team": "Portland Trail Blazers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "49",
+      "player": "Shai Gilgeous-Alexander",
+      "team": "Oklahoma City Thunder",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "50",
+      "player": "Jalen Williams",
+      "team": "Oklahoma City Thunder",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "51",
+      "player": "Chet Holmgren",
+      "team": "Oklahoma City Thunder",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "52",
+      "player": "Ajay Mitchell",
+      "team": "Oklahoma City Thunder",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "53",
+      "player": "Anthony Edwards",
+      "team": "Minnesota Timberwolves",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "54",
+      "player": "Naz Reid",
+      "team": "Minnesota Timberwolves",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "55",
+      "player": "Terrence Shannon Jr.",
+      "team": "Minnesota Timberwolves",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "56",
+      "player": "Julius Randle",
+      "team": "Minnesota Timberwolves",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "57",
+      "player": "Nikola Jokić",
+      "team": "Denver Nuggets",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "58",
+      "player": "Jamal Murray",
+      "team": "Denver Nuggets",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "59",
+      "player": "Peyton Watson",
+      "team": "Denver Nuggets",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "60",
+      "player": "Aaron Gordon",
+      "team": "Denver Nuggets",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "61",
+      "player": "Bilal Coulibaly",
+      "team": "Washington Wizards",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "62",
+      "player": "Alex Sarr",
+      "team": "Washington Wizards",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "63",
+      "player": "Trae Young",
+      "team": "Washington Wizards",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "64",
+      "player": "Kyshawn George",
+      "team": "Washington Wizards",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "65",
+      "player": "Paolo Banchero",
+      "team": "Orlando Magic",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "66",
+      "player": "Franz Wagner",
+      "team": "Orlando Magic",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "67",
+      "player": "Anthony Black",
+      "team": "Orlando Magic",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "68",
+      "player": "Desmond Bane",
+      "team": "Orlando Magic",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "69",
+      "player": "Tyler Herro",
+      "team": "Miami Heat",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "70",
+      "player": "Bam Adebayo",
+      "team": "Miami Heat",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "71",
+      "player": "Kel'el Ware",
+      "team": "Miami Heat",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "72",
+      "player": "Norman Powell",
+      "team": "Miami Heat",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "73",
+      "player": "LaMelo Ball",
+      "team": "Charlotte Hornets",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "74",
+      "player": "Brandon Miller",
+      "team": "Charlotte Hornets",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "75",
+      "player": "Collin Sexton",
+      "team": "Chicago Bulls",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "76",
+      "player": "Miles Bridges",
+      "team": "Charlotte Hornets",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "77",
+      "player": "Zaccharie Risacher",
+      "team": "Atlanta Hawks",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "78",
+      "player": "Jalen Johnson",
+      "team": "Atlanta Hawks",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "79",
+      "player": "Dyson Daniels",
+      "team": "Atlanta Hawks",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "80",
+      "player": "Nickeil Alexander-Walker",
+      "team": "Atlanta Hawks",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "81",
+      "player": "Giannis Antetokounmpo",
+      "team": "Milwaukee Bucks",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "82",
+      "player": "Myles Turner",
+      "team": "Milwaukee Bucks",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "83",
+      "player": "Bobby Portis",
+      "team": "Milwaukee Bucks",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "84",
+      "player": "Ryan Rollins",
+      "team": "Milwaukee Bucks",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "85",
+      "player": "Tyrese Haliburton",
+      "team": "Indiana Pacers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "86",
+      "player": "Bennedict Mathurin",
+      "team": "Los Angeles Clippers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "87",
+      "player": "Pascal Siakam",
+      "team": "Indiana Pacers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "88",
+      "player": "Andrew Nembhard",
+      "team": "Indiana Pacers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "89",
+      "player": "Cade Cunningham",
+      "team": "Detroit Pistons",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "90",
+      "player": "Jalen Duren",
+      "team": "Detroit Pistons",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "91",
+      "player": "Ausar Thompson",
+      "team": "Detroit Pistons",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "92",
+      "player": "Tony Parker",
+      "team": "San Antonio Spurs",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "93",
+      "player": "Donovan Mitchell",
+      "team": "Cleveland Cavaliers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "94",
+      "player": "Darius Garland",
+      "team": "Los Angeles Clippers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "95",
+      "player": "Evan Mobley",
+      "team": "Cleveland Cavaliers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "96",
+      "player": "Jaylon Tyson",
+      "team": "Cleveland Cavaliers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "97",
+      "player": "Coby White",
+      "team": "Charlotte Hornets",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "98",
+      "player": "Josh Giddey",
+      "team": "Chicago Bulls",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "99",
+      "player": "Matas Buzelis",
+      "team": "Chicago Bulls",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "100",
+      "player": "Ayo Dosunmu",
+      "team": "Minnesota Timberwolves",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "101",
+      "player": "Scottie Barnes",
+      "team": "Toronto Raptors",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "102",
+      "player": "Immanuel Quickley",
+      "team": "Toronto Raptors",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "103",
+      "player": "Gradey Dick",
+      "team": "Toronto Raptors",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "104",
+      "player": "Brandon Ingram",
+      "team": "Toronto Raptors",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "105",
+      "player": "Jared McCain",
+      "team": "Oklahoma City Thunder",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "106",
+      "player": "Tyrese Maxey",
+      "team": "Philadelphia 76ers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "107",
+      "player": "Joel Embiid",
+      "team": "Philadelphia 76ers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "108",
+      "player": "Paul George",
+      "team": "Philadelphia 76ers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "109",
+      "player": "Jalen Brunson",
+      "team": "New York Knicks",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "110",
+      "player": "OG Anunoby",
+      "team": "New York Knicks",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "111",
+      "player": "Karl-Anthony Towns",
+      "team": "New York Knicks",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "112",
+      "player": "Mikal Bridges",
+      "team": "New York Knicks",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "113",
+      "player": "Payton Pritchard",
+      "team": "Boston Celtics",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "114",
+      "player": "Jalen Wilson",
+      "team": "Brooklyn Nets",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "115",
+      "player": "Michael Porter Jr.",
+      "team": "Brooklyn Nets",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "116",
+      "player": "Noah Clowney",
+      "team": "Brooklyn Nets",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "117",
+      "player": "Jayson Tatum",
+      "team": "Boston Celtics",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "118",
+      "player": "Jaylen Brown",
+      "team": "Boston Celtics",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "119",
+      "player": "Derrick White",
+      "team": "Boston Celtics",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "120",
+      "player": "Anfernee Simons",
+      "team": "Chicago Bulls",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "121",
+      "player": "Cooper Flagg",
+      "team": "Dallas Mavericks",
+      "rookie": true,
+      "subset": "Base"
+    },
+    {
+      "card_number": "122",
+      "player": "Dylan Harper",
+      "team": "San Antonio Spurs",
+      "rookie": true,
+      "subset": "Base"
+    },
+    {
+      "card_number": "123",
+      "player": "VJ Edgecombe",
+      "team": "Philadelphia 76ers",
+      "rookie": true,
+      "subset": "Base"
+    },
+    {
+      "card_number": "124",
+      "player": "Kon Knueppel",
+      "team": "Charlotte Hornets",
+      "rookie": true,
+      "subset": "Base"
+    },
+    {
+      "card_number": "125",
+      "player": "Ace Bailey",
+      "team": "Utah Jazz",
+      "rookie": true,
+      "subset": "Base"
+    },
+    {
+      "card_number": "126",
+      "player": "Tre Johnson III",
+      "team": "Washington Wizards",
+      "rookie": true,
+      "subset": "Base"
+    },
+    {
+      "card_number": "127",
+      "player": "Jeremiah Fears",
+      "team": "New Orleans Pelicans",
+      "rookie": true,
+      "subset": "Base"
+    },
+    {
+      "card_number": "128",
+      "player": "Egor Dëmin",
+      "team": "Brooklyn Nets",
+      "rookie": true,
+      "subset": "Base"
+    },
+    {
+      "card_number": "129",
+      "player": "Collin Murray-Boyles",
+      "team": "Toronto Raptors",
+      "rookie": true,
+      "subset": "Base"
+    },
+    {
+      "card_number": "130",
+      "player": "Khaman Maluach",
+      "team": "Phoenix Suns",
+      "rookie": true,
+      "subset": "Base"
+    },
+    {
+      "card_number": "131",
+      "player": "Cedric Coward",
+      "team": "Memphis Grizzlies",
+      "rookie": true,
+      "subset": "Base"
+    },
+    {
+      "card_number": "132",
+      "player": "Noa Essengue",
+      "team": "Chicago Bulls",
+      "rookie": true,
+      "subset": "Base"
+    },
+    {
+      "card_number": "133",
+      "player": "Derik Queen",
+      "team": "New Orleans Pelicans",
+      "rookie": true,
+      "subset": "Base"
+    },
+    {
+      "card_number": "134",
+      "player": "Carter Bryant",
+      "team": "San Antonio Spurs",
+      "rookie": true,
+      "subset": "Base"
+    },
+    {
+      "card_number": "135",
+      "player": "Thomas Sorber",
+      "team": "Oklahoma City Thunder",
+      "rookie": true,
+      "subset": "Base"
+    },
+    {
+      "card_number": "136",
+      "player": "Yang Hansen",
+      "team": "Portland Trail Blazers",
+      "rookie": true,
+      "subset": "Base"
+    },
+    {
+      "card_number": "137",
+      "player": "Joan Beringer",
+      "team": "Minnesota Timberwolves",
+      "rookie": true,
+      "subset": "Base"
+    },
+    {
+      "card_number": "138",
+      "player": "Walter Clayton Jr.",
+      "team": "Memphis Grizzlies",
+      "rookie": true,
+      "subset": "Base"
+    },
+    {
+      "card_number": "139",
+      "player": "Nolan Traore",
+      "team": "Brooklyn Nets",
+      "rookie": true,
+      "subset": "Base"
+    },
+    {
+      "card_number": "140",
+      "player": "Kasparas Jakučionis",
+      "team": "Miami Heat",
+      "rookie": true,
+      "subset": "Base"
+    },
+    {
+      "card_number": "141",
+      "player": "Will Riley",
+      "team": "Washington Wizards",
+      "rookie": true,
+      "subset": "Base"
+    },
+    {
+      "card_number": "142",
+      "player": "Drake Powell",
+      "team": "Brooklyn Nets",
+      "rookie": true,
+      "subset": "Base"
+    },
+    {
+      "card_number": "143",
+      "player": "Asa Newell",
+      "team": "Atlanta Hawks",
+      "rookie": true,
+      "subset": "Base"
+    },
+    {
+      "card_number": "144",
+      "player": "Nique Clifford",
+      "team": "Sacramento Kings",
+      "rookie": true,
+      "subset": "Base"
+    },
+    {
+      "card_number": "145",
+      "player": "Jase Richardson",
+      "team": "Orlando Magic",
+      "rookie": true,
+      "subset": "Base"
+    },
+    {
+      "card_number": "146",
+      "player": "Ben Saraf",
+      "team": "Brooklyn Nets",
+      "rookie": true,
+      "subset": "Base"
+    },
+    {
+      "card_number": "147",
+      "player": "Danny Wolf",
+      "team": "Brooklyn Nets",
+      "rookie": true,
+      "subset": "Base"
+    },
+    {
+      "card_number": "148",
+      "player": "Hugo González",
+      "team": "Boston Celtics",
+      "rookie": true,
+      "subset": "Base"
+    },
+    {
+      "card_number": "149",
+      "player": "Liam McNeeley",
+      "team": "Charlotte Hornets",
+      "rookie": true,
+      "subset": "Base"
+    },
+    {
+      "card_number": "150",
+      "player": "Yanic Konan-Niederhäuser",
+      "team": "Los Angeles Clippers",
+      "rookie": true,
+      "subset": "Base"
+    },
+    {
+      "card_number": "151",
+      "player": "Rasheer Fleming",
+      "team": "Phoenix Suns",
+      "rookie": true,
+      "subset": "Base"
+    },
+    {
+      "card_number": "152",
+      "player": "Noah Penda",
+      "team": "Orlando Magic",
+      "rookie": true,
+      "subset": "Base"
+    },
+    {
+      "card_number": "153",
+      "player": "Sion James",
+      "team": "Charlotte Hornets",
+      "rookie": true,
+      "subset": "Base"
+    },
+    {
+      "card_number": "154",
+      "player": "Ryan Kalkbrenner",
+      "team": "Charlotte Hornets",
+      "rookie": true,
+      "subset": "Base"
+    },
+    {
+      "card_number": "155",
+      "player": "Johni Broome",
+      "team": "Philadelphia 76ers",
+      "rookie": true,
+      "subset": "Base"
+    },
+    {
+      "card_number": "156",
+      "player": "Adou Thiero",
+      "team": "Los Angeles Lakers",
+      "rookie": true,
+      "subset": "Base"
+    },
+    {
+      "card_number": "157",
+      "player": "Caleb Love",
+      "team": "Portland Trail Blazers",
+      "rookie": true,
+      "subset": "Base"
+    },
+    {
+      "card_number": "158",
+      "player": "Chaz Lanier",
+      "team": "Detroit Pistons",
+      "rookie": true,
+      "subset": "Base"
+    },
+    {
+      "card_number": "159",
+      "player": "Kam Jones",
+      "team": "Indiana Pacers",
+      "rookie": true,
+      "subset": "Base"
+    },
+    {
+      "card_number": "160",
+      "player": "Alijah Martin",
+      "team": "Toronto Raptors",
+      "rookie": true,
+      "subset": "Base"
+    },
+    {
+      "card_number": "161",
+      "player": "Micah Peavy",
+      "team": "New Orleans Pelicans",
+      "rookie": true,
+      "subset": "Base"
+    },
+    {
+      "card_number": "162",
+      "player": "Tyrese Proctor",
+      "team": "Cleveland Cavaliers",
+      "rookie": true,
+      "subset": "Base"
+    },
+    {
+      "card_number": "163",
+      "player": "Maxime Raynaud",
+      "team": "Sacramento Kings",
+      "rookie": true,
+      "subset": "Base"
+    },
+    {
+      "card_number": "164",
+      "player": "Jamir Watkins",
+      "team": "Washington Wizards",
+      "rookie": true,
+      "subset": "Base"
+    },
+    {
+      "card_number": "165",
+      "player": "Brooks Barnhizer",
+      "team": "Oklahoma City Thunder",
+      "rookie": true,
+      "subset": "Base"
+    },
+    {
+      "card_number": "166",
+      "player": "Javon Small",
+      "team": "Memphis Grizzlies",
+      "rookie": true,
+      "subset": "Base"
+    },
+    {
+      "card_number": "167",
+      "player": "Kobe Sanders",
+      "team": "Los Angeles Clippers",
+      "rookie": true,
+      "subset": "Base"
+    },
+    {
+      "card_number": "168",
+      "player": "Ryan Nembhard",
+      "team": "Dallas Mavericks",
+      "rookie": true,
+      "subset": "Base"
+    },
+    {
+      "card_number": "169",
+      "player": "John Tonje",
+      "team": "Utah Jazz",
+      "rookie": true,
+      "subset": "Base"
+    },
+    {
+      "card_number": "170",
+      "player": "Will Richard",
+      "team": "Golden State Warriors",
+      "rookie": true,
+      "subset": "Base"
+    },
+    {
+      "card_number": "171",
+      "player": "Vince Carter",
+      "team": "Toronto Raptors",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "172",
+      "player": "Baron Davis",
+      "team": "Golden State Warriors",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "173",
+      "player": "Jermaine O'Neal",
+      "team": "Indiana Pacers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "174",
+      "player": "Larry Johnson",
+      "team": "Charlotte Hornets",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "175",
+      "player": "Steve Francis",
+      "team": "Houston Rockets",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "176",
+      "player": "Joe Johnson",
+      "team": "Atlanta Hawks",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "177",
+      "player": "Gary Payton",
+      "team": "Seattle Supersonics",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "178",
+      "player": "Shaquille O'Neal",
+      "team": "Los Angeles Lakers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "179",
+      "player": "Dirk Nowitzki",
+      "team": "Dallas Mavericks",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "180",
+      "player": "Oscar Robertson",
+      "team": "Milwaukee Bucks",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "181",
+      "player": "Yao Ming",
+      "team": "Houston Rockets",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "182",
+      "player": "Kareem Abdul-Jabbar",
+      "team": "Los Angeles Lakers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "183",
+      "player": "Dwyane Wade",
+      "team": "Miami Heat",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "184",
+      "player": "Steve Nash",
+      "team": "Phoenix Suns",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "185",
+      "player": "Carmelo Anthony",
+      "team": "New York Knicks",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "186",
+      "player": "Larry Bird",
+      "team": "Boston Celtics",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "187",
+      "player": "Magic Johnson",
+      "team": "Los Angeles Lakers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "188",
+      "player": "Tracy McGrady",
+      "team": "Houston Rockets",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "189",
+      "player": "John Stockton",
+      "team": "Utah Jazz",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "190",
+      "player": "Manu Ginobili",
+      "team": "San Antonio Spurs",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "191",
+      "player": "Hakeem Olajuwon",
+      "team": "Houston Rockets",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "192",
+      "player": "Dwight Howard",
+      "team": "Orlando Magic",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "193",
+      "player": "Grant Hill",
+      "team": "Detroit Pistons",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "194",
+      "player": "Ray Allen",
+      "team": "Seattle Supersonics",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "195",
+      "player": "Jason Kidd",
+      "team": "New Jersey Nets",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "196",
+      "player": "Anfernee Hardaway",
+      "team": "Orlando Magic",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "197",
+      "player": "David Robinson",
+      "team": "San Antonio Spurs",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "198",
+      "player": "Dennis Rodman",
+      "team": "Chicago Bulls",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "199",
+      "player": "Dominique Wilkins",
+      "team": "Atlanta Hawks",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "200",
+      "player": "Rip Hamilton",
+      "team": "Detroit Pistons",
+      "rookie": false,
+      "subset": "Base"
+    }
+  ]
+}

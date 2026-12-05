@@ -1,0 +1,5438 @@
+{
+  "id": "2025-26-topps-chrome-sapphire-basketball",
+  "manufacturer": "Topps (Fanatics)",
+  "brand": "Topps Chrome Sapphire",
+  "name": "2025-26 Topps Chrome Sapphire Basketball",
+  "sport": "basketball",
+  "league": "NBA",
+  "season": "2025-26",
+  "release_date": null,
+  "release_notes": null,
+  "sources": [
+    "Official Topps checklist: 2025-26_Topps_Chrome_Basketball_Sapphire_Checklist.pdf"
+  ],
+  "data_status": "Imported from official Topps checklist on 2026-12-05. Formats/odds carried over from research data where the checklist has none.",
+  "totals": {
+    "cards_reported": 536,
+    "subsets_reported": 12,
+    "base": 300
+  },
+  "formats": [],
+  "subsets": [
+    {
+      "name": "Base Cards I",
+      "type": "base",
+      "card_count": 100,
+      "parallels": [],
+      "cards": [
+        {
+          "card_number": "1",
+          "player": "Pascal Siakam",
+          "team": "Indiana Pacers",
+          "rookie": false
+        },
+        {
+          "card_number": "2",
+          "player": "Zaccharie Risacher",
+          "team": "Atlanta Hawks",
+          "rookie": false
+        },
+        {
+          "card_number": "3",
+          "player": "Tyrese Haliburton",
+          "team": "Indiana Pacers",
+          "rookie": false
+        },
+        {
+          "card_number": "4",
+          "player": "Ty Jerome",
+          "team": "Cleveland Cavaliers",
+          "rookie": false
+        },
+        {
+          "card_number": "5",
+          "player": "Trae Young",
+          "team": "Atlanta Hawks",
+          "rookie": false
+        },
+        {
+          "card_number": "6",
+          "player": "Tobias Harris",
+          "team": "Detroit Pistons",
+          "rookie": false
+        },
+        {
+          "card_number": "7",
+          "player": "Tim Hardaway Jr.",
+          "team": "Detroit Pistons",
+          "rookie": false
+        },
+        {
+          "card_number": "8",
+          "player": "Tidjane Salaün",
+          "team": "Charlotte Hornets",
+          "rookie": false
+        },
+        {
+          "card_number": "9",
+          "player": "Terance Mann",
+          "team": "Atlanta Hawks",
+          "rookie": false
+        },
+        {
+          "card_number": "10",
+          "player": "Talen Horton-Tucker",
+          "team": "Chicago Bulls",
+          "rookie": false
+        },
+        {
+          "card_number": "11",
+          "player": "T.J. McConnell",
+          "team": "Indiana Pacers",
+          "rookie": false
+        },
+        {
+          "card_number": "12",
+          "player": "Steven Adams",
+          "team": "Houston Rockets",
+          "rookie": false
+        },
+        {
+          "card_number": "13",
+          "player": "Spencer Dinwiddie",
+          "team": "Dallas Mavericks",
+          "rookie": false
+        },
+        {
+          "card_number": "14",
+          "player": "Sam Hauser",
+          "team": "Boston Celtics",
+          "rookie": false
+        },
+        {
+          "card_number": "15",
+          "player": "Russell Westbrook",
+          "team": "Denver Nuggets",
+          "rookie": false
+        },
+        {
+          "card_number": "16",
+          "player": "Ron Holland II",
+          "team": "Detroit Pistons",
+          "rookie": false
+        },
+        {
+          "card_number": "17",
+          "player": "Amen Thompson",
+          "team": "Houston Rockets",
+          "rookie": false
+        },
+        {
+          "card_number": "18",
+          "player": "Payton Pritchard",
+          "team": "Boston Celtics",
+          "rookie": false
+        },
+        {
+          "card_number": "19",
+          "player": "P.J. Washington",
+          "team": "Dallas Mavericks",
+          "rookie": false
+        },
+        {
+          "card_number": "20",
+          "player": "Oshae Brissett",
+          "team": "Philadelphia 76ers",
+          "rookie": false
+        },
+        {
+          "card_number": "21",
+          "player": "Onyeka Okongwu",
+          "team": "Atlanta Hawks",
+          "rookie": false
+        },
+        {
+          "card_number": "22",
+          "player": "Norman Powell",
+          "team": "Los Angeles Clippers",
+          "rookie": false
+        },
+        {
+          "card_number": "23",
+          "player": "Noah Clowney",
+          "team": "Brooklyn Nets",
+          "rookie": false
+        },
+        {
+          "card_number": "24",
+          "player": "Nikola Vučević",
+          "team": "Chicago Bulls",
+          "rookie": false
+        },
+        {
+          "card_number": "25",
+          "player": "Nikola Jokić",
+          "team": "Denver Nuggets",
+          "rookie": false
+        },
+        {
+          "card_number": "26",
+          "player": "Nick Smith Jr.",
+          "team": "Charlotte Hornets",
+          "rookie": false
+        },
+        {
+          "card_number": "27",
+          "player": "Nic Claxton",
+          "team": "Brooklyn Nets",
+          "rookie": false
+        },
+        {
+          "card_number": "28",
+          "player": "Naji Marshall",
+          "team": "Dallas Mavericks",
+          "rookie": false
+        },
+        {
+          "card_number": "29",
+          "player": "Myles Turner",
+          "team": "Indiana Pacers",
+          "rookie": false
+        },
+        {
+          "card_number": "30",
+          "player": "Miles Bridges",
+          "team": "Charlotte Hornets",
+          "rookie": false
+        },
+        {
+          "card_number": "31",
+          "player": "Michael Porter Jr.",
+          "team": "Denver Nuggets",
+          "rookie": false
+        },
+        {
+          "card_number": "32",
+          "player": "Max Strus",
+          "team": "Cleveland Cavaliers",
+          "rookie": false
+        },
+        {
+          "card_number": "33",
+          "player": "Max Christie",
+          "team": "Dallas Mavericks",
+          "rookie": false
+        },
+        {
+          "card_number": "34",
+          "player": "Mark Williams",
+          "team": "Charlotte Hornets",
+          "rookie": false
+        },
+        {
+          "card_number": "35",
+          "player": "Marcus Sasser",
+          "team": "Detroit Pistons",
+          "rookie": false
+        },
+        {
+          "card_number": "36",
+          "player": "Malik Beasley",
+          "team": "Detroit Pistons",
+          "rookie": false
+        },
+        {
+          "card_number": "37",
+          "player": "Luke Kornet",
+          "team": "Boston Celtics",
+          "rookie": false
+        },
+        {
+          "card_number": "38",
+          "player": "Lonzo Ball",
+          "team": "Chicago Bulls",
+          "rookie": false
+        },
+        {
+          "card_number": "39",
+          "player": "LaMelo Ball",
+          "team": "Charlotte Hornets",
+          "rookie": false
+        },
+        {
+          "card_number": "40",
+          "player": "Kyrie Irving",
+          "team": "Dallas Mavericks",
+          "rookie": false
+        },
+        {
+          "card_number": "41",
+          "player": "Kristaps PORZINGIS",
+          "team": "Boston Celtics",
+          "rookie": false
+        },
+        {
+          "card_number": "42",
+          "player": "Klay Thompson",
+          "team": "Dallas Mavericks",
+          "rookie": false
+        },
+        {
+          "card_number": "43",
+          "player": "Kevin Huerter",
+          "team": "Chicago Bulls",
+          "rookie": false
+        },
+        {
+          "card_number": "44",
+          "player": "Kawhi Leonard",
+          "team": "Los Angeles Clippers",
+          "rookie": false
+        },
+        {
+          "card_number": "45",
+          "player": "K.J. Simpson Jr.",
+          "team": "Charlotte Hornets",
+          "rookie": false
+        },
+        {
+          "card_number": "46",
+          "player": "Jrue Holiday",
+          "team": "Boston Celtics",
+          "rookie": false
+        },
+        {
+          "card_number": "47",
+          "player": "Josh Green",
+          "team": "Charlotte Hornets",
+          "rookie": false
+        },
+        {
+          "card_number": "48",
+          "player": "Josh Giddey",
+          "team": "Chicago Bulls",
+          "rookie": false
+        },
+        {
+          "card_number": "49",
+          "player": "Jayson Tatum",
+          "team": "Boston Celtics",
+          "rookie": false
+        },
+        {
+          "card_number": "50",
+          "player": "Jaylon Tyson",
+          "team": "Cleveland Cavaliers",
+          "rookie": false
+        },
+        {
+          "card_number": "51",
+          "player": "Jaylen Brown",
+          "team": "Boston Celtics",
+          "rookie": false
+        },
+        {
+          "card_number": "52",
+          "player": "Jarrett Allen",
+          "team": "Cleveland Cavaliers",
+          "rookie": false
+        },
+        {
+          "card_number": "53",
+          "player": "Jarace Walker",
+          "team": "Indiana Pacers",
+          "rookie": false
+        },
+        {
+          "card_number": "54",
+          "player": "James Harden",
+          "team": "Los Angeles Clippers",
+          "rookie": false
+        },
+        {
+          "card_number": "55",
+          "player": "Jamal Murray",
+          "team": "Denver Nuggets",
+          "rookie": false
+        },
+        {
+          "card_number": "56",
+          "player": "Jalen Johnson",
+          "team": "Atlanta Hawks",
+          "rookie": false
+        },
+        {
+          "card_number": "57",
+          "player": "Jalen Duren",
+          "team": "Detroit Pistons",
+          "rookie": false
+        },
+        {
+          "card_number": "58",
+          "player": "Jalen Green",
+          "team": "Houston Rockets",
+          "rookie": false
+        },
+        {
+          "card_number": "59",
+          "player": "Jae'Sean Tate",
+          "team": "Houston Rockets",
+          "rookie": false
+        },
+        {
+          "card_number": "60",
+          "player": "Jaden Hardy",
+          "team": "Dallas Mavericks",
+          "rookie": false
+        },
+        {
+          "card_number": "61",
+          "player": "Jaden Ivey",
+          "team": "Detroit Pistons",
+          "rookie": false
+        },
+        {
+          "card_number": "62",
+          "player": "Jabari Smith Jr.",
+          "team": "Houston Rockets",
+          "rookie": false
+        },
+        {
+          "card_number": "63",
+          "player": "Ivica Zubac",
+          "team": "Los Angeles Clippers",
+          "rookie": false
+        },
+        {
+          "card_number": "64",
+          "player": "Ausar Thompson",
+          "team": "Detroit Pistons",
+          "rookie": false
+        },
+        {
+          "card_number": "65",
+          "player": "Grant Williams",
+          "team": "Charlotte Hornets",
+          "rookie": false
+        },
+        {
+          "card_number": "66",
+          "player": "Fred VanVleet",
+          "team": "Houston Rockets",
+          "rookie": false
+        },
+        {
+          "card_number": "67",
+          "player": "Evan Mobley",
+          "team": "Cleveland Cavaliers",
+          "rookie": false
+        },
+        {
+          "card_number": "68",
+          "player": "Dyson Daniels",
+          "team": "Atlanta Hawks",
+          "rookie": false
+        },
+        {
+          "card_number": "69",
+          "player": "Donovan Mitchell",
+          "team": "Cleveland Cavaliers",
+          "rookie": false
+        },
+        {
+          "card_number": "70",
+          "player": "Dillon Brooks",
+          "team": "Houston Rockets",
+          "rookie": false
+        },
+        {
+          "card_number": "71",
+          "player": "Derrick White",
+          "team": "Boston Celtics",
+          "rookie": false
+        },
+        {
+          "card_number": "72",
+          "player": "Dereck Lively II",
+          "team": "Dallas Mavericks",
+          "rookie": false
+        },
+        {
+          "card_number": "73",
+          "player": "De'Andre Hunter",
+          "team": "Cleveland Cavaliers",
+          "rookie": false
+        },
+        {
+          "card_number": "74",
+          "player": "Day'Ron Sharpe",
+          "team": "Brooklyn Nets",
+          "rookie": false
+        },
+        {
+          "card_number": "75",
+          "player": "DaRon Holmes II",
+          "team": "Denver Nuggets",
+          "rookie": false
+        },
+        {
+          "card_number": "76",
+          "player": "Darius Garland",
+          "team": "Cleveland Cavaliers",
+          "rookie": false
+        },
+        {
+          "card_number": "77",
+          "player": "Dario Šarić",
+          "team": "Denver Nuggets",
+          "rookie": false
+        },
+        {
+          "card_number": "78",
+          "player": "Daniel Gafford",
+          "team": "Dallas Mavericks",
+          "rookie": false
+        },
+        {
+          "card_number": "79",
+          "player": "D'Angelo Russell",
+          "team": "Brooklyn Nets",
+          "rookie": false
+        },
+        {
+          "card_number": "80",
+          "player": "Coby White",
+          "team": "Chicago Bulls",
+          "rookie": false
+        },
+        {
+          "card_number": "81",
+          "player": "Clint Capela",
+          "team": "Atlanta Hawks",
+          "rookie": false
+        },
+        {
+          "card_number": "82",
+          "player": "Christian Braun",
+          "team": "Denver Nuggets",
+          "rookie": false
+        },
+        {
+          "card_number": "83",
+          "player": "Chris Duarte",
+          "team": "Chicago Bulls",
+          "rookie": false
+        },
+        {
+          "card_number": "84",
+          "player": "Cameron Johnson",
+          "team": "Brooklyn Nets",
+          "rookie": false
+        },
+        {
+          "card_number": "85",
+          "player": "Cam Thomas",
+          "team": "Brooklyn Nets",
+          "rookie": false
+        },
+        {
+          "card_number": "86",
+          "player": "Cam Whitmore",
+          "team": "Houston Rockets",
+          "rookie": false
+        },
+        {
+          "card_number": "87",
+          "player": "Caleb Martin",
+          "team": "Dallas Mavericks",
+          "rookie": false
+        },
+        {
+          "card_number": "88",
+          "player": "Cade Cunningham",
+          "team": "Detroit Pistons",
+          "rookie": false
+        },
+        {
+          "card_number": "89",
+          "player": "Brandon Miller",
+          "team": "Charlotte Hornets",
+          "rookie": false
+        },
+        {
+          "card_number": "90",
+          "player": "Bones Hyland",
+          "team": "Minnesota Timberwolves",
+          "rookie": false
+        },
+        {
+          "card_number": "91",
+          "player": "Dariq Whitehead",
+          "team": "Brooklyn Nets",
+          "rookie": false
+        },
+        {
+          "card_number": "92",
+          "player": "Bogdan Bogdanović",
+          "team": "Los Angeles Clippers",
+          "rookie": false
+        },
+        {
+          "card_number": "93",
+          "player": "Bennedict Mathurin",
+          "team": "Indiana Pacers",
+          "rookie": false
+        },
+        {
+          "card_number": "94",
+          "player": "Ben Sheppard",
+          "team": "Indiana Pacers",
+          "rookie": false
+        },
+        {
+          "card_number": "95",
+          "player": "Ayo Dosunmu",
+          "team": "Chicago Bulls",
+          "rookie": false
+        },
+        {
+          "card_number": "96",
+          "player": "Anthony Davis",
+          "team": "Dallas Mavericks",
+          "rookie": false
+        },
+        {
+          "card_number": "97",
+          "player": "Andrew Nembhard",
+          "team": "Indiana Pacers",
+          "rookie": false
+        },
+        {
+          "card_number": "98",
+          "player": "Alperen Sengun",
+          "team": "Houston Rockets",
+          "rookie": false
+        },
+        {
+          "card_number": "99",
+          "player": "Al Horford",
+          "team": "Boston Celtics",
+          "rookie": false
+        },
+        {
+          "card_number": "100",
+          "player": "Aaron Gordon",
+          "team": "Denver Nuggets",
+          "rookie": false
+        }
+      ]
+    },
+    {
+      "name": "Base Cards II",
+      "type": "base",
+      "card_count": 100,
+      "parallels": [],
+      "cards": [
+        {
+          "card_number": "101",
+          "player": "Jalen Brunson",
+          "team": "New York Knicks",
+          "rookie": false
+        },
+        {
+          "card_number": "102",
+          "player": "Yves Missi",
+          "team": "New Orleans Pelicans",
+          "rookie": false
+        },
+        {
+          "card_number": "103",
+          "player": "Anthony Black",
+          "team": "Orlando Magic",
+          "rookie": false
+        },
+        {
+          "card_number": "104",
+          "player": "Trey Murphy III",
+          "team": "New Orleans Pelicans",
+          "rookie": false
+        },
+        {
+          "card_number": "105",
+          "player": "Jaylin Williams",
+          "team": "Oklahoma City Thunder",
+          "rookie": false
+        },
+        {
+          "card_number": "106",
+          "player": "Mason Plumlee",
+          "team": "Phoenix Suns",
+          "rookie": false
+        },
+        {
+          "card_number": "107",
+          "player": "Grayson Allen",
+          "team": "Phoenix Suns",
+          "rookie": false
+        },
+        {
+          "card_number": "108",
+          "player": "Antonio Reeves",
+          "team": "New Orleans Pelicans",
+          "rookie": false
+        },
+        {
+          "card_number": "109",
+          "player": "Oso Ighodaro",
+          "team": "Phoenix Suns",
+          "rookie": false
+        },
+        {
+          "card_number": "110",
+          "player": "Gary Trent Jr.",
+          "team": "Milwaukee Bucks",
+          "rookie": false
+        },
+        {
+          "card_number": "111",
+          "player": "Pacôme Dadiet",
+          "team": "New York Knicks",
+          "rookie": false
+        },
+        {
+          "card_number": "112",
+          "player": "Terry Rozier III",
+          "team": "Miami Heat",
+          "rookie": false
+        },
+        {
+          "card_number": "113",
+          "player": "Wendell Carter Jr.",
+          "team": "Orlando Magic",
+          "rookie": false
+        },
+        {
+          "card_number": "114",
+          "player": "Kelly Oubre Jr.",
+          "team": "Philadelphia 76ers",
+          "rookie": false
+        },
+        {
+          "card_number": "115",
+          "player": "Jalen Suggs",
+          "team": "Orlando Magic",
+          "rookie": false
+        },
+        {
+          "card_number": "116",
+          "player": "Franz Wagner",
+          "team": "Orlando Magic",
+          "rookie": false
+        },
+        {
+          "card_number": "117",
+          "player": "Luke Kennard",
+          "team": "Memphis Grizzlies",
+          "rookie": false
+        },
+        {
+          "card_number": "118",
+          "player": "Kyle Kuzma",
+          "team": "Milwaukee Bucks",
+          "rookie": false
+        },
+        {
+          "card_number": "119",
+          "player": "Gabe Vincent",
+          "team": "Los Angeles Lakers",
+          "rookie": false
+        },
+        {
+          "card_number": "120",
+          "player": "Herbert Jones",
+          "team": "New Orleans Pelicans",
+          "rookie": false
+        },
+        {
+          "card_number": "121",
+          "player": "Isaiah Joe",
+          "team": "Oklahoma City Thunder",
+          "rookie": false
+        },
+        {
+          "card_number": "122",
+          "player": "Anfernee Simons",
+          "team": "Portland Trail Blazers",
+          "rookie": false
+        },
+        {
+          "card_number": "123",
+          "player": "Julius Randle",
+          "team": "Minnesota Timberwolves",
+          "rookie": false
+        },
+        {
+          "card_number": "124",
+          "player": "Bobby Portis",
+          "team": "Milwaukee Bucks",
+          "rookie": false
+        },
+        {
+          "card_number": "125",
+          "player": "Jaxson Hayes",
+          "team": "Los Angeles Lakers",
+          "rookie": false
+        },
+        {
+          "card_number": "126",
+          "player": "Austin Reaves",
+          "team": "Los Angeles Lakers",
+          "rookie": false
+        },
+        {
+          "card_number": "127",
+          "player": "LeBron James",
+          "team": "Los Angeles Lakers",
+          "rookie": false
+        },
+        {
+          "card_number": "128",
+          "player": "Zach Edey",
+          "team": "Memphis Grizzlies",
+          "rookie": false
+        },
+        {
+          "card_number": "129",
+          "player": "Kel'el Ware",
+          "team": "Miami Heat",
+          "rookie": false
+        },
+        {
+          "card_number": "130",
+          "player": "Dalton Knecht",
+          "team": "Los Angeles Lakers",
+          "rookie": false
+        },
+        {
+          "card_number": "131",
+          "player": "OG Anunoby",
+          "team": "New York Knicks",
+          "rookie": false
+        },
+        {
+          "card_number": "132",
+          "player": "Mike Conley",
+          "team": "Minnesota Timberwolves",
+          "rookie": false
+        },
+        {
+          "card_number": "133",
+          "player": "Brandon Clarke",
+          "team": "Memphis Grizzlies",
+          "rookie": false
+        },
+        {
+          "card_number": "134",
+          "player": "Chet Holmgren",
+          "team": "Oklahoma City Thunder",
+          "rookie": false
+        },
+        {
+          "card_number": "135",
+          "player": "Thaddeus Young",
+          "team": "Phoenix Suns",
+          "rookie": false
+        },
+        {
+          "card_number": "136",
+          "player": "CJ McCollum",
+          "team": "New Orleans Pelicans",
+          "rookie": false
+        },
+        {
+          "card_number": "137",
+          "player": "Giannis Antetokounmpo",
+          "team": "Milwaukee Bucks",
+          "rookie": false
+        },
+        {
+          "card_number": "138",
+          "player": "Bam Adebayo",
+          "team": "Miami Heat",
+          "rookie": false
+        },
+        {
+          "card_number": "139",
+          "player": "Tyler Kolek",
+          "team": "New York Knicks",
+          "rookie": false
+        },
+        {
+          "card_number": "140",
+          "player": "Paolo Banchero",
+          "team": "Orlando Magic",
+          "rookie": false
+        },
+        {
+          "card_number": "141",
+          "player": "Shai Gilgeous-Alexander",
+          "team": "Oklahoma City Thunder",
+          "rookie": false
+        },
+        {
+          "card_number": "142",
+          "player": "Joe Ingles",
+          "team": "Minnesota Timberwolves",
+          "rookie": false
+        },
+        {
+          "card_number": "143",
+          "player": "Kentavious Caldwell-Pope",
+          "team": "Orlando Magic",
+          "rookie": false
+        },
+        {
+          "card_number": "144",
+          "player": "Jose Alvarado",
+          "team": "New Orleans Pelicans",
+          "rookie": false
+        },
+        {
+          "card_number": "145",
+          "player": "Donte DiVincenzo",
+          "team": "Minnesota Timberwolves",
+          "rookie": false
+        },
+        {
+          "card_number": "146",
+          "player": "Tyus Jones",
+          "team": "Phoenix Suns",
+          "rookie": false
+        },
+        {
+          "card_number": "147",
+          "player": "Taurean Prince",
+          "team": "Milwaukee Bucks",
+          "rookie": false
+        },
+        {
+          "card_number": "148",
+          "player": "Rui Hachimura",
+          "team": "Los Angeles Lakers",
+          "rookie": false
+        },
+        {
+          "card_number": "149",
+          "player": "Joel Embiid",
+          "team": "Philadelphia 76ers",
+          "rookie": false
+        },
+        {
+          "card_number": "150",
+          "player": "Shaedon Sharpe",
+          "team": "Portland Trail Blazers",
+          "rookie": false
+        },
+        {
+          "card_number": "151",
+          "player": "Anthony Edwards",
+          "team": "Minnesota Timberwolves",
+          "rookie": false
+        },
+        {
+          "card_number": "152",
+          "player": "Kyle Lowry",
+          "team": "Philadelphia 76ers",
+          "rookie": false
+        },
+        {
+          "card_number": "153",
+          "player": "Damian Lillard",
+          "team": "Milwaukee Bucks",
+          "rookie": false
+        },
+        {
+          "card_number": "154",
+          "player": "Jarred Vanderbilt",
+          "team": "Los Angeles Lakers",
+          "rookie": false
+        },
+        {
+          "card_number": "155",
+          "player": "Kevin Durant",
+          "team": "Houston Rockets",
+          "rookie": false
+        },
+        {
+          "card_number": "156",
+          "player": "Naz Reid",
+          "team": "Minnesota Timberwolves",
+          "rookie": false
+        },
+        {
+          "card_number": "157",
+          "player": "Maxi Kleber",
+          "team": "Los Angeles Lakers",
+          "rookie": false
+        },
+        {
+          "card_number": "158",
+          "player": "Ja Morant",
+          "team": "Memphis Grizzlies",
+          "rookie": false
+        },
+        {
+          "card_number": "159",
+          "player": "Brook Lopez",
+          "team": "Milwaukee Bucks",
+          "rookie": false
+        },
+        {
+          "card_number": "160",
+          "player": "Josh Hart",
+          "team": "New York Knicks",
+          "rookie": false
+        },
+        {
+          "card_number": "161",
+          "player": "Jaime Jaquez Jr.",
+          "team": "Miami Heat",
+          "rookie": false
+        },
+        {
+          "card_number": "162",
+          "player": "Rob Dillingham",
+          "team": "Minnesota Timberwolves",
+          "rookie": false
+        },
+        {
+          "card_number": "163",
+          "player": "Jaren Jackson Jr.",
+          "team": "Memphis Grizzlies",
+          "rookie": false
+        },
+        {
+          "card_number": "164",
+          "player": "Bol Bol",
+          "team": "Phoenix Suns",
+          "rookie": false
+        },
+        {
+          "card_number": "165",
+          "player": "Rudy Gobert",
+          "team": "Minnesota Timberwolves",
+          "rookie": false
+        },
+        {
+          "card_number": "166",
+          "player": "Scoot Henderson",
+          "team": "Portland Trail Blazers",
+          "rookie": false
+        },
+        {
+          "card_number": "167",
+          "player": "Jonathan Isaac",
+          "team": "Orlando Magic",
+          "rookie": false
+        },
+        {
+          "card_number": "168",
+          "player": "Deandre Ayton",
+          "team": "Portland Trail Blazers",
+          "rookie": false
+        },
+        {
+          "card_number": "169",
+          "player": "Matisse Thybulle",
+          "team": "Portland Trail Blazers",
+          "rookie": false
+        },
+        {
+          "card_number": "170",
+          "player": "Alex Caruso",
+          "team": "Oklahoma City Thunder",
+          "rookie": false
+        },
+        {
+          "card_number": "171",
+          "player": "Paul George",
+          "team": "Philadelphia 76ers",
+          "rookie": false
+        },
+        {
+          "card_number": "172",
+          "player": "Nikola Jović",
+          "team": "Miami Heat",
+          "rookie": false
+        },
+        {
+          "card_number": "173",
+          "player": "Tristan da Silva",
+          "team": "Orlando Magic",
+          "rookie": false
+        },
+        {
+          "card_number": "174",
+          "player": "Desmond Bane",
+          "team": "Memphis Grizzlies",
+          "rookie": false
+        },
+        {
+          "card_number": "175",
+          "player": "Cole Anthony",
+          "team": "Orlando Magic",
+          "rookie": false
+        },
+        {
+          "card_number": "176",
+          "player": "Jaden McDaniels",
+          "team": "Minnesota Timberwolves",
+          "rookie": false
+        },
+        {
+          "card_number": "177",
+          "player": "Luguentz Dort",
+          "team": "Oklahoma City Thunder",
+          "rookie": false
+        },
+        {
+          "card_number": "178",
+          "player": "Ryan Dunn",
+          "team": "Phoenix Suns",
+          "rookie": false
+        },
+        {
+          "card_number": "179",
+          "player": "Karl-Anthony Towns",
+          "team": "New York Knicks",
+          "rookie": false
+        },
+        {
+          "card_number": "180",
+          "player": "Andrew Wiggins",
+          "team": "Miami Heat",
+          "rookie": false
+        },
+        {
+          "card_number": "181",
+          "player": "Isaiah Hartenstein",
+          "team": "Oklahoma City Thunder",
+          "rookie": false
+        },
+        {
+          "card_number": "182",
+          "player": "Bronny James Jr.",
+          "team": "Los Angeles Lakers",
+          "rookie": false
+        },
+        {
+          "card_number": "183",
+          "player": "Adem Bona",
+          "team": "Philadelphia 76ers",
+          "rookie": false
+        },
+        {
+          "card_number": "184",
+          "player": "Eric Gordon",
+          "team": "Philadelphia 76ers",
+          "rookie": false
+        },
+        {
+          "card_number": "185",
+          "player": "Tyrese Maxey",
+          "team": "Philadelphia 76ers",
+          "rookie": false
+        },
+        {
+          "card_number": "186",
+          "player": "Dejounte Murray",
+          "team": "New Orleans Pelicans",
+          "rookie": false
+        },
+        {
+          "card_number": "187",
+          "player": "Jalen Williams",
+          "team": "Oklahoma City Thunder",
+          "rookie": false
+        },
+        {
+          "card_number": "188",
+          "player": "Tyler Herro",
+          "team": "Miami Heat",
+          "rookie": false
+        },
+        {
+          "card_number": "189",
+          "player": "Pelle Larsson",
+          "team": "Miami Heat",
+          "rookie": false
+        },
+        {
+          "card_number": "190",
+          "player": "Pat Connaughton",
+          "team": "Milwaukee Bucks",
+          "rookie": false
+        },
+        {
+          "card_number": "191",
+          "player": "Cason Wallace",
+          "team": "Oklahoma City Thunder",
+          "rookie": false
+        },
+        {
+          "card_number": "192",
+          "player": "Dorian Finney-Smith",
+          "team": "Los Angeles Lakers",
+          "rookie": false
+        },
+        {
+          "card_number": "193",
+          "player": "Nickeil Alexander-Walker",
+          "team": "Minnesota Timberwolves",
+          "rookie": false
+        },
+        {
+          "card_number": "194",
+          "player": "Bradley Beal",
+          "team": "Phoenix Suns",
+          "rookie": false
+        },
+        {
+          "card_number": "195",
+          "player": "Devin Booker",
+          "team": "Phoenix Suns",
+          "rookie": false
+        },
+        {
+          "card_number": "196",
+          "player": "Aaron Wiggins",
+          "team": "Oklahoma City Thunder",
+          "rookie": false
+        },
+        {
+          "card_number": "197",
+          "player": "Quentin Grimes",
+          "team": "Philadelphia 76ers",
+          "rookie": false
+        },
+        {
+          "card_number": "198",
+          "player": "Terrence Shannon Jr.",
+          "team": "Minnesota Timberwolves",
+          "rookie": false
+        },
+        {
+          "card_number": "199",
+          "player": "GG Jackson II",
+          "team": "Memphis Grizzlies",
+          "rookie": false
+        },
+        {
+          "card_number": "200",
+          "player": "Jaylen Wells",
+          "team": "Memphis Grizzlies",
+          "rookie": false
+        }
+      ]
+    },
+    {
+      "name": "Base Cards III",
+      "type": "base",
+      "card_count": 100,
+      "parallels": [],
+      "cards": [
+        {
+          "card_number": "201",
+          "player": "Stephen Curry",
+          "team": "Golden State Warriors",
+          "rookie": false
+        },
+        {
+          "card_number": "202",
+          "player": "Devin Vassell",
+          "team": "San Antonio Spurs",
+          "rookie": false
+        },
+        {
+          "card_number": "203",
+          "player": "Scottie Barnes",
+          "team": "Toronto Raptors",
+          "rookie": false
+        },
+        {
+          "card_number": "204",
+          "player": "Khris Middleton",
+          "team": "Washington Wizards",
+          "rookie": false
+        },
+        {
+          "card_number": "205",
+          "player": "Walker Kessler",
+          "team": "Utah Jazz",
+          "rookie": false
+        },
+        {
+          "card_number": "206",
+          "player": "Jonas Valančiūnas",
+          "team": "Sacramento Kings",
+          "rookie": false
+        },
+        {
+          "card_number": "207",
+          "player": "Jordan Poole",
+          "team": "Washington Wizards",
+          "rookie": false
+        },
+        {
+          "card_number": "208",
+          "player": "Bilal Coulibaly",
+          "team": "Washington Wizards",
+          "rookie": false
+        },
+        {
+          "card_number": "209",
+          "player": "Jimmy Butler III",
+          "team": "Golden State Warriors",
+          "rookie": false
+        },
+        {
+          "card_number": "210",
+          "player": "Collin Sexton",
+          "team": "Utah Jazz",
+          "rookie": false
+        },
+        {
+          "card_number": "211",
+          "player": "Jonathan Kuminga",
+          "team": "Golden State Warriors",
+          "rookie": false
+        },
+        {
+          "card_number": "212",
+          "player": "Immanuel Quickley",
+          "team": "Toronto Raptors",
+          "rookie": false
+        },
+        {
+          "card_number": "213",
+          "player": "Kyle Filipowski",
+          "team": "Utah Jazz",
+          "rookie": false
+        },
+        {
+          "card_number": "214",
+          "player": "Gradey Dick",
+          "team": "Toronto Raptors",
+          "rookie": false
+        },
+        {
+          "card_number": "215",
+          "player": "Buddy Hield",
+          "team": "Golden State Warriors",
+          "rookie": false
+        },
+        {
+          "card_number": "216",
+          "player": "Harrison Barnes",
+          "team": "San Antonio Spurs",
+          "rookie": false
+        },
+        {
+          "card_number": "217",
+          "player": "Kris Murray",
+          "team": "Portland Trailblazers",
+          "rookie": false
+        },
+        {
+          "card_number": "218",
+          "player": "Alex Sarr",
+          "team": "Washington Wizards",
+          "rookie": false
+        },
+        {
+          "card_number": "219",
+          "player": "Chris Paul",
+          "team": "San Antonio Spurs",
+          "rookie": false
+        },
+        {
+          "card_number": "220",
+          "player": "Keldon Johnson",
+          "team": "San Antonio Spurs",
+          "rookie": false
+        },
+        {
+          "card_number": "221",
+          "player": "Victor Wembanyama",
+          "team": "San Antonio Spurs",
+          "rookie": false
+        },
+        {
+          "card_number": "222",
+          "player": "Harrison Ingram",
+          "team": "San Antonio Spurs",
+          "rookie": false
+        },
+        {
+          "card_number": "223",
+          "player": "Dwight Powell",
+          "team": "Dallas Mavericks",
+          "rookie": false
+        },
+        {
+          "card_number": "224",
+          "player": "Marcus Smart",
+          "team": "Washington Wizards",
+          "rookie": false
+        },
+        {
+          "card_number": "225",
+          "player": "RJ Barrett",
+          "team": "Toronto Raptors",
+          "rookie": false
+        },
+        {
+          "card_number": "226",
+          "player": "Sidy Cissoko",
+          "team": "Portland Trailblazers",
+          "rookie": false
+        },
+        {
+          "card_number": "227",
+          "player": "Keegan Murray",
+          "team": "Sacramento Kings",
+          "rookie": false
+        },
+        {
+          "card_number": "228",
+          "player": "Stephon Castle",
+          "team": "San Antonio Spurs",
+          "rookie": false
+        },
+        {
+          "card_number": "229",
+          "player": "Domantas Sabonis",
+          "team": "Sacramento Kings",
+          "rookie": false
+        },
+        {
+          "card_number": "230",
+          "player": "Jake LaRavia",
+          "team": "Sacramento Kings",
+          "rookie": false
+        },
+        {
+          "card_number": "231",
+          "player": "Matas Buzelis",
+          "team": "Chicago Bulls",
+          "rookie": false
+        },
+        {
+          "card_number": "232",
+          "player": "Zach LaVine",
+          "team": "Sacramento Kings",
+          "rookie": false
+        },
+        {
+          "card_number": "233",
+          "player": "De'Aaron Fox",
+          "team": "San Antonio Spurs",
+          "rookie": false
+        },
+        {
+          "card_number": "234",
+          "player": "Draymond Green",
+          "team": "Golden State Warriors",
+          "rookie": false
+        },
+        {
+          "card_number": "235",
+          "player": "Keyonte George",
+          "team": "Utah Jazz",
+          "rookie": false
+        },
+        {
+          "card_number": "236",
+          "player": "Richaun Holmes",
+          "team": "Washington Wizards",
+          "rookie": false
+        },
+        {
+          "card_number": "237",
+          "player": "Kyshawn George",
+          "team": "Washington Wizards",
+          "rookie": false
+        },
+        {
+          "card_number": "238",
+          "player": "Lauri Markkanen",
+          "team": "Utah Jazz",
+          "rookie": false
+        },
+        {
+          "card_number": "239",
+          "player": "Jeremy Sochan",
+          "team": "San Antonio Spurs",
+          "rookie": false
+        },
+        {
+          "card_number": "240",
+          "player": "DeMar DeRozan",
+          "team": "Sacramento Kings",
+          "rookie": false
+        },
+        {
+          "card_number": "241",
+          "player": "Dwyane Wade",
+          "team": "Miami Heat",
+          "rookie": false
+        },
+        {
+          "card_number": "242",
+          "player": "Shaquille O'Neal",
+          "team": "Los Angeles Lakers",
+          "rookie": false
+        },
+        {
+          "card_number": "243",
+          "player": "Larry Bird",
+          "team": "Boston Celtics",
+          "rookie": false
+        },
+        {
+          "card_number": "244",
+          "player": "Magic Johnson",
+          "team": "Los Angeles Lakers",
+          "rookie": false
+        },
+        {
+          "card_number": "245",
+          "player": "Tracy McGrady",
+          "team": "Orlando Magic",
+          "rookie": false
+        },
+        {
+          "card_number": "246",
+          "player": "Dirk Nowitzki",
+          "team": "Dallas Mavericks",
+          "rookie": false
+        },
+        {
+          "card_number": "247",
+          "player": "Kevin Garnett",
+          "team": "Boston Celtics",
+          "rookie": false
+        },
+        {
+          "card_number": "248",
+          "player": "Carmelo Anthony",
+          "team": "New York Knicks",
+          "rookie": false
+        },
+        {
+          "card_number": "249",
+          "player": "Rick Barry",
+          "team": "Golden State Warriors",
+          "rookie": false
+        },
+        {
+          "card_number": "250",
+          "player": "John Stockton",
+          "team": "Utah Jazz",
+          "rookie": false
+        },
+        {
+          "card_number": "251",
+          "player": "Cooper Flagg",
+          "team": "Dallas Mavericks",
+          "rookie": true
+        },
+        {
+          "card_number": "252",
+          "player": "Dylan Harper",
+          "team": "San Antonio Spurs",
+          "rookie": true
+        },
+        {
+          "card_number": "253",
+          "player": "VJ Edgecombe",
+          "team": "Philadelphia 76ers",
+          "rookie": true
+        },
+        {
+          "card_number": "254",
+          "player": "Kon Knueppel",
+          "team": "Charlotte Hornets",
+          "rookie": true
+        },
+        {
+          "card_number": "255",
+          "player": "Ace Bailey",
+          "team": "Utah Jazz",
+          "rookie": true
+        },
+        {
+          "card_number": "256",
+          "player": "Tre Johnson III",
+          "team": "Washington Wizards",
+          "rookie": true
+        },
+        {
+          "card_number": "257",
+          "player": "Jeremiah Fears",
+          "team": "New Orleans Pelicans",
+          "rookie": true
+        },
+        {
+          "card_number": "258",
+          "player": "Egor Dëmin",
+          "team": "Brooklyn Nets",
+          "rookie": true
+        },
+        {
+          "card_number": "259",
+          "player": "Collin Murray-Boyles",
+          "team": "Toronto Raptors",
+          "rookie": true
+        },
+        {
+          "card_number": "260",
+          "player": "Khaman Maluach",
+          "team": "Phoenix Suns",
+          "rookie": true
+        },
+        {
+          "card_number": "261",
+          "player": "Cedric Coward",
+          "team": "Memphis Grizzlies",
+          "rookie": true
+        },
+        {
+          "card_number": "262",
+          "player": "Noa Essengue",
+          "team": "Chicago Bulls",
+          "rookie": true
+        },
+        {
+          "card_number": "263",
+          "player": "Derik Queen",
+          "team": "New Orleans Pelicans",
+          "rookie": true
+        },
+        {
+          "card_number": "264",
+          "player": "Carter Bryant",
+          "team": "San Antonio Spurs",
+          "rookie": true
+        },
+        {
+          "card_number": "265",
+          "player": "Thomas Sorber",
+          "team": "Oklahoma City Thunder",
+          "rookie": true
+        },
+        {
+          "card_number": "266",
+          "player": "Yang Hansen",
+          "team": "Portland Trail Blazers",
+          "rookie": true
+        },
+        {
+          "card_number": "267",
+          "player": "Joan Beringer",
+          "team": "Minnesota Timberwolves",
+          "rookie": true
+        },
+        {
+          "card_number": "268",
+          "player": "Walter Clayton Jr.",
+          "team": "Utah Jazz",
+          "rookie": true
+        },
+        {
+          "card_number": "269",
+          "player": "Nolan Traore",
+          "team": "Brooklyn Nets",
+          "rookie": true
+        },
+        {
+          "card_number": "270",
+          "player": "Kasparas Jakučionis",
+          "team": "Miami Heat",
+          "rookie": true
+        },
+        {
+          "card_number": "271",
+          "player": "Will Riley",
+          "team": "Washington Wizards",
+          "rookie": true
+        },
+        {
+          "card_number": "272",
+          "player": "Drake Powell",
+          "team": "Brooklyn Nets",
+          "rookie": true
+        },
+        {
+          "card_number": "273",
+          "player": "Asa Newell",
+          "team": "Atlanta Hawks",
+          "rookie": true
+        },
+        {
+          "card_number": "274",
+          "player": "Nique Clifford",
+          "team": "Sacramento Kings",
+          "rookie": true
+        },
+        {
+          "card_number": "275",
+          "player": "Jase Richardson",
+          "team": "Orlando Magic",
+          "rookie": true
+        },
+        {
+          "card_number": "276",
+          "player": "Ben Saraf",
+          "team": "Brooklyn Nets",
+          "rookie": true
+        },
+        {
+          "card_number": "277",
+          "player": "Danny Wolf",
+          "team": "Brooklyn Nets",
+          "rookie": true
+        },
+        {
+          "card_number": "278",
+          "player": "Hugo González",
+          "team": "Boston Celtics",
+          "rookie": true
+        },
+        {
+          "card_number": "279",
+          "player": "Liam McNeeley",
+          "team": "Charlotte Hornets",
+          "rookie": true
+        },
+        {
+          "card_number": "280",
+          "player": "Yanic Konan-Niederhäuser",
+          "team": "Los Angeles Clippers",
+          "rookie": true
+        },
+        {
+          "card_number": "281",
+          "player": "Rasheer Fleming",
+          "team": "Phoenix Suns",
+          "rookie": true
+        },
+        {
+          "card_number": "282",
+          "player": "Noah Penda",
+          "team": "Orlando Magic",
+          "rookie": true
+        },
+        {
+          "card_number": "283",
+          "player": "Sion James",
+          "team": "Charlotte Hornets",
+          "rookie": true
+        },
+        {
+          "card_number": "284",
+          "player": "Ryan Kalkbrenner",
+          "team": "Charlotte Hornets",
+          "rookie": true
+        },
+        {
+          "card_number": "285",
+          "player": "Johni Broome",
+          "team": "Philadelphia 76ers",
+          "rookie": true
+        },
+        {
+          "card_number": "286",
+          "player": "Adou Thiero",
+          "team": "Los Angeles Lakers",
+          "rookie": true
+        },
+        {
+          "card_number": "287",
+          "player": "Will Richard",
+          "team": "Golden State Warriors",
+          "rookie": true
+        },
+        {
+          "card_number": "288",
+          "player": "Chaz Lanier",
+          "team": "Detroit Pistons",
+          "rookie": true
+        },
+        {
+          "card_number": "289",
+          "player": "Kam Jones",
+          "team": "Indiana Pacers",
+          "rookie": true
+        },
+        {
+          "card_number": "290",
+          "player": "Alijah Martin",
+          "team": "Toronto Raptors",
+          "rookie": true
+        },
+        {
+          "card_number": "291",
+          "player": "Micah Peavy",
+          "team": "New Orleans Pelicans",
+          "rookie": true
+        },
+        {
+          "card_number": "292",
+          "player": "Koby Brea",
+          "team": "Phoenix Suns",
+          "rookie": true
+        },
+        {
+          "card_number": "293",
+          "player": "Maxime Raynaud",
+          "team": "Sacramento Kings",
+          "rookie": true
+        },
+        {
+          "card_number": "294",
+          "player": "Jamir Watkins",
+          "team": "Washington Wizards",
+          "rookie": true
+        },
+        {
+          "card_number": "295",
+          "player": "Brooks Barnhizer",
+          "team": "Oklahoma City Thunder",
+          "rookie": true
+        },
+        {
+          "card_number": "296",
+          "player": "Rocco Zikarsky",
+          "team": "Minnesota Timberwolves",
+          "rookie": true
+        },
+        {
+          "card_number": "297",
+          "player": "Amari Williams",
+          "team": "Boston Celtics",
+          "rookie": true
+        },
+        {
+          "card_number": "298",
+          "player": "Alex Toohey",
+          "team": "Golden State Warriors",
+          "rookie": true
+        },
+        {
+          "card_number": "299",
+          "player": "Javon Small",
+          "team": "Memphis Grizzlies",
+          "rookie": true
+        },
+        {
+          "card_number": "300",
+          "player": "Tyrese Proctor",
+          "team": "Cleveland Cavaliers",
+          "rookie": true
+        }
+      ]
+    },
+    {
+      "name": "Sapphire Selections",
+      "type": "insert",
+      "card_count": 20,
+      "parallels": [],
+      "cards": [
+        {
+          "card_number": "SS-1",
+          "player": "Cooper Flagg",
+          "team": "Dallas Mavericks",
+          "rookie": true
+        },
+        {
+          "card_number": "SS-2",
+          "player": "Dylan Harper",
+          "team": "San Antonio Spurs",
+          "rookie": true
+        },
+        {
+          "card_number": "SS-3",
+          "player": "VJ Edgecombe",
+          "team": "Philadelphia 76ers",
+          "rookie": true
+        },
+        {
+          "card_number": "SS-4",
+          "player": "Kon Knueppel",
+          "team": "Charlotte Hornets",
+          "rookie": true
+        },
+        {
+          "card_number": "SS-5",
+          "player": "Ace Bailey",
+          "team": "Utah Jazz",
+          "rookie": true
+        },
+        {
+          "card_number": "SS-6",
+          "player": "Tre Johnson III",
+          "team": "Washington Wizards",
+          "rookie": true
+        },
+        {
+          "card_number": "SS-7",
+          "player": "Jeremiah Fears",
+          "team": "New Orleans Pelicans",
+          "rookie": true
+        },
+        {
+          "card_number": "SS-8",
+          "player": "Egor Dëmin",
+          "team": "Brooklyn Nets",
+          "rookie": true
+        },
+        {
+          "card_number": "SS-9",
+          "player": "Collin Murray-Boyles",
+          "team": "Toronto Raptors",
+          "rookie": true
+        },
+        {
+          "card_number": "SS-10",
+          "player": "Khaman Maluach",
+          "team": "Phoenix Suns",
+          "rookie": true
+        },
+        {
+          "card_number": "SS-11",
+          "player": "Noa Essengue",
+          "team": "Chicago Bulls",
+          "rookie": true
+        },
+        {
+          "card_number": "SS-12",
+          "player": "Carter Bryant",
+          "team": "San Antonio Spurs",
+          "rookie": true
+        },
+        {
+          "card_number": "SS-13",
+          "player": "Yang Hansen",
+          "team": "Portland Trail Blazers",
+          "rookie": true
+        },
+        {
+          "card_number": "SS-14",
+          "player": "Joan Beringer",
+          "team": "Minnesota Timberwolves",
+          "rookie": true
+        },
+        {
+          "card_number": "SS-15",
+          "player": "Walter Clayton Jr.",
+          "team": "Utah Jazz",
+          "rookie": true
+        },
+        {
+          "card_number": "SS-16",
+          "player": "Kasparas Jakučionis",
+          "team": "Miami Heat",
+          "rookie": true
+        },
+        {
+          "card_number": "SS-17",
+          "player": "Asa Newell",
+          "team": "Atlanta Hawks",
+          "rookie": true
+        },
+        {
+          "card_number": "SS-18",
+          "player": "Jase Richardson",
+          "team": "Orlando Magic",
+          "rookie": true
+        },
+        {
+          "card_number": "SS-19",
+          "player": "Danny Wolf",
+          "team": "Brooklyn Nets",
+          "rookie": true
+        },
+        {
+          "card_number": "SS-20",
+          "player": "Liam McNeeley",
+          "team": "Charlotte Hornets",
+          "rookie": true
+        }
+      ]
+    },
+    {
+      "name": "Infinite Sapphire",
+      "type": "insert",
+      "card_count": 20,
+      "parallels": [],
+      "cards": [
+        {
+          "card_number": "IS-1",
+          "player": "LeBron James",
+          "team": "Los Angeles Lakers",
+          "rookie": false
+        },
+        {
+          "card_number": "IS-2",
+          "player": "Nikola Jokić",
+          "team": "Denver Nuggets",
+          "rookie": false
+        },
+        {
+          "card_number": "IS-3",
+          "player": "Tyrese Haliburton",
+          "team": "Indiana Pacers",
+          "rookie": false
+        },
+        {
+          "card_number": "IS-4",
+          "player": "Anthony Edwards",
+          "team": "Minnesota Timberwolves",
+          "rookie": false
+        },
+        {
+          "card_number": "IS-5",
+          "player": "Victor Wembanyama",
+          "team": "San Antonio Spurs",
+          "rookie": false
+        },
+        {
+          "card_number": "IS-6",
+          "player": "Shai Gilgeous-Alexander",
+          "team": "Oklahoma City Thunder",
+          "rookie": false
+        },
+        {
+          "card_number": "IS-7",
+          "player": "Jayson Tatum",
+          "team": "Boston Celtics",
+          "rookie": false
+        },
+        {
+          "card_number": "IS-8",
+          "player": "LaMelo Ball",
+          "team": "Charlotte Hornets",
+          "rookie": false
+        },
+        {
+          "card_number": "IS-9",
+          "player": "Kevin Durant",
+          "team": "Phoenix Suns",
+          "rookie": false
+        },
+        {
+          "card_number": "IS-10",
+          "player": "Stephen Curry",
+          "team": "Golden State Warriors",
+          "rookie": false
+        },
+        {
+          "card_number": "IS-11",
+          "player": "Cooper Flagg",
+          "team": "Dallas Mavericks",
+          "rookie": true
+        },
+        {
+          "card_number": "IS-12",
+          "player": "Dylan Harper",
+          "team": "San Antonio Spurs",
+          "rookie": true
+        },
+        {
+          "card_number": "IS-13",
+          "player": "VJ Edgecombe",
+          "team": "Philadelphia 76ers",
+          "rookie": true
+        },
+        {
+          "card_number": "IS-14",
+          "player": "Kon Knueppel",
+          "team": "Charlotte Hornets",
+          "rookie": true
+        },
+        {
+          "card_number": "IS-15",
+          "player": "Ace Bailey",
+          "team": "Utah Jazz",
+          "rookie": true
+        },
+        {
+          "card_number": "IS-16",
+          "player": "Jeremiah Fears",
+          "team": "New Orleans Pelicans",
+          "rookie": true
+        },
+        {
+          "card_number": "IS-17",
+          "player": "Khaman Maluach",
+          "team": "Phoenix Suns",
+          "rookie": true
+        },
+        {
+          "card_number": "IS-18",
+          "player": "Carter Bryant",
+          "team": "San Antonio Spurs",
+          "rookie": true
+        },
+        {
+          "card_number": "IS-19",
+          "player": "Kasparas Jakučionis",
+          "team": "Miami Heat",
+          "rookie": true
+        },
+        {
+          "card_number": "IS-20",
+          "player": "Asa Newell",
+          "team": "Atlanta Hawks",
+          "rookie": true
+        }
+      ]
+    },
+    {
+      "name": "Topps Chrome Autographs",
+      "type": "autograph",
+      "card_count": 25,
+      "parallels": [],
+      "cards": [
+        {
+          "card_number": "TCA-AI",
+          "player": "Allen Iverson",
+          "team": "Philadelphia 76ers",
+          "rookie": false
+        },
+        {
+          "card_number": "TCA-AS",
+          "player": "Alex Sarr",
+          "team": "Washington Wizards",
+          "rookie": false
+        },
+        {
+          "card_number": "TCA-CH",
+          "player": "Chet Holmgren",
+          "team": "Oklahoma City Thunder",
+          "rookie": false
+        },
+        {
+          "card_number": "TCA-DM",
+          "player": "Donovan Mitchell",
+          "team": "Cleveland Cavaliers",
+          "rookie": false
+        },
+        {
+          "card_number": "TCA-DN",
+          "player": "Dirk Nowitzki",
+          "team": "Dallas Mavericks",
+          "rookie": false
+        },
+        {
+          "card_number": "TCA-DW",
+          "player": "Dwyane Wade",
+          "team": "Miami Heat",
+          "rookie": false
+        },
+        {
+          "card_number": "TCA-GA",
+          "player": "Giannis Antetokounmpo",
+          "team": "Milwaukee Bucks",
+          "rookie": false
+        },
+        {
+          "card_number": "TCA-JB",
+          "player": "Jalen Brunson",
+          "team": "New York Knicks",
+          "rookie": false
+        },
+        {
+          "card_number": "TCA-JG",
+          "player": "Jalen Green",
+          "team": "Houston Rockets",
+          "rookie": false
+        },
+        {
+          "card_number": "TCA-JH",
+          "player": "James Harden",
+          "team": "Los Angeles Clippers",
+          "rookie": false
+        },
+        {
+          "card_number": "TCA-JM",
+          "player": "Jamal Murray",
+          "team": "Denver Nuggets",
+          "rookie": false
+        },
+        {
+          "card_number": "TCA-JT",
+          "player": "Jayson Tatum",
+          "team": "Boston Celtics",
+          "rookie": false
+        },
+        {
+          "card_number": "TCA-KD",
+          "player": "Kevin Durant",
+          "team": "Houston Rockets",
+          "rookie": false
+        },
+        {
+          "card_number": "TCA-KG",
+          "player": "Kevin Garnett",
+          "team": "Boston Celtics",
+          "rookie": false
+        },
+        {
+          "card_number": "TCA-LB",
+          "player": "Larry Bird",
+          "team": "Boston Celtics",
+          "rookie": false
+        },
+        {
+          "card_number": "TCA-LBJ",
+          "player": "LeBron James",
+          "team": "Los Angeles Lakers",
+          "rookie": false
+        },
+        {
+          "card_number": "TCA-MJ",
+          "player": "Magic Johnson",
+          "team": "Los Angeles Lakers",
+          "rookie": false
+        },
+        {
+          "card_number": "TCA-PB",
+          "player": "Paolo Banchero",
+          "team": "Orlando Magic",
+          "rookie": false
+        },
+        {
+          "card_number": "TCA-SC",
+          "player": "Stephen Curry",
+          "team": "Golden State Warriors",
+          "rookie": false
+        },
+        {
+          "card_number": "TCA-SGA",
+          "player": "Shai Gilgeous-Alexander",
+          "team": "Oklahoma City Thunder",
+          "rookie": false
+        },
+        {
+          "card_number": "TCA-SO",
+          "player": "Shaquille O'Neal",
+          "team": "Los Angeles Lakers",
+          "rookie": false
+        },
+        {
+          "card_number": "TCA-TH",
+          "player": "Tyrese Haliburton",
+          "team": "Indiana Pacers",
+          "rookie": false
+        },
+        {
+          "card_number": "TCA-TM",
+          "player": "Tracy McGrady",
+          "team": "Orlando Magic",
+          "rookie": false
+        },
+        {
+          "card_number": "TCA-VC",
+          "player": "Vince Carter",
+          "team": "Toronto Raptors",
+          "rookie": false
+        },
+        {
+          "card_number": "TCA-VW",
+          "player": "Victor Wembanyama",
+          "team": "San Antonio Spurs",
+          "rookie": false
+        }
+      ]
+    },
+    {
+      "name": "Topps Chrome Autographs Rookies",
+      "type": "autograph",
+      "card_count": 40,
+      "parallels": [],
+      "cards": [
+        {
+          "card_number": "TCAR-AB",
+          "player": "Ace Bailey",
+          "team": "Utah Jazz",
+          "rookie": true
+        },
+        {
+          "card_number": "TCAR-AM",
+          "player": "Alijah Martin",
+          "team": "Toronto Raptors",
+          "rookie": true
+        },
+        {
+          "card_number": "TCAR-AN",
+          "player": "Asa Newell",
+          "team": "Atlanta Hawks",
+          "rookie": true
+        },
+        {
+          "card_number": "TCAR-AT",
+          "player": "Adou Thiero",
+          "team": "Los Angeles Lakers",
+          "rookie": true
+        },
+        {
+          "card_number": "TCAR-BS",
+          "player": "Ben Saraf",
+          "team": "Brooklyn Nets",
+          "rookie": true
+        },
+        {
+          "card_number": "TCAR-CC",
+          "player": "Cedric Coward",
+          "team": "Memphis Grizzlies",
+          "rookie": true
+        },
+        {
+          "card_number": "TCAR-CF",
+          "player": "Cooper Flagg",
+          "team": "Dallas Mavericks",
+          "rookie": true
+        },
+        {
+          "card_number": "TCAR-CL",
+          "player": "Chaz Lanier",
+          "team": "Detroit Pistons",
+          "rookie": true
+        },
+        {
+          "card_number": "TCAR-CMB",
+          "player": "Collin Murray-Boyles",
+          "team": "Toronto Raptors",
+          "rookie": true
+        },
+        {
+          "card_number": "TCAR-DH",
+          "player": "Dylan Harper",
+          "team": "San Antonio Spurs",
+          "rookie": true
+        },
+        {
+          "card_number": "TCAR-DP",
+          "player": "Drake Powell",
+          "team": "Brooklyn Nets",
+          "rookie": true
+        },
+        {
+          "card_number": "TCAR-DQ",
+          "player": "Derik Queen",
+          "team": "New Orleans Pelicans",
+          "rookie": true
+        },
+        {
+          "card_number": "TCAR-DW",
+          "player": "Danny Wolf",
+          "team": "Brooklyn Nets",
+          "rookie": true
+        },
+        {
+          "card_number": "TCAR-ED",
+          "player": "Egor Dëmin",
+          "team": "Brooklyn Nets",
+          "rookie": true
+        },
+        {
+          "card_number": "TCAR-JB",
+          "player": "Joan Beringer",
+          "team": "Minnesota Timberwolves",
+          "rookie": true
+        },
+        {
+          "card_number": "TCAR-JBE",
+          "player": "Johni Broome",
+          "team": "Philadelphia 76ers",
+          "rookie": true
+        },
+        {
+          "card_number": "TCAR-JR",
+          "player": "Jase Richardson",
+          "team": "Orlando Magic",
+          "rookie": true
+        },
+        {
+          "card_number": "TCAR-KAJ",
+          "player": "Kasparas Jakučionis",
+          "team": "Miami Heat",
+          "rookie": true
+        },
+        {
+          "card_number": "TCAR-KB",
+          "player": "Koby Brea",
+          "team": "Phoenix Suns",
+          "rookie": true
+        },
+        {
+          "card_number": "TCAR-KJ",
+          "player": "Kam Jones",
+          "team": "Indiana Pacers",
+          "rookie": true
+        },
+        {
+          "card_number": "TCAR-KK",
+          "player": "Kon Knueppel",
+          "team": "Charlotte Hornets",
+          "rookie": true
+        },
+        {
+          "card_number": "TCAR-KM",
+          "player": "Khaman Maluach",
+          "team": "Phoenix Suns",
+          "rookie": true
+        },
+        {
+          "card_number": "TCAR-KS",
+          "player": "Kobe Sanders",
+          "team": "Los Angeles Clippers",
+          "rookie": true
+        },
+        {
+          "card_number": "TCAR-LM",
+          "player": "Liam McNeeley",
+          "team": "Charlotte Hornets",
+          "rookie": true
+        },
+        {
+          "card_number": "TCAR-MP",
+          "player": "Micah Peavy",
+          "team": "New Orleans Pelicans",
+          "rookie": true
+        },
+        {
+          "card_number": "TCAR-MR",
+          "player": "Maxime Raynaud",
+          "team": "Sacramento Kings",
+          "rookie": true
+        },
+        {
+          "card_number": "TCAR-NC",
+          "player": "Nique Clifford",
+          "team": "Sacramento Kings",
+          "rookie": true
+        },
+        {
+          "card_number": "TCAR-NE",
+          "player": "Noa Essengue",
+          "team": "Chicago Bulls",
+          "rookie": true
+        },
+        {
+          "card_number": "TCAR-NP",
+          "player": "Noah Penda",
+          "team": "Orlando Magic",
+          "rookie": true
+        },
+        {
+          "card_number": "TCAR-NT",
+          "player": "Nolan Traore",
+          "team": "Brooklyn Nets",
+          "rookie": true
+        },
+        {
+          "card_number": "TCAR-RF",
+          "player": "Rasheer Fleming",
+          "team": "Phoenix Suns",
+          "rookie": true
+        },
+        {
+          "card_number": "TCAR-RK",
+          "player": "Ryan Kalkbrenner",
+          "team": "Charlotte Hornets",
+          "rookie": true
+        },
+        {
+          "card_number": "TCAR-SJ",
+          "player": "Sion James",
+          "team": "Charlotte Hornets",
+          "rookie": true
+        },
+        {
+          "card_number": "TCAR-TP",
+          "player": "Tyrese Proctor",
+          "team": "Cleveland Cavaliers",
+          "rookie": true
+        },
+        {
+          "card_number": "TCAR-TS",
+          "player": "Thomas Sorber",
+          "team": "Oklahoma City Thunder",
+          "rookie": true
+        },
+        {
+          "card_number": "TCAR-WCJ",
+          "player": "Walter Clayton Jr.",
+          "team": "Utah Jazz",
+          "rookie": true
+        },
+        {
+          "card_number": "TCAR-WIR",
+          "player": "Will Richard",
+          "team": "Golden State Warriors",
+          "rookie": true
+        },
+        {
+          "card_number": "TCAR-WR",
+          "player": "Will Riley",
+          "team": "Washington Wizards",
+          "rookie": true
+        },
+        {
+          "card_number": "TCAR-YH",
+          "player": "Yang Hansen",
+          "team": "Portland Trail Blazers",
+          "rookie": true
+        },
+        {
+          "card_number": "TCAR-YKN",
+          "player": "Yanic Konan-Niederhäuser",
+          "team": "Los Angeles Clippers",
+          "rookie": true
+        }
+      ]
+    },
+    {
+      "name": "Sky Write Signatures",
+      "type": "autograph",
+      "card_count": 33,
+      "parallels": [],
+      "cards": [
+        {
+          "card_number": "SWS-AD",
+          "player": "Ayo Dosunmu",
+          "team": "Chicago Bulls",
+          "rookie": false
+        },
+        {
+          "card_number": "SWS-AM",
+          "player": "Ajay Mitchell",
+          "team": "Oklahoma City Thunder",
+          "rookie": false
+        },
+        {
+          "card_number": "SWS-AN",
+          "player": "Aaron Nesmith",
+          "team": "Indiana Pacers",
+          "rookie": false
+        },
+        {
+          "card_number": "SWS-BS",
+          "player": "Ben Sheppard",
+          "team": "Indiana Pacers",
+          "rookie": false
+        },
+        {
+          "card_number": "SWS-BW",
+          "player": "Ben Wallace",
+          "team": "Detroit Pistons",
+          "rookie": false
+        },
+        {
+          "card_number": "SWS-CP",
+          "player": "Chris Paul",
+          "team": "San Antonio Spurs",
+          "rookie": false
+        },
+        {
+          "card_number": "SWS-DD",
+          "player": "Donte Divincenzo",
+          "team": "Minnesota Timberwolves",
+          "rookie": false
+        },
+        {
+          "card_number": "SWS-DH",
+          "player": "DaRon Holmes II",
+          "team": "Denver Nuggets",
+          "rookie": false
+        },
+        {
+          "card_number": "SWS-DJ",
+          "player": "Dillon Jones",
+          "team": "Oklahoma City Thunder",
+          "rookie": false
+        },
+        {
+          "card_number": "SWS-DR",
+          "player": "David Robinson",
+          "team": "San Antonio Spurs",
+          "rookie": false
+        },
+        {
+          "card_number": "SWS-DRM",
+          "player": "Dennis Rodman",
+          "team": "Chicago Bulls",
+          "rookie": false
+        },
+        {
+          "card_number": "SWS-JST",
+          "player": "Jae'Sean Tate",
+          "team": "Houston Rockets",
+          "rookie": false
+        },
+        {
+          "card_number": "SWS-JW",
+          "player": "Jarace Walker",
+          "team": "Indiana Pacers",
+          "rookie": false
+        },
+        {
+          "card_number": "SWS-KB",
+          "player": "Kobe Brown",
+          "team": "Los Angeles Clippers",
+          "rookie": false
+        },
+        {
+          "card_number": "SWS-KH",
+          "player": "Kevin Huerter",
+          "team": "Chicago Bulls",
+          "rookie": false
+        },
+        {
+          "card_number": "SWS-KL",
+          "player": "Kevin Love",
+          "team": "Miami Heat",
+          "rookie": false
+        },
+        {
+          "card_number": "SWS-KM",
+          "player": "Kris Murray",
+          "team": "Portland Trail Blazers",
+          "rookie": false
+        },
+        {
+          "card_number": "SWS-KP",
+          "player": "Kristaps Porzingis",
+          "team": "Boston Celtics",
+          "rookie": false
+        },
+        {
+          "card_number": "SWS-LBJ",
+          "player": "LeBron James",
+          "team": "Los Angeles Lakers",
+          "rookie": false
+        },
+        {
+          "card_number": "SWS-MPJ",
+          "player": "Michael Porter Jr.",
+          "team": "Denver Nuggets",
+          "rookie": false
+        },
+        {
+          "card_number": "SWS-MT",
+          "player": "Myles Turner",
+          "team": "Indiana Pacers",
+          "rookie": false
+        },
+        {
+          "card_number": "SWS-MW",
+          "player": "Mark Williams",
+          "team": "Charlotte Hornets",
+          "rookie": false
+        },
+        {
+          "card_number": "SWS-NB",
+          "player": "Nicolas Batum",
+          "team": "Los Angeles Clippers",
+          "rookie": false
+        },
+        {
+          "card_number": "SWS-OI",
+          "player": "Oso Ighodaro",
+          "team": "Phoenix Suns",
+          "rookie": false
+        },
+        {
+          "card_number": "SWS-OO",
+          "player": "Onyeka Okongwu",
+          "team": "Atlanta Hawks",
+          "rookie": false
+        },
+        {
+          "card_number": "SWS-RD",
+          "player": "Rob Dillingham",
+          "team": "Minnesota Timberwolves",
+          "rookie": false
+        },
+        {
+          "card_number": "SWS-RH",
+          "player": "Ron Holland II",
+          "team": "Detroit Pistons",
+          "rookie": false
+        },
+        {
+          "card_number": "SWS-RIP",
+          "player": "Rip Hamilton",
+          "team": "Detroit Pistons",
+          "rookie": false
+        },
+        {
+          "card_number": "SWS-RW",
+          "player": "Rasheed Wallace",
+          "team": "Detroit Pistons",
+          "rookie": false
+        },
+        {
+          "card_number": "SWS-SO",
+          "player": "Shaquille O'Neal",
+          "team": "Los Angeles Lakers",
+          "rookie": false
+        },
+        {
+          "card_number": "SWS-TH",
+          "player": "Taylor Hendricks",
+          "team": "Utah Jazz",
+          "rookie": false
+        },
+        {
+          "card_number": "SWS-TS",
+          "player": "Tidjane Salaün",
+          "team": "Charlotte Hornets",
+          "rookie": false
+        },
+        {
+          "card_number": "SWS-VW",
+          "player": "Victor Wembanyama",
+          "team": "San Antonio Spurs",
+          "rookie": false
+        }
+      ]
+    },
+    {
+      "name": "Topps Autograph Issue Rookies",
+      "type": "autograph",
+      "card_count": 30,
+      "parallels": [],
+      "cards": [
+        {
+          "card_number": "TAIR-AB",
+          "player": "Ace Bailey",
+          "team": "Utah Jazz",
+          "rookie": true
+        },
+        {
+          "card_number": "TAIR-AN",
+          "player": "Asa Newell",
+          "team": "Atlanta Hawks",
+          "rookie": true
+        },
+        {
+          "card_number": "TAIR-BS",
+          "player": "Ben Saraf",
+          "team": "Brooklyn Nets",
+          "rookie": true
+        },
+        {
+          "card_number": "TAIR-CC",
+          "player": "Cedric Coward",
+          "team": "Memphis Grizzlies",
+          "rookie": true
+        },
+        {
+          "card_number": "TAIR-CF",
+          "player": "Cooper Flagg",
+          "team": "Dallas Mavericks",
+          "rookie": true
+        },
+        {
+          "card_number": "TAIR-CMB",
+          "player": "Collin Murray-Boyles",
+          "team": "Toronto Raptors",
+          "rookie": true
+        },
+        {
+          "card_number": "TAIR-DH",
+          "player": "Dylan Harper",
+          "team": "San Antonio Spurs",
+          "rookie": true
+        },
+        {
+          "card_number": "TAIR-DP",
+          "player": "Drake Powell",
+          "team": "Brooklyn Nets",
+          "rookie": true
+        },
+        {
+          "card_number": "TAIR-DQ",
+          "player": "Derik Queen",
+          "team": "New Orleans Pelicans",
+          "rookie": true
+        },
+        {
+          "card_number": "TAIR-DW",
+          "player": "Danny Wolf",
+          "team": "Brooklyn Nets",
+          "rookie": true
+        },
+        {
+          "card_number": "TAIR-ED",
+          "player": "Egor Dëmin",
+          "team": "Brooklyn Nets",
+          "rookie": true
+        },
+        {
+          "card_number": "TAIR-JB",
+          "player": "Joan Beringer",
+          "team": "Minnesota Timberwolves",
+          "rookie": true
+        },
+        {
+          "card_number": "TAIR-JR",
+          "player": "Jase Richardson",
+          "team": "Orlando Magic",
+          "rookie": true
+        },
+        {
+          "card_number": "TAIR-KJ",
+          "player": "Kasparas Jakučionis",
+          "team": "Miami Heat",
+          "rookie": true
+        },
+        {
+          "card_number": "TAIR-KK",
+          "player": "Kon Knueppel",
+          "team": "Charlotte Hornets",
+          "rookie": true
+        },
+        {
+          "card_number": "TAIR-KM",
+          "player": "Khaman Maluach",
+          "team": "Phoenix Suns",
+          "rookie": true
+        },
+        {
+          "card_number": "TAIR-KS",
+          "player": "Kobe Sanders",
+          "team": "Los Angeles Clippers",
+          "rookie": true
+        },
+        {
+          "card_number": "TAIR-LMC",
+          "player": "Liam McNeeley",
+          "team": "Charlotte Hornets",
+          "rookie": true
+        },
+        {
+          "card_number": "TAIR-NC",
+          "player": "Nique Clifford",
+          "team": "Sacramento Kings",
+          "rookie": true
+        },
+        {
+          "card_number": "TAIR-NE",
+          "player": "Noa Essengue",
+          "team": "Chicago Bulls",
+          "rookie": true
+        },
+        {
+          "card_number": "TAIR-NP",
+          "player": "Noah Penda",
+          "team": "Orlando Magic",
+          "rookie": true
+        },
+        {
+          "card_number": "TAIR-NT",
+          "player": "Nolan Traore",
+          "team": "Brooklyn Nets",
+          "rookie": true
+        },
+        {
+          "card_number": "TAIR-RF",
+          "player": "Rasheer Fleming",
+          "team": "Phoenix Suns",
+          "rookie": true
+        },
+        {
+          "card_number": "TAIR-TP",
+          "player": "Tyrese Proctor",
+          "team": "Cleveland Cavaliers",
+          "rookie": true
+        },
+        {
+          "card_number": "TAIR-TS",
+          "player": "Thomas Sorber",
+          "team": "Oklahoma City Thunder",
+          "rookie": true
+        },
+        {
+          "card_number": "TAIR-WCJ",
+          "player": "Walter Clayton Jr.",
+          "team": "Utah Jazz",
+          "rookie": true
+        },
+        {
+          "card_number": "TAIR-WIR",
+          "player": "Will Richard",
+          "team": "Golden State Warriors",
+          "rookie": true
+        },
+        {
+          "card_number": "TAIR-WR",
+          "player": "Will Riley",
+          "team": "Washington Wizards",
+          "rookie": true
+        },
+        {
+          "card_number": "TAIR-YH",
+          "player": "Yang Hansen",
+          "team": "Portland Trail Blazers",
+          "rookie": true
+        },
+        {
+          "card_number": "TAIR-YKN",
+          "player": "Yanic Konan-Niederhäuser",
+          "team": "Los Angeles Clippers",
+          "rookie": true
+        }
+      ]
+    },
+    {
+      "name": "Next Stop Signatures",
+      "type": "autograph",
+      "card_count": 30,
+      "parallels": [],
+      "cards": [
+        {
+          "card_number": "NS-AB",
+          "player": "Ace Bailey",
+          "team": "Utah Jazz",
+          "rookie": true
+        },
+        {
+          "card_number": "NS-AN",
+          "player": "Asa Newell",
+          "team": "Atlanta Hawks",
+          "rookie": true
+        },
+        {
+          "card_number": "NS-AT",
+          "player": "Adou Thiero",
+          "team": "Los Angeles Lakers",
+          "rookie": true
+        },
+        {
+          "card_number": "NS-BS",
+          "player": "Ben Saraf",
+          "team": "Brooklyn Nets",
+          "rookie": true
+        },
+        {
+          "card_number": "NS-CC",
+          "player": "Cedric Coward",
+          "team": "Memphis Grizzlies",
+          "rookie": true
+        },
+        {
+          "card_number": "NS-CF",
+          "player": "Cooper Flagg",
+          "team": "Dallas Mavericks",
+          "rookie": true
+        },
+        {
+          "card_number": "NS-CMB",
+          "player": "Collin Murray-Boyles",
+          "team": "Toronto Raptors",
+          "rookie": true
+        },
+        {
+          "card_number": "NS-DH",
+          "player": "Dylan Harper",
+          "team": "San Antonio Spurs",
+          "rookie": true
+        },
+        {
+          "card_number": "NS-DP",
+          "player": "Drake Powell",
+          "team": "Brooklyn Nets",
+          "rookie": true
+        },
+        {
+          "card_number": "NS-DQ",
+          "player": "Derik Queen",
+          "team": "New Orleans Pelicans",
+          "rookie": true
+        },
+        {
+          "card_number": "NS-DW",
+          "player": "Danny Wolf",
+          "team": "Brooklyn Nets",
+          "rookie": true
+        },
+        {
+          "card_number": "NS-ED",
+          "player": "Egor Dëmin",
+          "team": "Brooklyn Nets",
+          "rookie": true
+        },
+        {
+          "card_number": "NS-JB",
+          "player": "Joan Beringer",
+          "team": "Minnesota Timberwolves",
+          "rookie": true
+        },
+        {
+          "card_number": "NS-JR",
+          "player": "Jase Richardson",
+          "team": "Orlando Magic",
+          "rookie": true
+        },
+        {
+          "card_number": "NS-JW",
+          "player": "Jamir Watkins",
+          "team": "Washington Wizards",
+          "rookie": true
+        },
+        {
+          "card_number": "NS-KJ",
+          "player": "Kasparas Jakučionis",
+          "team": "Miami Heat",
+          "rookie": true
+        },
+        {
+          "card_number": "NS-KK",
+          "player": "Kon Knueppel",
+          "team": "Charlotte Hornets",
+          "rookie": true
+        },
+        {
+          "card_number": "NS-KM",
+          "player": "Khaman Maluach",
+          "team": "Phoenix Suns",
+          "rookie": true
+        },
+        {
+          "card_number": "NS-LMC",
+          "player": "Liam McNeeley",
+          "team": "Charlotte Hornets",
+          "rookie": true
+        },
+        {
+          "card_number": "NS-NC",
+          "player": "Nique Clifford",
+          "team": "Sacramento Kings",
+          "rookie": true
+        },
+        {
+          "card_number": "NS-NE",
+          "player": "Noa Essengue",
+          "team": "Chicago Bulls",
+          "rookie": true
+        },
+        {
+          "card_number": "NS-NP",
+          "player": "Noah Penda",
+          "team": "Orlando Magic",
+          "rookie": true
+        },
+        {
+          "card_number": "NS-NT",
+          "player": "Nolan Traore",
+          "team": "Brooklyn Nets",
+          "rookie": true
+        },
+        {
+          "card_number": "NS-RF",
+          "player": "Rasheer Fleming",
+          "team": "Phoenix Suns",
+          "rookie": true
+        },
+        {
+          "card_number": "NS-TP",
+          "player": "Tyrese Proctor",
+          "team": "Cleveland Cavaliers",
+          "rookie": true
+        },
+        {
+          "card_number": "NS-TS",
+          "player": "Thomas Sorber",
+          "team": "Oklahoma City Thunder",
+          "rookie": true
+        },
+        {
+          "card_number": "NS-WCJ",
+          "player": "Walter Clayton Jr.",
+          "team": "Utah Jazz",
+          "rookie": true
+        },
+        {
+          "card_number": "NS-WIR",
+          "player": "Will Richard",
+          "team": "Golden State Warriors",
+          "rookie": true
+        },
+        {
+          "card_number": "NS-WR",
+          "player": "Will Riley",
+          "team": "Washington Wizards",
+          "rookie": true
+        },
+        {
+          "card_number": "NS-YH",
+          "player": "Yang Hansen",
+          "team": "Portland Trail Blazers",
+          "rookie": true
+        }
+      ]
+    },
+    {
+      "name": "Signature Style",
+      "type": "autograph",
+      "card_count": 37,
+      "parallels": [],
+      "cards": [
+        {
+          "card_number": "SS-AM",
+          "player": "Alonzo Mourning",
+          "team": "Miami Heat",
+          "rookie": false
+        },
+        {
+          "card_number": "SS-ANS",
+          "player": "Anfernee Simons",
+          "team": "Portland Trail Blazers",
+          "rookie": false
+        },
+        {
+          "card_number": "SS-AS",
+          "player": "Alperen Sengun",
+          "team": "Houston Rockets",
+          "rookie": false
+        },
+        {
+          "card_number": "SS-BB",
+          "player": "Bradley Beal",
+          "team": "Phoenix Suns",
+          "rookie": false
+        },
+        {
+          "card_number": "SS-BOG",
+          "player": "Bogdan Bogdanović",
+          "team": "Los Angeles Clippers",
+          "rookie": false
+        },
+        {
+          "card_number": "SS-DB",
+          "player": "Desmond Bane",
+          "team": "Memphis Grizzlies",
+          "rookie": false
+        },
+        {
+          "card_number": "SS-DC",
+          "player": "Devin Carter",
+          "team": "Sacramento Kings",
+          "rookie": false
+        },
+        {
+          "card_number": "SS-DV",
+          "player": "Devin Vassell",
+          "team": "San Antonio Spurs",
+          "rookie": false
+        },
+        {
+          "card_number": "SS-FW",
+          "player": "Franz Wagner",
+          "team": "Orlando Magic",
+          "rookie": false
+        },
+        {
+          "card_number": "SS-GG",
+          "player": "George Gervin",
+          "team": "San Antonio Spurs",
+          "rookie": false
+        },
+        {
+          "card_number": "SS-GGJ",
+          "player": "GG Jackson II",
+          "team": "Memphis Grizzlies",
+          "rookie": false
+        },
+        {
+          "card_number": "SS-GH",
+          "player": "Grant Hill",
+          "team": "Detroit Pistons",
+          "rookie": false
+        },
+        {
+          "card_number": "SS-GW",
+          "player": "Grant Williams",
+          "team": "Charlotte Hornets",
+          "rookie": false
+        },
+        {
+          "card_number": "SS-JJ",
+          "player": "Jaime Jaquez Jr.",
+          "team": "Miami Heat",
+          "rookie": false
+        },
+        {
+          "card_number": "SS-JS",
+          "player": "John Stockton",
+          "team": "Utah Jazz",
+          "rookie": false
+        },
+        {
+          "card_number": "SS-JSH",
+          "player": "Jerry Stackhouse",
+          "team": "Dallas Mavericks",
+          "rookie": false
+        },
+        {
+          "card_number": "SS-JW",
+          "player": "Jason Williams",
+          "team": "Sacramento Kings",
+          "rookie": false
+        },
+        {
+          "card_number": "SS-KAT",
+          "player": "Karl-Anthony Towns",
+          "team": "New York Knicks",
+          "rookie": false
+        },
+        {
+          "card_number": "SS-KD",
+          "player": "Kevin Durant",
+          "team": "Phoenix Suns",
+          "rookie": false
+        },
+        {
+          "card_number": "SS-KF",
+          "player": "Kyle Filipowski",
+          "team": "Utah Jazz",
+          "rookie": false
+        },
+        {
+          "card_number": "SS-LM",
+          "player": "Lauri Markkanen",
+          "team": "Utah Jazz",
+          "rookie": false
+        },
+        {
+          "card_number": "SS-MJ",
+          "player": "Magic Johnson",
+          "team": "Los Angeles Lakers",
+          "rookie": false
+        },
+        {
+          "card_number": "SS-MS",
+          "player": "Marcus Smart",
+          "team": "Washington Wizards",
+          "rookie": false
+        },
+        {
+          "card_number": "SS-NSJ",
+          "player": "Nick Smith Jr.",
+          "team": "Charlotte Hornets",
+          "rookie": false
+        },
+        {
+          "card_number": "SS-NT",
+          "player": "Nikola Topić",
+          "team": "Oklahoma City Thunder",
+          "rookie": false
+        },
+        {
+          "card_number": "SS-PP",
+          "player": "Paul Pierce",
+          "team": "Boston Celtics",
+          "rookie": false
+        },
+        {
+          "card_number": "SS-QP",
+          "player": "Quinten Post",
+          "team": "Golden State Warriors",
+          "rookie": false
+        },
+        {
+          "card_number": "SS-RA",
+          "player": "Ray Allen",
+          "team": "Seattle SuperSonics",
+          "rookie": false
+        },
+        {
+          "card_number": "SS-RP",
+          "player": "Robert Parish",
+          "team": "Boston Celtics",
+          "rookie": false
+        },
+        {
+          "card_number": "SS-SC",
+          "player": "Stephon Castle",
+          "team": "San Antonio Spurs",
+          "rookie": false
+        },
+        {
+          "card_number": "SS-SD",
+          "player": "Spencer Dinwiddie",
+          "team": "Dallas Mavericks",
+          "rookie": false
+        },
+        {
+          "card_number": "SS-SPJ",
+          "player": "Scotty Pippen Jr.",
+          "team": "Memphis Grizzlies",
+          "rookie": false
+        },
+        {
+          "card_number": "SS-TDS",
+          "player": "Tristan da Silva",
+          "team": "Orlando Magic",
+          "rookie": false
+        },
+        {
+          "card_number": "SS-TM",
+          "player": "Trey Murphy III",
+          "team": "New Orleans Pelicans",
+          "rookie": false
+        },
+        {
+          "card_number": "SS-TS",
+          "player": "Tyler Smith",
+          "team": "Milwaukee Bucks",
+          "rookie": false
+        },
+        {
+          "card_number": "SS-YM",
+          "player": "Yves Missi",
+          "team": "New Orleans Pelicans",
+          "rookie": false
+        },
+        {
+          "card_number": "SS-ZR",
+          "player": "Zaccharie Risacher",
+          "team": "Atlanta Hawks",
+          "rookie": false
+        }
+      ]
+    },
+    {
+      "name": "Topps Chrome Autographs II",
+      "type": "autograph",
+      "card_count": 1,
+      "parallels": [],
+      "cards": [
+        {
+          "card_number": "TCA2-NJ",
+          "player": "Nikola Jokić",
+          "team": "Denver Nuggets",
+          "rookie": false
+        }
+      ]
+    }
+  ],
+  "base_checklist": [
+    {
+      "card_number": "1",
+      "player": "Pascal Siakam",
+      "team": "Indiana Pacers",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "2",
+      "player": "Zaccharie Risacher",
+      "team": "Atlanta Hawks",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "3",
+      "player": "Tyrese Haliburton",
+      "team": "Indiana Pacers",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "4",
+      "player": "Ty Jerome",
+      "team": "Cleveland Cavaliers",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "5",
+      "player": "Trae Young",
+      "team": "Atlanta Hawks",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "6",
+      "player": "Tobias Harris",
+      "team": "Detroit Pistons",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "7",
+      "player": "Tim Hardaway Jr.",
+      "team": "Detroit Pistons",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "8",
+      "player": "Tidjane Salaün",
+      "team": "Charlotte Hornets",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "9",
+      "player": "Terance Mann",
+      "team": "Atlanta Hawks",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "10",
+      "player": "Talen Horton-Tucker",
+      "team": "Chicago Bulls",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "11",
+      "player": "T.J. McConnell",
+      "team": "Indiana Pacers",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "12",
+      "player": "Steven Adams",
+      "team": "Houston Rockets",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "13",
+      "player": "Spencer Dinwiddie",
+      "team": "Dallas Mavericks",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "14",
+      "player": "Sam Hauser",
+      "team": "Boston Celtics",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "15",
+      "player": "Russell Westbrook",
+      "team": "Denver Nuggets",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "16",
+      "player": "Ron Holland II",
+      "team": "Detroit Pistons",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "17",
+      "player": "Amen Thompson",
+      "team": "Houston Rockets",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "18",
+      "player": "Payton Pritchard",
+      "team": "Boston Celtics",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "19",
+      "player": "P.J. Washington",
+      "team": "Dallas Mavericks",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "20",
+      "player": "Oshae Brissett",
+      "team": "Philadelphia 76ers",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "21",
+      "player": "Onyeka Okongwu",
+      "team": "Atlanta Hawks",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "22",
+      "player": "Norman Powell",
+      "team": "Los Angeles Clippers",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "23",
+      "player": "Noah Clowney",
+      "team": "Brooklyn Nets",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "24",
+      "player": "Nikola Vučević",
+      "team": "Chicago Bulls",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "25",
+      "player": "Nikola Jokić",
+      "team": "Denver Nuggets",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "26",
+      "player": "Nick Smith Jr.",
+      "team": "Charlotte Hornets",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "27",
+      "player": "Nic Claxton",
+      "team": "Brooklyn Nets",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "28",
+      "player": "Naji Marshall",
+      "team": "Dallas Mavericks",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "29",
+      "player": "Myles Turner",
+      "team": "Indiana Pacers",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "30",
+      "player": "Miles Bridges",
+      "team": "Charlotte Hornets",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "31",
+      "player": "Michael Porter Jr.",
+      "team": "Denver Nuggets",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "32",
+      "player": "Max Strus",
+      "team": "Cleveland Cavaliers",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "33",
+      "player": "Max Christie",
+      "team": "Dallas Mavericks",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "34",
+      "player": "Mark Williams",
+      "team": "Charlotte Hornets",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "35",
+      "player": "Marcus Sasser",
+      "team": "Detroit Pistons",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "36",
+      "player": "Malik Beasley",
+      "team": "Detroit Pistons",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "37",
+      "player": "Luke Kornet",
+      "team": "Boston Celtics",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "38",
+      "player": "Lonzo Ball",
+      "team": "Chicago Bulls",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "39",
+      "player": "LaMelo Ball",
+      "team": "Charlotte Hornets",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "40",
+      "player": "Kyrie Irving",
+      "team": "Dallas Mavericks",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "41",
+      "player": "Kristaps PORZINGIS",
+      "team": "Boston Celtics",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "42",
+      "player": "Klay Thompson",
+      "team": "Dallas Mavericks",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "43",
+      "player": "Kevin Huerter",
+      "team": "Chicago Bulls",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "44",
+      "player": "Kawhi Leonard",
+      "team": "Los Angeles Clippers",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "45",
+      "player": "K.J. Simpson Jr.",
+      "team": "Charlotte Hornets",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "46",
+      "player": "Jrue Holiday",
+      "team": "Boston Celtics",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "47",
+      "player": "Josh Green",
+      "team": "Charlotte Hornets",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "48",
+      "player": "Josh Giddey",
+      "team": "Chicago Bulls",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "49",
+      "player": "Jayson Tatum",
+      "team": "Boston Celtics",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "50",
+      "player": "Jaylon Tyson",
+      "team": "Cleveland Cavaliers",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "51",
+      "player": "Jaylen Brown",
+      "team": "Boston Celtics",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "52",
+      "player": "Jarrett Allen",
+      "team": "Cleveland Cavaliers",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "53",
+      "player": "Jarace Walker",
+      "team": "Indiana Pacers",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "54",
+      "player": "James Harden",
+      "team": "Los Angeles Clippers",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "55",
+      "player": "Jamal Murray",
+      "team": "Denver Nuggets",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "56",
+      "player": "Jalen Johnson",
+      "team": "Atlanta Hawks",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "57",
+      "player": "Jalen Duren",
+      "team": "Detroit Pistons",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "58",
+      "player": "Jalen Green",
+      "team": "Houston Rockets",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "59",
+      "player": "Jae'Sean Tate",
+      "team": "Houston Rockets",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "60",
+      "player": "Jaden Hardy",
+      "team": "Dallas Mavericks",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "61",
+      "player": "Jaden Ivey",
+      "team": "Detroit Pistons",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "62",
+      "player": "Jabari Smith Jr.",
+      "team": "Houston Rockets",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "63",
+      "player": "Ivica Zubac",
+      "team": "Los Angeles Clippers",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "64",
+      "player": "Ausar Thompson",
+      "team": "Detroit Pistons",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "65",
+      "player": "Grant Williams",
+      "team": "Charlotte Hornets",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "66",
+      "player": "Fred VanVleet",
+      "team": "Houston Rockets",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "67",
+      "player": "Evan Mobley",
+      "team": "Cleveland Cavaliers",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "68",
+      "player": "Dyson Daniels",
+      "team": "Atlanta Hawks",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "69",
+      "player": "Donovan Mitchell",
+      "team": "Cleveland Cavaliers",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "70",
+      "player": "Dillon Brooks",
+      "team": "Houston Rockets",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "71",
+      "player": "Derrick White",
+      "team": "Boston Celtics",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "72",
+      "player": "Dereck Lively II",
+      "team": "Dallas Mavericks",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "73",
+      "player": "De'Andre Hunter",
+      "team": "Cleveland Cavaliers",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "74",
+      "player": "Day'Ron Sharpe",
+      "team": "Brooklyn Nets",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "75",
+      "player": "DaRon Holmes II",
+      "team": "Denver Nuggets",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "76",
+      "player": "Darius Garland",
+      "team": "Cleveland Cavaliers",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "77",
+      "player": "Dario Šarić",
+      "team": "Denver Nuggets",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "78",
+      "player": "Daniel Gafford",
+      "team": "Dallas Mavericks",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "79",
+      "player": "D'Angelo Russell",
+      "team": "Brooklyn Nets",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "80",
+      "player": "Coby White",
+      "team": "Chicago Bulls",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "81",
+      "player": "Clint Capela",
+      "team": "Atlanta Hawks",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "82",
+      "player": "Christian Braun",
+      "team": "Denver Nuggets",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "83",
+      "player": "Chris Duarte",
+      "team": "Chicago Bulls",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "84",
+      "player": "Cameron Johnson",
+      "team": "Brooklyn Nets",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "85",
+      "player": "Cam Thomas",
+      "team": "Brooklyn Nets",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "86",
+      "player": "Cam Whitmore",
+      "team": "Houston Rockets",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "87",
+      "player": "Caleb Martin",
+      "team": "Dallas Mavericks",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "88",
+      "player": "Cade Cunningham",
+      "team": "Detroit Pistons",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "89",
+      "player": "Brandon Miller",
+      "team": "Charlotte Hornets",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "90",
+      "player": "Bones Hyland",
+      "team": "Minnesota Timberwolves",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "91",
+      "player": "Dariq Whitehead",
+      "team": "Brooklyn Nets",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "92",
+      "player": "Bogdan Bogdanović",
+      "team": "Los Angeles Clippers",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "93",
+      "player": "Bennedict Mathurin",
+      "team": "Indiana Pacers",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "94",
+      "player": "Ben Sheppard",
+      "team": "Indiana Pacers",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "95",
+      "player": "Ayo Dosunmu",
+      "team": "Chicago Bulls",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "96",
+      "player": "Anthony Davis",
+      "team": "Dallas Mavericks",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "97",
+      "player": "Andrew Nembhard",
+      "team": "Indiana Pacers",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "98",
+      "player": "Alperen Sengun",
+      "team": "Houston Rockets",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "99",
+      "player": "Al Horford",
+      "team": "Boston Celtics",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "100",
+      "player": "Aaron Gordon",
+      "team": "Denver Nuggets",
+      "rookie": false,
+      "subset": "Base Cards I"
+    },
+    {
+      "card_number": "101",
+      "player": "Jalen Brunson",
+      "team": "New York Knicks",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "102",
+      "player": "Yves Missi",
+      "team": "New Orleans Pelicans",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "103",
+      "player": "Anthony Black",
+      "team": "Orlando Magic",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "104",
+      "player": "Trey Murphy III",
+      "team": "New Orleans Pelicans",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "105",
+      "player": "Jaylin Williams",
+      "team": "Oklahoma City Thunder",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "106",
+      "player": "Mason Plumlee",
+      "team": "Phoenix Suns",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "107",
+      "player": "Grayson Allen",
+      "team": "Phoenix Suns",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "108",
+      "player": "Antonio Reeves",
+      "team": "New Orleans Pelicans",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "109",
+      "player": "Oso Ighodaro",
+      "team": "Phoenix Suns",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "110",
+      "player": "Gary Trent Jr.",
+      "team": "Milwaukee Bucks",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "111",
+      "player": "Pacôme Dadiet",
+      "team": "New York Knicks",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "112",
+      "player": "Terry Rozier III",
+      "team": "Miami Heat",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "113",
+      "player": "Wendell Carter Jr.",
+      "team": "Orlando Magic",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "114",
+      "player": "Kelly Oubre Jr.",
+      "team": "Philadelphia 76ers",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "115",
+      "player": "Jalen Suggs",
+      "team": "Orlando Magic",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "116",
+      "player": "Franz Wagner",
+      "team": "Orlando Magic",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "117",
+      "player": "Luke Kennard",
+      "team": "Memphis Grizzlies",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "118",
+      "player": "Kyle Kuzma",
+      "team": "Milwaukee Bucks",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "119",
+      "player": "Gabe Vincent",
+      "team": "Los Angeles Lakers",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "120",
+      "player": "Herbert Jones",
+      "team": "New Orleans Pelicans",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "121",
+      "player": "Isaiah Joe",
+      "team": "Oklahoma City Thunder",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "122",
+      "player": "Anfernee Simons",
+      "team": "Portland Trail Blazers",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "123",
+      "player": "Julius Randle",
+      "team": "Minnesota Timberwolves",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "124",
+      "player": "Bobby Portis",
+      "team": "Milwaukee Bucks",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "125",
+      "player": "Jaxson Hayes",
+      "team": "Los Angeles Lakers",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "126",
+      "player": "Austin Reaves",
+      "team": "Los Angeles Lakers",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "127",
+      "player": "LeBron James",
+      "team": "Los Angeles Lakers",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "128",
+      "player": "Zach Edey",
+      "team": "Memphis Grizzlies",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "129",
+      "player": "Kel'el Ware",
+      "team": "Miami Heat",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "130",
+      "player": "Dalton Knecht",
+      "team": "Los Angeles Lakers",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "131",
+      "player": "OG Anunoby",
+      "team": "New York Knicks",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "132",
+      "player": "Mike Conley",
+      "team": "Minnesota Timberwolves",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "133",
+      "player": "Brandon Clarke",
+      "team": "Memphis Grizzlies",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "134",
+      "player": "Chet Holmgren",
+      "team": "Oklahoma City Thunder",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "135",
+      "player": "Thaddeus Young",
+      "team": "Phoenix Suns",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "136",
+      "player": "CJ McCollum",
+      "team": "New Orleans Pelicans",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "137",
+      "player": "Giannis Antetokounmpo",
+      "team": "Milwaukee Bucks",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "138",
+      "player": "Bam Adebayo",
+      "team": "Miami Heat",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "139",
+      "player": "Tyler Kolek",
+      "team": "New York Knicks",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "140",
+      "player": "Paolo Banchero",
+      "team": "Orlando Magic",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "141",
+      "player": "Shai Gilgeous-Alexander",
+      "team": "Oklahoma City Thunder",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "142",
+      "player": "Joe Ingles",
+      "team": "Minnesota Timberwolves",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "143",
+      "player": "Kentavious Caldwell-Pope",
+      "team": "Orlando Magic",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "144",
+      "player": "Jose Alvarado",
+      "team": "New Orleans Pelicans",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "145",
+      "player": "Donte DiVincenzo",
+      "team": "Minnesota Timberwolves",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "146",
+      "player": "Tyus Jones",
+      "team": "Phoenix Suns",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "147",
+      "player": "Taurean Prince",
+      "team": "Milwaukee Bucks",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "148",
+      "player": "Rui Hachimura",
+      "team": "Los Angeles Lakers",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "149",
+      "player": "Joel Embiid",
+      "team": "Philadelphia 76ers",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "150",
+      "player": "Shaedon Sharpe",
+      "team": "Portland Trail Blazers",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "151",
+      "player": "Anthony Edwards",
+      "team": "Minnesota Timberwolves",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "152",
+      "player": "Kyle Lowry",
+      "team": "Philadelphia 76ers",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "153",
+      "player": "Damian Lillard",
+      "team": "Milwaukee Bucks",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "154",
+      "player": "Jarred Vanderbilt",
+      "team": "Los Angeles Lakers",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "155",
+      "player": "Kevin Durant",
+      "team": "Houston Rockets",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "156",
+      "player": "Naz Reid",
+      "team": "Minnesota Timberwolves",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "157",
+      "player": "Maxi Kleber",
+      "team": "Los Angeles Lakers",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "158",
+      "player": "Ja Morant",
+      "team": "Memphis Grizzlies",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "159",
+      "player": "Brook Lopez",
+      "team": "Milwaukee Bucks",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "160",
+      "player": "Josh Hart",
+      "team": "New York Knicks",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "161",
+      "player": "Jaime Jaquez Jr.",
+      "team": "Miami Heat",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "162",
+      "player": "Rob Dillingham",
+      "team": "Minnesota Timberwolves",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "163",
+      "player": "Jaren Jackson Jr.",
+      "team": "Memphis Grizzlies",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "164",
+      "player": "Bol Bol",
+      "team": "Phoenix Suns",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "165",
+      "player": "Rudy Gobert",
+      "team": "Minnesota Timberwolves",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "166",
+      "player": "Scoot Henderson",
+      "team": "Portland Trail Blazers",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "167",
+      "player": "Jonathan Isaac",
+      "team": "Orlando Magic",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "168",
+      "player": "Deandre Ayton",
+      "team": "Portland Trail Blazers",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "169",
+      "player": "Matisse Thybulle",
+      "team": "Portland Trail Blazers",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "170",
+      "player": "Alex Caruso",
+      "team": "Oklahoma City Thunder",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "171",
+      "player": "Paul George",
+      "team": "Philadelphia 76ers",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "172",
+      "player": "Nikola Jović",
+      "team": "Miami Heat",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "173",
+      "player": "Tristan da Silva",
+      "team": "Orlando Magic",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "174",
+      "player": "Desmond Bane",
+      "team": "Memphis Grizzlies",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "175",
+      "player": "Cole Anthony",
+      "team": "Orlando Magic",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "176",
+      "player": "Jaden McDaniels",
+      "team": "Minnesota Timberwolves",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "177",
+      "player": "Luguentz Dort",
+      "team": "Oklahoma City Thunder",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "178",
+      "player": "Ryan Dunn",
+      "team": "Phoenix Suns",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "179",
+      "player": "Karl-Anthony Towns",
+      "team": "New York Knicks",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "180",
+      "player": "Andrew Wiggins",
+      "team": "Miami Heat",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "181",
+      "player": "Isaiah Hartenstein",
+      "team": "Oklahoma City Thunder",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "182",
+      "player": "Bronny James Jr.",
+      "team": "Los Angeles Lakers",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "183",
+      "player": "Adem Bona",
+      "team": "Philadelphia 76ers",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "184",
+      "player": "Eric Gordon",
+      "team": "Philadelphia 76ers",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "185",
+      "player": "Tyrese Maxey",
+      "team": "Philadelphia 76ers",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "186",
+      "player": "Dejounte Murray",
+      "team": "New Orleans Pelicans",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "187",
+      "player": "Jalen Williams",
+      "team": "Oklahoma City Thunder",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "188",
+      "player": "Tyler Herro",
+      "team": "Miami Heat",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "189",
+      "player": "Pelle Larsson",
+      "team": "Miami Heat",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "190",
+      "player": "Pat Connaughton",
+      "team": "Milwaukee Bucks",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "191",
+      "player": "Cason Wallace",
+      "team": "Oklahoma City Thunder",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "192",
+      "player": "Dorian Finney-Smith",
+      "team": "Los Angeles Lakers",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "193",
+      "player": "Nickeil Alexander-Walker",
+      "team": "Minnesota Timberwolves",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "194",
+      "player": "Bradley Beal",
+      "team": "Phoenix Suns",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "195",
+      "player": "Devin Booker",
+      "team": "Phoenix Suns",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "196",
+      "player": "Aaron Wiggins",
+      "team": "Oklahoma City Thunder",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "197",
+      "player": "Quentin Grimes",
+      "team": "Philadelphia 76ers",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "198",
+      "player": "Terrence Shannon Jr.",
+      "team": "Minnesota Timberwolves",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "199",
+      "player": "GG Jackson II",
+      "team": "Memphis Grizzlies",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "200",
+      "player": "Jaylen Wells",
+      "team": "Memphis Grizzlies",
+      "rookie": false,
+      "subset": "Base Cards II"
+    },
+    {
+      "card_number": "201",
+      "player": "Stephen Curry",
+      "team": "Golden State Warriors",
+      "rookie": false,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "202",
+      "player": "Devin Vassell",
+      "team": "San Antonio Spurs",
+      "rookie": false,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "203",
+      "player": "Scottie Barnes",
+      "team": "Toronto Raptors",
+      "rookie": false,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "204",
+      "player": "Khris Middleton",
+      "team": "Washington Wizards",
+      "rookie": false,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "205",
+      "player": "Walker Kessler",
+      "team": "Utah Jazz",
+      "rookie": false,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "206",
+      "player": "Jonas Valančiūnas",
+      "team": "Sacramento Kings",
+      "rookie": false,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "207",
+      "player": "Jordan Poole",
+      "team": "Washington Wizards",
+      "rookie": false,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "208",
+      "player": "Bilal Coulibaly",
+      "team": "Washington Wizards",
+      "rookie": false,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "209",
+      "player": "Jimmy Butler III",
+      "team": "Golden State Warriors",
+      "rookie": false,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "210",
+      "player": "Collin Sexton",
+      "team": "Utah Jazz",
+      "rookie": false,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "211",
+      "player": "Jonathan Kuminga",
+      "team": "Golden State Warriors",
+      "rookie": false,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "212",
+      "player": "Immanuel Quickley",
+      "team": "Toronto Raptors",
+      "rookie": false,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "213",
+      "player": "Kyle Filipowski",
+      "team": "Utah Jazz",
+      "rookie": false,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "214",
+      "player": "Gradey Dick",
+      "team": "Toronto Raptors",
+      "rookie": false,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "215",
+      "player": "Buddy Hield",
+      "team": "Golden State Warriors",
+      "rookie": false,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "216",
+      "player": "Harrison Barnes",
+      "team": "San Antonio Spurs",
+      "rookie": false,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "217",
+      "player": "Kris Murray",
+      "team": "Portland Trailblazers",
+      "rookie": false,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "218",
+      "player": "Alex Sarr",
+      "team": "Washington Wizards",
+      "rookie": false,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "219",
+      "player": "Chris Paul",
+      "team": "San Antonio Spurs",
+      "rookie": false,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "220",
+      "player": "Keldon Johnson",
+      "team": "San Antonio Spurs",
+      "rookie": false,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "221",
+      "player": "Victor Wembanyama",
+      "team": "San Antonio Spurs",
+      "rookie": false,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "222",
+      "player": "Harrison Ingram",
+      "team": "San Antonio Spurs",
+      "rookie": false,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "223",
+      "player": "Dwight Powell",
+      "team": "Dallas Mavericks",
+      "rookie": false,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "224",
+      "player": "Marcus Smart",
+      "team": "Washington Wizards",
+      "rookie": false,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "225",
+      "player": "RJ Barrett",
+      "team": "Toronto Raptors",
+      "rookie": false,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "226",
+      "player": "Sidy Cissoko",
+      "team": "Portland Trailblazers",
+      "rookie": false,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "227",
+      "player": "Keegan Murray",
+      "team": "Sacramento Kings",
+      "rookie": false,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "228",
+      "player": "Stephon Castle",
+      "team": "San Antonio Spurs",
+      "rookie": false,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "229",
+      "player": "Domantas Sabonis",
+      "team": "Sacramento Kings",
+      "rookie": false,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "230",
+      "player": "Jake LaRavia",
+      "team": "Sacramento Kings",
+      "rookie": false,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "231",
+      "player": "Matas Buzelis",
+      "team": "Chicago Bulls",
+      "rookie": false,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "232",
+      "player": "Zach LaVine",
+      "team": "Sacramento Kings",
+      "rookie": false,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "233",
+      "player": "De'Aaron Fox",
+      "team": "San Antonio Spurs",
+      "rookie": false,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "234",
+      "player": "Draymond Green",
+      "team": "Golden State Warriors",
+      "rookie": false,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "235",
+      "player": "Keyonte George",
+      "team": "Utah Jazz",
+      "rookie": false,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "236",
+      "player": "Richaun Holmes",
+      "team": "Washington Wizards",
+      "rookie": false,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "237",
+      "player": "Kyshawn George",
+      "team": "Washington Wizards",
+      "rookie": false,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "238",
+      "player": "Lauri Markkanen",
+      "team": "Utah Jazz",
+      "rookie": false,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "239",
+      "player": "Jeremy Sochan",
+      "team": "San Antonio Spurs",
+      "rookie": false,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "240",
+      "player": "DeMar DeRozan",
+      "team": "Sacramento Kings",
+      "rookie": false,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "241",
+      "player": "Dwyane Wade",
+      "team": "Miami Heat",
+      "rookie": false,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "242",
+      "player": "Shaquille O'Neal",
+      "team": "Los Angeles Lakers",
+      "rookie": false,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "243",
+      "player": "Larry Bird",
+      "team": "Boston Celtics",
+      "rookie": false,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "244",
+      "player": "Magic Johnson",
+      "team": "Los Angeles Lakers",
+      "rookie": false,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "245",
+      "player": "Tracy McGrady",
+      "team": "Orlando Magic",
+      "rookie": false,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "246",
+      "player": "Dirk Nowitzki",
+      "team": "Dallas Mavericks",
+      "rookie": false,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "247",
+      "player": "Kevin Garnett",
+      "team": "Boston Celtics",
+      "rookie": false,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "248",
+      "player": "Carmelo Anthony",
+      "team": "New York Knicks",
+      "rookie": false,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "249",
+      "player": "Rick Barry",
+      "team": "Golden State Warriors",
+      "rookie": false,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "250",
+      "player": "John Stockton",
+      "team": "Utah Jazz",
+      "rookie": false,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "251",
+      "player": "Cooper Flagg",
+      "team": "Dallas Mavericks",
+      "rookie": true,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "252",
+      "player": "Dylan Harper",
+      "team": "San Antonio Spurs",
+      "rookie": true,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "253",
+      "player": "VJ Edgecombe",
+      "team": "Philadelphia 76ers",
+      "rookie": true,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "254",
+      "player": "Kon Knueppel",
+      "team": "Charlotte Hornets",
+      "rookie": true,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "255",
+      "player": "Ace Bailey",
+      "team": "Utah Jazz",
+      "rookie": true,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "256",
+      "player": "Tre Johnson III",
+      "team": "Washington Wizards",
+      "rookie": true,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "257",
+      "player": "Jeremiah Fears",
+      "team": "New Orleans Pelicans",
+      "rookie": true,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "258",
+      "player": "Egor Dëmin",
+      "team": "Brooklyn Nets",
+      "rookie": true,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "259",
+      "player": "Collin Murray-Boyles",
+      "team": "Toronto Raptors",
+      "rookie": true,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "260",
+      "player": "Khaman Maluach",
+      "team": "Phoenix Suns",
+      "rookie": true,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "261",
+      "player": "Cedric Coward",
+      "team": "Memphis Grizzlies",
+      "rookie": true,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "262",
+      "player": "Noa Essengue",
+      "team": "Chicago Bulls",
+      "rookie": true,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "263",
+      "player": "Derik Queen",
+      "team": "New Orleans Pelicans",
+      "rookie": true,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "264",
+      "player": "Carter Bryant",
+      "team": "San Antonio Spurs",
+      "rookie": true,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "265",
+      "player": "Thomas Sorber",
+      "team": "Oklahoma City Thunder",
+      "rookie": true,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "266",
+      "player": "Yang Hansen",
+      "team": "Portland Trail Blazers",
+      "rookie": true,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "267",
+      "player": "Joan Beringer",
+      "team": "Minnesota Timberwolves",
+      "rookie": true,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "268",
+      "player": "Walter Clayton Jr.",
+      "team": "Utah Jazz",
+      "rookie": true,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "269",
+      "player": "Nolan Traore",
+      "team": "Brooklyn Nets",
+      "rookie": true,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "270",
+      "player": "Kasparas Jakučionis",
+      "team": "Miami Heat",
+      "rookie": true,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "271",
+      "player": "Will Riley",
+      "team": "Washington Wizards",
+      "rookie": true,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "272",
+      "player": "Drake Powell",
+      "team": "Brooklyn Nets",
+      "rookie": true,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "273",
+      "player": "Asa Newell",
+      "team": "Atlanta Hawks",
+      "rookie": true,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "274",
+      "player": "Nique Clifford",
+      "team": "Sacramento Kings",
+      "rookie": true,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "275",
+      "player": "Jase Richardson",
+      "team": "Orlando Magic",
+      "rookie": true,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "276",
+      "player": "Ben Saraf",
+      "team": "Brooklyn Nets",
+      "rookie": true,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "277",
+      "player": "Danny Wolf",
+      "team": "Brooklyn Nets",
+      "rookie": true,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "278",
+      "player": "Hugo González",
+      "team": "Boston Celtics",
+      "rookie": true,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "279",
+      "player": "Liam McNeeley",
+      "team": "Charlotte Hornets",
+      "rookie": true,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "280",
+      "player": "Yanic Konan-Niederhäuser",
+      "team": "Los Angeles Clippers",
+      "rookie": true,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "281",
+      "player": "Rasheer Fleming",
+      "team": "Phoenix Suns",
+      "rookie": true,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "282",
+      "player": "Noah Penda",
+      "team": "Orlando Magic",
+      "rookie": true,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "283",
+      "player": "Sion James",
+      "team": "Charlotte Hornets",
+      "rookie": true,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "284",
+      "player": "Ryan Kalkbrenner",
+      "team": "Charlotte Hornets",
+      "rookie": true,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "285",
+      "player": "Johni Broome",
+      "team": "Philadelphia 76ers",
+      "rookie": true,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "286",
+      "player": "Adou Thiero",
+      "team": "Los Angeles Lakers",
+      "rookie": true,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "287",
+      "player": "Will Richard",
+      "team": "Golden State Warriors",
+      "rookie": true,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "288",
+      "player": "Chaz Lanier",
+      "team": "Detroit Pistons",
+      "rookie": true,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "289",
+      "player": "Kam Jones",
+      "team": "Indiana Pacers",
+      "rookie": true,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "290",
+      "player": "Alijah Martin",
+      "team": "Toronto Raptors",
+      "rookie": true,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "291",
+      "player": "Micah Peavy",
+      "team": "New Orleans Pelicans",
+      "rookie": true,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "292",
+      "player": "Koby Brea",
+      "team": "Phoenix Suns",
+      "rookie": true,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "293",
+      "player": "Maxime Raynaud",
+      "team": "Sacramento Kings",
+      "rookie": true,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "294",
+      "player": "Jamir Watkins",
+      "team": "Washington Wizards",
+      "rookie": true,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "295",
+      "player": "Brooks Barnhizer",
+      "team": "Oklahoma City Thunder",
+      "rookie": true,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "296",
+      "player": "Rocco Zikarsky",
+      "team": "Minnesota Timberwolves",
+      "rookie": true,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "297",
+      "player": "Amari Williams",
+      "team": "Boston Celtics",
+      "rookie": true,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "298",
+      "player": "Alex Toohey",
+      "team": "Golden State Warriors",
+      "rookie": true,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "299",
+      "player": "Javon Small",
+      "team": "Memphis Grizzlies",
+      "rookie": true,
+      "subset": "Base Cards III"
+    },
+    {
+      "card_number": "300",
+      "player": "Tyrese Proctor",
+      "team": "Cleveland Cavaliers",
+      "rookie": true,
+      "subset": "Base Cards III"
+    }
+  ],
+  "import_warnings": []
+}

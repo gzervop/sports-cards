@@ -1,0 +1,4388 @@
+{
+  "id": "2026-topps-chrome-football",
+  "manufacturer": "Topps (Fanatics)",
+  "brand": "Topps Chrome",
+  "name": "2026 Topps Chrome Football",
+  "sport": "football",
+  "league": "NFL",
+  "season": "2026",
+  "release_date": "2026-11-18",
+  "release_notes": "FDI Jumbo 2026-11-13; Hobby/Retail 2026-11-18; Mega 2026-12-16",
+  "sources": [
+    "https://www.checklistinsider.com/2026-topps-chrome-football",
+    "https://cardsmithsbreaks.com/full-checklist/2026-topps-chrome-football/"
+  ],
+  "data_status": "Research draft. Source checklists are marked 'subject to change'. Insert/auto lists partly truncated in sources; nulls mean unknown.",
+  "totals": {
+    "cards_reported": 2479,
+    "subsets_reported": 59,
+    "base": 400
+  },
+  "formats": [
+    {
+      "code": "hobby",
+      "name": "Hobby Box",
+      "packs_per_box": 20,
+      "cards_per_pack": 4,
+      "boxes_per_case": 12,
+      "guaranteed": "1 auto",
+      "msrp_usd": 439.99
+    },
+    {
+      "code": "jumbo",
+      "name": "Jumbo Box",
+      "packs_per_box": 12,
+      "cards_per_pack": 11,
+      "boxes_per_case": null,
+      "guaranteed": "2 autos",
+      "msrp_usd": 789.99
+    },
+    {
+      "code": "fdi_jumbo",
+      "name": "First Day Issue Jumbo",
+      "packs_per_box": 12,
+      "cards_per_pack": 11,
+      "boxes_per_case": null,
+      "guaranteed": "1 Molten Mercury auto, 2 other autos, 2 Molten Mercury parallels",
+      "msrp_usd": null
+    },
+    {
+      "code": "breaker_delight",
+      "name": "Breaker's Delight",
+      "packs_per_box": 1,
+      "cards_per_pack": 12,
+      "boxes_per_case": null,
+      "guaranteed": "1 Geometric auto + 1 other auto",
+      "msrp_usd": null
+    },
+    {
+      "code": "mega",
+      "name": "Mega Box",
+      "packs_per_box": 6,
+      "cards_per_pack": 7,
+      "boxes_per_case": null,
+      "guaranteed": null,
+      "msrp_usd": 79.99
+    },
+    {
+      "code": "value_blaster",
+      "name": "Value Blaster",
+      "packs_per_box": 7,
+      "cards_per_pack": 4,
+      "boxes_per_case": null,
+      "guaranteed": null,
+      "msrp_usd": 44.99
+    },
+    {
+      "code": "hanger",
+      "name": "Hanger Box",
+      "packs_per_box": 1,
+      "cards_per_pack": 14,
+      "boxes_per_case": null,
+      "guaranteed": null,
+      "msrp_usd": 19.99
+    },
+    {
+      "code": "fanatics_mega",
+      "name": "Fanatics Mega",
+      "packs_per_box": null,
+      "cards_per_pack": null,
+      "boxes_per_case": null,
+      "guaranteed": null,
+      "msrp_usd": null
+    }
+  ],
+  "subsets": [
+    {
+      "name": "Base",
+      "type": "base",
+      "card_count": 300,
+      "parallels": [
+        {
+          "name": "Refractor",
+          "print_run": null,
+          "hobby_odds": "1:3"
+        },
+        {
+          "name": "Yellow Refractor",
+          "print_run": 275,
+          "hobby_odds": "1:83"
+        },
+        {
+          "name": "Pink Refractor",
+          "print_run": 250,
+          "hobby_odds": "1:92"
+        },
+        {
+          "name": "Aqua Refractor",
+          "print_run": 199,
+          "hobby_odds": "1:115"
+        },
+        {
+          "name": "Blue Refractor",
+          "print_run": 150,
+          "hobby_odds": "1:153"
+        },
+        {
+          "name": "Green Refractor",
+          "print_run": 99,
+          "hobby_odds": "1:231"
+        },
+        {
+          "name": "Purple Refractor",
+          "print_run": 75,
+          "hobby_odds": "1:305"
+        },
+        {
+          "name": "Gold Refractor",
+          "print_run": 50,
+          "hobby_odds": "1:458"
+        },
+        {
+          "name": "White Refractor",
+          "print_run": 30,
+          "hobby_odds": "1:763"
+        },
+        {
+          "name": "Orange Refractor",
+          "print_run": 25,
+          "hobby_odds": "1:916"
+        },
+        {
+          "name": "Black Refractor",
+          "print_run": 10,
+          "hobby_odds": "1:2,290"
+        },
+        {
+          "name": "Red Refractor",
+          "print_run": 5,
+          "hobby_odds": "1:4,587"
+        },
+        {
+          "name": "FrozenFractor",
+          "print_run": 5,
+          "hobby_odds": "1:4,587",
+          "notes": "Source prints '5/0'; print run unconfirmed"
+        },
+        {
+          "name": "SuperFractor",
+          "print_run": 1,
+          "hobby_odds": "1:22,096"
+        },
+        {
+          "name": "Lava (all colors above)",
+          "print_run": null,
+          "notes": "Each colored Refractor also has a Lava version with the same print run"
+        },
+        {
+          "name": "Prism Refractor",
+          "print_run": null,
+          "exclusive_to_formats": [
+            "hobby"
+          ],
+          "hobby_odds": "1:7"
+        },
+        {
+          "name": "Neon Burst Refractor",
+          "print_run": null,
+          "exclusive_to_formats": [
+            "hobby",
+            "jumbo",
+            "fdi_jumbo"
+          ],
+          "hobby_odds": "1:40"
+        },
+        {
+          "name": "Molten Mercury Refractor",
+          "print_run": 11,
+          "exclusive_to_formats": [
+            "fdi_jumbo"
+          ],
+          "notes": "Cardsmiths lists /6; Checklist Insider lists /11"
+        },
+        {
+          "name": "Wave Refractors (Blue to Red)",
+          "print_run": null,
+          "exclusive_to_formats": [
+            "jumbo",
+            "fdi_jumbo"
+          ]
+        },
+        {
+          "name": "Geometric Refractors (incl. Tie Dye /2)",
+          "print_run": null,
+          "exclusive_to_formats": [
+            "breaker_delight"
+          ]
+        },
+        {
+          "name": "X-Fractor",
+          "print_run": null,
+          "exclusive_to_formats": [
+            "mega"
+          ]
+        },
+        {
+          "name": "RayWave Refractor",
+          "print_run": null,
+          "exclusive_to_formats": [
+            "value_blaster"
+          ]
+        },
+        {
+          "name": "Football Leather",
+          "print_run": null,
+          "exclusive_to_formats": [
+            "value_blaster"
+          ]
+        },
+        {
+          "name": "Pulsar Refractor",
+          "print_run": null,
+          "exclusive_to_formats": [
+            "hanger"
+          ]
+        },
+        {
+          "name": "LogoFractor / Blue LogoFractor",
+          "print_run": null,
+          "exclusive_to_formats": [
+            "fanatics_mega"
+          ]
+        }
+      ],
+      "notes": "#1-300 veterans"
+    },
+    {
+      "name": "Base Rookies",
+      "type": "base",
+      "card_count": 100,
+      "parallels": [
+        {
+          "name": "Refractor",
+          "print_run": null,
+          "hobby_odds": "1:3"
+        },
+        {
+          "name": "Yellow Refractor",
+          "print_run": 275,
+          "hobby_odds": "1:83"
+        },
+        {
+          "name": "Pink Refractor",
+          "print_run": 250,
+          "hobby_odds": "1:92"
+        },
+        {
+          "name": "Aqua Refractor",
+          "print_run": 199,
+          "hobby_odds": "1:115"
+        },
+        {
+          "name": "Blue Refractor",
+          "print_run": 150,
+          "hobby_odds": "1:153"
+        },
+        {
+          "name": "Green Refractor",
+          "print_run": 99,
+          "hobby_odds": "1:231"
+        },
+        {
+          "name": "Purple Refractor",
+          "print_run": 75,
+          "hobby_odds": "1:305"
+        },
+        {
+          "name": "Gold Refractor",
+          "print_run": 50,
+          "hobby_odds": "1:458"
+        },
+        {
+          "name": "White Refractor",
+          "print_run": 30,
+          "hobby_odds": "1:763"
+        },
+        {
+          "name": "Orange Refractor",
+          "print_run": 25,
+          "hobby_odds": "1:916"
+        },
+        {
+          "name": "Black Refractor",
+          "print_run": 10,
+          "hobby_odds": "1:2,290"
+        },
+        {
+          "name": "Red Refractor",
+          "print_run": 5,
+          "hobby_odds": "1:4,587"
+        },
+        {
+          "name": "FrozenFractor",
+          "print_run": 5,
+          "hobby_odds": "1:4,587",
+          "notes": "Source prints '5/0'; print run unconfirmed"
+        },
+        {
+          "name": "SuperFractor",
+          "print_run": 1,
+          "hobby_odds": "1:22,096"
+        },
+        {
+          "name": "Lava (all colors above)",
+          "print_run": null,
+          "notes": "Each colored Refractor also has a Lava version with the same print run"
+        },
+        {
+          "name": "Prism Refractor",
+          "print_run": null,
+          "exclusive_to_formats": [
+            "hobby"
+          ],
+          "hobby_odds": "1:7"
+        },
+        {
+          "name": "Neon Burst Refractor",
+          "print_run": null,
+          "exclusive_to_formats": [
+            "hobby",
+            "jumbo",
+            "fdi_jumbo"
+          ],
+          "hobby_odds": "1:40"
+        },
+        {
+          "name": "Molten Mercury Refractor",
+          "print_run": 11,
+          "exclusive_to_formats": [
+            "fdi_jumbo"
+          ],
+          "notes": "Cardsmiths lists /6; Checklist Insider lists /11"
+        },
+        {
+          "name": "Wave Refractors (Blue to Red)",
+          "print_run": null,
+          "exclusive_to_formats": [
+            "jumbo",
+            "fdi_jumbo"
+          ]
+        },
+        {
+          "name": "Geometric Refractors (incl. Tie Dye /2)",
+          "print_run": null,
+          "exclusive_to_formats": [
+            "breaker_delight"
+          ]
+        },
+        {
+          "name": "X-Fractor",
+          "print_run": null,
+          "exclusive_to_formats": [
+            "mega"
+          ]
+        },
+        {
+          "name": "RayWave Refractor",
+          "print_run": null,
+          "exclusive_to_formats": [
+            "value_blaster"
+          ]
+        },
+        {
+          "name": "Football Leather",
+          "print_run": null,
+          "exclusive_to_formats": [
+            "value_blaster"
+          ]
+        },
+        {
+          "name": "Pulsar Refractor",
+          "print_run": null,
+          "exclusive_to_formats": [
+            "hanger"
+          ]
+        },
+        {
+          "name": "LogoFractor / Blue LogoFractor",
+          "print_run": null,
+          "exclusive_to_formats": [
+            "fanatics_mega"
+          ]
+        }
+      ],
+      "notes": "#301-400 rookies (RC)"
+    },
+    {
+      "name": "Image Variations",
+      "type": "variation",
+      "card_count": 30,
+      "parallels": []
+    },
+    {
+      "name": "Rookie Image Variations",
+      "type": "variation",
+      "card_count": 20,
+      "parallels": []
+    },
+    {
+      "name": "Team Camo Variations",
+      "type": "variation",
+      "card_count": null,
+      "parallels": []
+    },
+    {
+      "name": "Lightboard Logo Variations",
+      "type": "variation",
+      "card_count": null,
+      "parallels": []
+    },
+    {
+      "name": "Award Winners Variations",
+      "type": "variation",
+      "card_count": 5,
+      "parallels": []
+    },
+    {
+      "name": "Chrome Etch Variations",
+      "type": "variation",
+      "card_count": 25,
+      "parallels": []
+    },
+    {
+      "name": "Chrome Rookies Etch Variations",
+      "type": "variation",
+      "card_count": 25,
+      "parallels": []
+    },
+    {
+      "name": "2025 Base MVP Buyback",
+      "type": "variation",
+      "card_count": 1,
+      "parallels": [],
+      "notes": "Matthew Stafford"
+    },
+    {
+      "name": "1991 Topps Football",
+      "type": "insert",
+      "card_count": 25,
+      "parallels": [
+        {
+          "name": "Refractor",
+          "print_run": null
+        },
+        {
+          "name": "Yellow Refractor",
+          "print_run": 275
+        },
+        {
+          "name": "Pink Refractor",
+          "print_run": 250
+        },
+        {
+          "name": "Aqua Refractor",
+          "print_run": 199
+        },
+        {
+          "name": "Blue Refractor",
+          "print_run": 150
+        },
+        {
+          "name": "Green Refractor",
+          "print_run": 99
+        },
+        {
+          "name": "Purple Refractor",
+          "print_run": 75
+        },
+        {
+          "name": "Gold Refractor",
+          "print_run": 50
+        },
+        {
+          "name": "White Refractor",
+          "print_run": 30
+        },
+        {
+          "name": "Orange Refractor",
+          "print_run": 25
+        },
+        {
+          "name": "Black Refractor",
+          "print_run": 10
+        },
+        {
+          "name": "Red Refractor",
+          "print_run": 5
+        },
+        {
+          "name": "SuperFractor",
+          "print_run": 1
+        }
+      ]
+    },
+    {
+      "name": "Activators",
+      "type": "insert",
+      "card_count": 25,
+      "parallels": [
+        {
+          "name": "Refractor",
+          "print_run": null
+        },
+        {
+          "name": "X-Fractor",
+          "print_run": null
+        },
+        {
+          "name": "RayWave",
+          "print_run": null
+        },
+        {
+          "name": "Yellow Refractor",
+          "print_run": 275
+        },
+        {
+          "name": "Pink Refractor",
+          "print_run": 250
+        },
+        {
+          "name": "Aqua Refractor",
+          "print_run": 199
+        },
+        {
+          "name": "Blue Refractor",
+          "print_run": 150
+        },
+        {
+          "name": "Green Refractor",
+          "print_run": 99
+        },
+        {
+          "name": "Purple Refractor",
+          "print_run": 75
+        },
+        {
+          "name": "Gold Refractor",
+          "print_run": 50
+        },
+        {
+          "name": "White Refractor",
+          "print_run": 30
+        },
+        {
+          "name": "Orange Refractor",
+          "print_run": 25
+        },
+        {
+          "name": "Black Refractor",
+          "print_run": 10
+        },
+        {
+          "name": "Red Refractor",
+          "print_run": 5
+        },
+        {
+          "name": "SuperFractor",
+          "print_run": 1
+        }
+      ]
+    },
+    {
+      "name": "Ball of Duty",
+      "type": "insert",
+      "card_count": 25,
+      "parallels": [
+        {
+          "name": "Refractor",
+          "print_run": null
+        },
+        {
+          "name": "X-Fractor",
+          "print_run": null
+        },
+        {
+          "name": "RayWave",
+          "print_run": null
+        },
+        {
+          "name": "Yellow Refractor",
+          "print_run": 275
+        },
+        {
+          "name": "Pink Refractor",
+          "print_run": 250
+        },
+        {
+          "name": "Aqua Refractor",
+          "print_run": 199
+        },
+        {
+          "name": "Blue Refractor",
+          "print_run": 150
+        },
+        {
+          "name": "Green Refractor",
+          "print_run": 99
+        },
+        {
+          "name": "Purple Refractor",
+          "print_run": 75
+        },
+        {
+          "name": "Gold Refractor",
+          "print_run": 50
+        },
+        {
+          "name": "White Refractor",
+          "print_run": 30
+        },
+        {
+          "name": "Orange Refractor",
+          "print_run": 25
+        },
+        {
+          "name": "Black Refractor",
+          "print_run": 10
+        },
+        {
+          "name": "Red Refractor",
+          "print_run": 5
+        },
+        {
+          "name": "SuperFractor",
+          "print_run": 1
+        }
+      ]
+    },
+    {
+      "name": "All Chrome Team",
+      "type": "insert",
+      "card_count": 25,
+      "parallels": [
+        {
+          "name": "Refractor",
+          "print_run": null
+        },
+        {
+          "name": "X-Fractor",
+          "print_run": null
+        },
+        {
+          "name": "Yellow Refractor",
+          "print_run": 275
+        },
+        {
+          "name": "Pink Refractor",
+          "print_run": 250
+        },
+        {
+          "name": "Aqua Refractor",
+          "print_run": 199
+        },
+        {
+          "name": "Blue Refractor",
+          "print_run": 150
+        },
+        {
+          "name": "Green Refractor",
+          "print_run": 99
+        },
+        {
+          "name": "Purple Refractor",
+          "print_run": 75
+        },
+        {
+          "name": "Gold Refractor",
+          "print_run": 50
+        },
+        {
+          "name": "White Refractor",
+          "print_run": 30
+        },
+        {
+          "name": "Orange Refractor",
+          "print_run": 25
+        },
+        {
+          "name": "Black Refractor",
+          "print_run": 10
+        },
+        {
+          "name": "Red Refractor",
+          "print_run": 5
+        },
+        {
+          "name": "SuperFractor",
+          "print_run": 1
+        }
+      ]
+    },
+    {
+      "name": "Destiny",
+      "type": "insert",
+      "card_count": 35,
+      "parallels": [
+        {
+          "name": "Refractor",
+          "print_run": null
+        },
+        {
+          "name": "X-Fractor",
+          "print_run": null
+        },
+        {
+          "name": "Yellow Refractor",
+          "print_run": 275
+        },
+        {
+          "name": "Pink Refractor",
+          "print_run": 250
+        },
+        {
+          "name": "Aqua Refractor",
+          "print_run": 199
+        },
+        {
+          "name": "Blue Refractor",
+          "print_run": 150
+        },
+        {
+          "name": "Green Refractor",
+          "print_run": 99
+        },
+        {
+          "name": "Purple Refractor",
+          "print_run": 75
+        },
+        {
+          "name": "Gold Refractor",
+          "print_run": 50
+        },
+        {
+          "name": "White Refractor",
+          "print_run": 30
+        },
+        {
+          "name": "Orange Refractor",
+          "print_run": 25
+        },
+        {
+          "name": "Black Refractor",
+          "print_run": 10
+        },
+        {
+          "name": "Red Refractor",
+          "print_run": 5
+        },
+        {
+          "name": "SuperFractor",
+          "print_run": 1
+        }
+      ]
+    },
+    {
+      "name": "Gridlock",
+      "type": "insert",
+      "card_count": 25,
+      "parallels": [
+        {
+          "name": "Refractor",
+          "print_run": null
+        },
+        {
+          "name": "Yellow Refractor",
+          "print_run": 275
+        },
+        {
+          "name": "Pink Refractor",
+          "print_run": 250
+        },
+        {
+          "name": "Aqua Refractor",
+          "print_run": 199
+        },
+        {
+          "name": "Blue Refractor",
+          "print_run": 150
+        },
+        {
+          "name": "Green Refractor",
+          "print_run": 99
+        },
+        {
+          "name": "Purple Refractor",
+          "print_run": 75
+        },
+        {
+          "name": "Gold Refractor",
+          "print_run": 50
+        },
+        {
+          "name": "White Refractor",
+          "print_run": 30
+        },
+        {
+          "name": "Orange Refractor",
+          "print_run": 25
+        },
+        {
+          "name": "Black Refractor",
+          "print_run": 10
+        },
+        {
+          "name": "Red Refractor",
+          "print_run": 5
+        },
+        {
+          "name": "SuperFractor",
+          "print_run": 1
+        }
+      ]
+    },
+    {
+      "name": "Instinct",
+      "type": "insert",
+      "card_count": 40,
+      "parallels": [
+        {
+          "name": "Refractor",
+          "print_run": null
+        },
+        {
+          "name": "X-Fractor",
+          "print_run": null
+        },
+        {
+          "name": "Yellow Refractor",
+          "print_run": 275
+        },
+        {
+          "name": "Pink Refractor",
+          "print_run": 250
+        },
+        {
+          "name": "Aqua Refractor",
+          "print_run": 199
+        },
+        {
+          "name": "Blue Refractor",
+          "print_run": 150
+        },
+        {
+          "name": "Green Refractor",
+          "print_run": 99
+        },
+        {
+          "name": "Purple Refractor",
+          "print_run": 75
+        },
+        {
+          "name": "Gold Refractor",
+          "print_run": 50
+        },
+        {
+          "name": "White Refractor",
+          "print_run": 30
+        },
+        {
+          "name": "Orange Refractor",
+          "print_run": 25
+        },
+        {
+          "name": "Black Refractor",
+          "print_run": 10
+        },
+        {
+          "name": "Red Refractor",
+          "print_run": 5
+        },
+        {
+          "name": "SuperFractor",
+          "print_run": 1
+        }
+      ]
+    },
+    {
+      "name": "Serenity",
+      "type": "insert",
+      "card_count": 25,
+      "parallels": [
+        {
+          "name": "Refractor",
+          "print_run": null
+        },
+        {
+          "name": "X-Fractor",
+          "print_run": null
+        },
+        {
+          "name": "RayWave",
+          "print_run": null
+        },
+        {
+          "name": "Yellow Refractor",
+          "print_run": 275
+        },
+        {
+          "name": "Pink Refractor",
+          "print_run": 250
+        },
+        {
+          "name": "Aqua Refractor",
+          "print_run": 199
+        },
+        {
+          "name": "Blue Refractor",
+          "print_run": 150
+        },
+        {
+          "name": "Green Refractor",
+          "print_run": 99
+        },
+        {
+          "name": "Purple Refractor",
+          "print_run": 75
+        },
+        {
+          "name": "Gold Refractor",
+          "print_run": 50
+        },
+        {
+          "name": "White Refractor",
+          "print_run": 30
+        },
+        {
+          "name": "Orange Refractor",
+          "print_run": 25
+        },
+        {
+          "name": "Black Refractor",
+          "print_run": 10
+        },
+        {
+          "name": "Red Refractor",
+          "print_run": 5
+        },
+        {
+          "name": "SuperFractor",
+          "print_run": 1
+        }
+      ]
+    },
+    {
+      "name": "Touchdown Theory",
+      "type": "insert",
+      "card_count": 25,
+      "parallels": [
+        {
+          "name": "Refractor",
+          "print_run": null
+        },
+        {
+          "name": "X-Fractor",
+          "print_run": null
+        },
+        {
+          "name": "RayWave",
+          "print_run": null
+        },
+        {
+          "name": "Yellow Refractor",
+          "print_run": 275
+        },
+        {
+          "name": "Pink Refractor",
+          "print_run": 250
+        },
+        {
+          "name": "Aqua Refractor",
+          "print_run": 199
+        },
+        {
+          "name": "Blue Refractor",
+          "print_run": 150
+        },
+        {
+          "name": "Green Refractor",
+          "print_run": 99
+        },
+        {
+          "name": "Purple Refractor",
+          "print_run": 75
+        },
+        {
+          "name": "Gold Refractor",
+          "print_run": 50
+        },
+        {
+          "name": "White Refractor",
+          "print_run": 30
+        },
+        {
+          "name": "Orange Refractor",
+          "print_run": 25
+        },
+        {
+          "name": "Black Refractor",
+          "print_run": 10
+        },
+        {
+          "name": "Red Refractor",
+          "print_run": 5
+        },
+        {
+          "name": "SuperFractor",
+          "print_run": 1
+        }
+      ]
+    },
+    {
+      "name": "Shadow Etch",
+      "type": "insert",
+      "card_count": 15,
+      "parallels": [
+        {
+          "name": "Gold Refractor",
+          "print_run": 50
+        },
+        {
+          "name": "Orange Refractor",
+          "print_run": 25
+        },
+        {
+          "name": "Black Refractor",
+          "print_run": 10
+        },
+        {
+          "name": "Red Refractor",
+          "print_run": 5
+        },
+        {
+          "name": "SuperFractor",
+          "print_run": 1
+        }
+      ]
+    },
+    {
+      "name": "Chrome Radiating Rookies",
+      "type": "insert",
+      "card_count": 20,
+      "parallels": [
+        {
+          "name": "SuperFractor",
+          "print_run": 1
+        }
+      ],
+      "notes": "Case hit"
+    },
+    {
+      "name": "Day 1",
+      "type": "insert",
+      "card_count": 10,
+      "parallels": [
+        {
+          "name": "SuperFractor",
+          "print_run": 1
+        }
+      ],
+      "notes": "Case hit"
+    },
+    {
+      "name": "Game Genies",
+      "type": "insert",
+      "card_count": 25,
+      "parallels": [
+        {
+          "name": "SuperFractor",
+          "print_run": 1
+        }
+      ],
+      "notes": "Case hit"
+    },
+    {
+      "name": "Glass Canvas",
+      "type": "insert",
+      "card_count": 25,
+      "parallels": [
+        {
+          "name": "SuperFractor",
+          "print_run": 1
+        }
+      ],
+      "notes": "Case hit"
+    },
+    {
+      "name": "Kaiju",
+      "type": "insert",
+      "card_count": 10,
+      "parallels": [
+        {
+          "name": "SuperFractor",
+          "print_run": 1
+        }
+      ],
+      "notes": "Case hit"
+    },
+    {
+      "name": "Ultra Violet",
+      "type": "insert",
+      "card_count": 20,
+      "parallels": [
+        {
+          "name": "SuperFractor",
+          "print_run": 1
+        }
+      ],
+      "notes": "Case hit"
+    },
+    {
+      "name": "Vibes",
+      "type": "insert",
+      "card_count": 30,
+      "parallels": [
+        {
+          "name": "SuperFractor",
+          "print_run": 1
+        }
+      ],
+      "notes": "Case hit"
+    },
+    {
+      "name": "Helix",
+      "type": "insert",
+      "card_count": null,
+      "parallels": []
+    },
+    {
+      "name": "Future Stars",
+      "type": "insert",
+      "card_count": null,
+      "parallels": []
+    },
+    {
+      "name": "Tecmo",
+      "type": "insert",
+      "card_count": null,
+      "parallels": []
+    },
+    {
+      "name": "Madden 99 Club",
+      "type": "insert",
+      "card_count": null,
+      "parallels": []
+    },
+    {
+      "name": "Super Bowl at Night",
+      "type": "insert",
+      "card_count": null,
+      "parallels": []
+    },
+    {
+      "name": "Power Players",
+      "type": "insert",
+      "card_count": null,
+      "parallels": []
+    },
+    {
+      "name": "Lombardi Trophy",
+      "type": "insert",
+      "card_count": null,
+      "parallels": []
+    },
+    {
+      "name": "Rookie Variation Autographs",
+      "type": "autograph",
+      "card_count": 92,
+      "parallels": [
+        {
+          "name": "Refractor",
+          "print_run": 499
+        },
+        {
+          "name": "... color ladder ...",
+          "print_run": null
+        },
+        {
+          "name": "Red Wave",
+          "print_run": 5
+        },
+        {
+          "name": "SuperFractor",
+          "print_run": 1
+        },
+        {
+          "name": "Molten Mercury",
+          "print_run": null,
+          "exclusive_to_formats": [
+            "fdi_jumbo"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Base Variation Autographs",
+      "type": "autograph",
+      "card_count": 81,
+      "parallels": []
+    },
+    {
+      "name": "Retail Rookie Autographs",
+      "type": "autograph",
+      "card_count": 43,
+      "exclusive_to_formats": [
+        "value_blaster",
+        "mega",
+        "hanger"
+      ],
+      "parallels": []
+    },
+    {
+      "name": "1991 Topps Autographs",
+      "type": "autograph",
+      "card_count": 22,
+      "base_numbered_to": 99,
+      "parallels": []
+    },
+    {
+      "name": "Chrome Legends Autographs",
+      "type": "autograph",
+      "card_count": 48,
+      "hobby_odds": "1:26,536",
+      "parallels": [
+        {
+          "name": "Gold Refractor",
+          "print_run": 50
+        },
+        {
+          "name": "Orange Refractor",
+          "print_run": 25
+        },
+        {
+          "name": "Black Refractor",
+          "print_run": 10
+        },
+        {
+          "name": "Red Refractor",
+          "print_run": 5
+        },
+        {
+          "name": "SuperFractor",
+          "print_run": 1
+        },
+        {
+          "name": "Orange Geometric",
+          "print_run": 25,
+          "exclusive_to_formats": [
+            "breaker_delight"
+          ]
+        },
+        {
+          "name": "Black Geometric",
+          "print_run": 10,
+          "exclusive_to_formats": [
+            "breaker_delight"
+          ]
+        },
+        {
+          "name": "Red Geometric",
+          "print_run": 5,
+          "exclusive_to_formats": [
+            "breaker_delight"
+          ]
+        },
+        {
+          "name": "Tie Dye Geometric",
+          "print_run": 2,
+          "exclusive_to_formats": [
+            "breaker_delight"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Chromographs",
+      "type": "autograph",
+      "card_count": 24,
+      "base_numbered_to": 50,
+      "hobby_odds": "1:8,682",
+      "parallels": [
+        {
+          "name": "Gold Refractor",
+          "print_run": 50
+        },
+        {
+          "name": "Orange Refractor",
+          "print_run": 25
+        },
+        {
+          "name": "Black Refractor",
+          "print_run": 10
+        },
+        {
+          "name": "Red Refractor",
+          "print_run": 5
+        },
+        {
+          "name": "SuperFractor",
+          "print_run": 1
+        },
+        {
+          "name": "Orange Geometric",
+          "print_run": 25,
+          "exclusive_to_formats": [
+            "breaker_delight"
+          ]
+        },
+        {
+          "name": "Black Geometric",
+          "print_run": 10,
+          "exclusive_to_formats": [
+            "breaker_delight"
+          ]
+        },
+        {
+          "name": "Red Geometric",
+          "print_run": 5,
+          "exclusive_to_formats": [
+            "breaker_delight"
+          ]
+        },
+        {
+          "name": "Tie Dye Geometric",
+          "print_run": 2,
+          "exclusive_to_formats": [
+            "breaker_delight"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Class of 26 Autographs",
+      "type": "autograph",
+      "card_count": 5,
+      "base_numbered_to": 50,
+      "hobby_odds": "1:31,633",
+      "parallels": [
+        {
+          "name": "SuperFractor",
+          "print_run": 1
+        }
+      ]
+    },
+    {
+      "name": "Dual Autographs",
+      "type": "autograph",
+      "card_count": 16,
+      "base_numbered_to": 99,
+      "hobby_odds": "1:19,869",
+      "parallels": [
+        {
+          "name": "Gold Refractor",
+          "print_run": 50
+        },
+        {
+          "name": "Orange Refractor",
+          "print_run": 25
+        },
+        {
+          "name": "Black Refractor",
+          "print_run": 10
+        },
+        {
+          "name": "Red Refractor",
+          "print_run": 5
+        },
+        {
+          "name": "SuperFractor",
+          "print_run": 1
+        },
+        {
+          "name": "Orange Geometric",
+          "print_run": 25,
+          "exclusive_to_formats": [
+            "breaker_delight"
+          ]
+        },
+        {
+          "name": "Black Geometric",
+          "print_run": 10,
+          "exclusive_to_formats": [
+            "breaker_delight"
+          ]
+        },
+        {
+          "name": "Red Geometric",
+          "print_run": 5,
+          "exclusive_to_formats": [
+            "breaker_delight"
+          ]
+        },
+        {
+          "name": "Tie Dye Geometric",
+          "print_run": 2,
+          "exclusive_to_formats": [
+            "breaker_delight"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Future Stars Autographs",
+      "type": "autograph",
+      "card_count": 18,
+      "base_numbered_to": 99,
+      "hobby_odds": "1:4,458",
+      "parallels": [
+        {
+          "name": "Gold Refractor",
+          "print_run": 50
+        },
+        {
+          "name": "Orange Refractor",
+          "print_run": 25
+        },
+        {
+          "name": "Black Refractor",
+          "print_run": 10
+        },
+        {
+          "name": "Red Refractor",
+          "print_run": 5
+        },
+        {
+          "name": "SuperFractor",
+          "print_run": 1
+        },
+        {
+          "name": "Orange Geometric",
+          "print_run": 25,
+          "exclusive_to_formats": [
+            "breaker_delight"
+          ]
+        },
+        {
+          "name": "Black Geometric",
+          "print_run": 10,
+          "exclusive_to_formats": [
+            "breaker_delight"
+          ]
+        },
+        {
+          "name": "Red Geometric",
+          "print_run": 5,
+          "exclusive_to_formats": [
+            "breaker_delight"
+          ]
+        },
+        {
+          "name": "Tie Dye Geometric",
+          "print_run": 2,
+          "exclusive_to_formats": [
+            "breaker_delight"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Hall of Chrome Autographs",
+      "type": "autograph",
+      "card_count": 25,
+      "base_numbered_to": 99,
+      "hobby_odds": "1:3,206",
+      "parallels": [
+        {
+          "name": "Gold Refractor",
+          "print_run": 50
+        },
+        {
+          "name": "Orange Refractor",
+          "print_run": 25
+        },
+        {
+          "name": "Black Refractor",
+          "print_run": 10
+        },
+        {
+          "name": "Red Refractor",
+          "print_run": 5
+        },
+        {
+          "name": "SuperFractor",
+          "print_run": 1
+        },
+        {
+          "name": "Orange Geometric",
+          "print_run": 25,
+          "exclusive_to_formats": [
+            "breaker_delight"
+          ]
+        },
+        {
+          "name": "Black Geometric",
+          "print_run": 10,
+          "exclusive_to_formats": [
+            "breaker_delight"
+          ]
+        },
+        {
+          "name": "Red Geometric",
+          "print_run": 5,
+          "exclusive_to_formats": [
+            "breaker_delight"
+          ]
+        },
+        {
+          "name": "Tie Dye Geometric",
+          "print_run": 2,
+          "exclusive_to_formats": [
+            "breaker_delight"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ring of Honor Autographs",
+      "type": "autograph",
+      "card_count": 5,
+      "base_numbered_to": 50,
+      "hobby_odds": "1:31,381",
+      "parallels": [
+        {
+          "name": "SuperFractor",
+          "print_run": 1
+        }
+      ]
+    },
+    {
+      "name": "Tecmo Autographs",
+      "type": "autograph",
+      "card_count": 14,
+      "base_numbered_to": 10,
+      "hobby_odds": "1:56,143",
+      "parallels": [
+        {
+          "name": "SuperFractor",
+          "print_run": 1
+        }
+      ]
+    },
+    {
+      "name": "2023 Prem1ere Patch Autographs",
+      "type": "autograph_relic",
+      "card_count": 47,
+      "base_numbered_to": 1,
+      "hobby_odds": "1:247,755",
+      "parallels": []
+    },
+    {
+      "name": "Gold Shield",
+      "type": "relic",
+      "card_count": null,
+      "parallels": [],
+      "notes": "5 relic cards reported in total"
+    }
+  ],
+  "base_checklist": [
+    {
+      "card_number": "1",
+      "player": "Jacoby Brissett",
+      "team": "Arizona Cardinals",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "2",
+      "player": "James Conner",
+      "team": "Arizona Cardinals",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "3",
+      "player": "Trey Benson",
+      "team": "Arizona Cardinals",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "4",
+      "player": "Marvin Harrison Jr.",
+      "team": "Arizona Cardinals",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "5",
+      "player": "Michael Wilson",
+      "team": "Arizona Cardinals",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "6",
+      "player": "Trey McBride",
+      "team": "Arizona Cardinals",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "7",
+      "player": "Denzel Burke",
+      "team": "Arizona Cardinals",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "8",
+      "player": "Will Johnson",
+      "team": "Arizona Cardinals",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "9",
+      "player": "Budda Baker",
+      "team": "Arizona Cardinals",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "10",
+      "player": "Michael Penix Jr.",
+      "team": "Atlanta Falcons",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "11",
+      "player": "Tua Tagovailoa",
+      "team": "Atlanta Falcons",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "12",
+      "player": "Bijan Robinson",
+      "team": "Atlanta Falcons",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "13",
+      "player": "Brian Robinson Jr.",
+      "team": "Atlanta Falcons",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "14",
+      "player": "Drake London",
+      "team": "Atlanta Falcons",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "15",
+      "player": "Olamide Zaccheaus",
+      "team": "Atlanta Falcons",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "16",
+      "player": "Kyle Pitts Sr.",
+      "team": "Atlanta Falcons",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "17",
+      "player": "Chris Lindstrom",
+      "team": "Atlanta Falcons",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "18",
+      "player": "Jalon Walker",
+      "team": "Atlanta Falcons",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "19",
+      "player": "Lamar Jackson",
+      "team": "Baltimore Ravens",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "20",
+      "player": "Derrick Henry",
+      "team": "Baltimore Ravens",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "21",
+      "player": "Rashod Bateman",
+      "team": "Baltimore Ravens",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "22",
+      "player": "Devontez Walker",
+      "team": "Baltimore Ravens",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "23",
+      "player": "Zay Flowers",
+      "team": "Baltimore Ravens",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "24",
+      "player": "Mark Andrews",
+      "team": "Baltimore Ravens",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "25",
+      "player": "Trey Hendrickson",
+      "team": "Baltimore Ravens",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "26",
+      "player": "Roquan Smith",
+      "team": "Baltimore Ravens",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "27",
+      "player": "Nate Wiggins",
+      "team": "Baltimore Ravens",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "28",
+      "player": "Kyle Hamilton",
+      "team": "Baltimore Ravens",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "29",
+      "player": "Josh Allen",
+      "team": "Buffalo Bills",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "30",
+      "player": "James Cook",
+      "team": "Buffalo Bills",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "31",
+      "player": "DJ Moore",
+      "team": "Buffalo Bills",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "32",
+      "player": "Keon Coleman",
+      "team": "Buffalo Bills",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "33",
+      "player": "Khalil Shakir",
+      "team": "Buffalo Bills",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "34",
+      "player": "Dawson Knox",
+      "team": "Buffalo Bills",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "35",
+      "player": "Dalton Kincaid",
+      "team": "Buffalo Bills",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "36",
+      "player": "Dion Dawkins",
+      "team": "Buffalo Bills",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "37",
+      "player": "Christian Benford",
+      "team": "Buffalo Bills",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "38",
+      "player": "Bryce Young",
+      "team": "Carolina Panthers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "39",
+      "player": "Chuba Hubbard",
+      "team": "Carolina Panthers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "40",
+      "player": "Trevor Etienne",
+      "team": "Carolina Panthers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "41",
+      "player": "Tetairoa McMillan",
+      "team": "Carolina Panthers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "42",
+      "player": "Xavier Legette",
+      "team": "Carolina Panthers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "43",
+      "player": "Jimmy Horn Jr.",
+      "team": "Carolina Panthers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "44",
+      "player": "Tommy Tremble",
+      "team": "Carolina Panthers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "45",
+      "player": "Derrick Brown",
+      "team": "Carolina Panthers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "46",
+      "player": "Jaycee Horn",
+      "team": "Carolina Panthers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "47",
+      "player": "Caleb Williams",
+      "team": "Chicago Bears",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "48",
+      "player": "D'Andre Swift",
+      "team": "Chicago Bears",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "49",
+      "player": "Kyle Monangai",
+      "team": "Chicago Bears",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "50",
+      "player": "Rome Odunze",
+      "team": "Chicago Bears",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "51",
+      "player": "Luther Burden III",
+      "team": "Chicago Bears",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "52",
+      "player": "Colston Loveland",
+      "team": "Chicago Bears",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "53",
+      "player": "Joe Thuney",
+      "team": "Chicago Bears",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "54",
+      "player": "Darnell Wright",
+      "team": "Chicago Bears",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "55",
+      "player": "Montez Sweat",
+      "team": "Chicago Bears",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "56",
+      "player": "Jaylon Johnson",
+      "team": "Chicago Bears",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "57",
+      "player": "Joe Burrow",
+      "team": "Cincinnati Bengals",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "58",
+      "player": "Chase Brown",
+      "team": "Cincinnati Bengals",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "59",
+      "player": "Ja'Marr Chase",
+      "team": "Cincinnati Bengals",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "60",
+      "player": "Tee Higgins",
+      "team": "Cincinnati Bengals",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "61",
+      "player": "Andrei Iosivas",
+      "team": "Cincinnati Bengals",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "62",
+      "player": "Jonathan Allen",
+      "team": "Cincinnati Bengals",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "63",
+      "player": "Dexter Lawrence II",
+      "team": "Cincinnati Bengals",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "64",
+      "player": "Evan McPherson",
+      "team": "Cincinnati Bengals",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "65",
+      "player": "Shedeur Sanders",
+      "team": "Cleveland Browns",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "66",
+      "player": "Quinshon Judkins",
+      "team": "Cleveland Browns",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "67",
+      "player": "Dylan Sampson",
+      "team": "Cleveland Browns",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "68",
+      "player": "Jerry Jeudy",
+      "team": "Cleveland Browns",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "69",
+      "player": "Harold Fannin Jr.",
+      "team": "Cleveland Browns",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "70",
+      "player": "Mason Graham",
+      "team": "Cleveland Browns",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "71",
+      "player": "Myles Garrett",
+      "team": "Los Angeles Rams",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "72",
+      "player": "Carson Schwesinger",
+      "team": "Cleveland Browns",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "73",
+      "player": "Denzel Ward",
+      "team": "Cleveland Browns",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "74",
+      "player": "Grant Delpit",
+      "team": "Cleveland Browns",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "75",
+      "player": "Dak Prescott",
+      "team": "Dallas Cowboys",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "76",
+      "player": "Javonte Williams",
+      "team": "Dallas Cowboys",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "77",
+      "player": "George Pickens",
+      "team": "Dallas Cowboys",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "78",
+      "player": "CeeDee Lamb",
+      "team": "Dallas Cowboys",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "79",
+      "player": "Jake Ferguson",
+      "team": "Dallas Cowboys",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "80",
+      "player": "Quinnen Williams",
+      "team": "Dallas Cowboys",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "81",
+      "player": "Kenny Clark",
+      "team": "Dallas Cowboys",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "82",
+      "player": "DeMarvion Overshown",
+      "team": "Dallas Cowboys",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "83",
+      "player": "DaRon Bland",
+      "team": "Dallas Cowboys",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "84",
+      "player": "Brandon Aubrey",
+      "team": "Dallas Cowboys",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "85",
+      "player": "Bo Nix",
+      "team": "Denver Broncos",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "86",
+      "player": "JK Dobbins",
+      "team": "Denver Broncos",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "87",
+      "player": "RJ Harvey",
+      "team": "Denver Broncos",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "88",
+      "player": "Courtland Sutton",
+      "team": "Denver Broncos",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "89",
+      "player": "Jaylen Waddle",
+      "team": "Denver Broncos",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "90",
+      "player": "Marvin Mims Jr.",
+      "team": "Denver Broncos",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "91",
+      "player": "Zach Allen",
+      "team": "Denver Broncos",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "92",
+      "player": "Nik Bonitto",
+      "team": "Denver Broncos",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "93",
+      "player": "Talanoa Hufanga",
+      "team": "Denver Broncos",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "94",
+      "player": "Pat Surtain II",
+      "team": "Denver Broncos",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "95",
+      "player": "Jared Goff",
+      "team": "Detroit Lions",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "96",
+      "player": "Jahmyr Gibbs",
+      "team": "Detroit Lions",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "97",
+      "player": "Isiah Pacheco",
+      "team": "Detroit Lions",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "98",
+      "player": "Isaac TeSlaa",
+      "team": "Detroit Lions",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "99",
+      "player": "Jameson Williams",
+      "team": "Detroit Lions",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "100",
+      "player": "Amon-Ra St. Brown",
+      "team": "Detroit Lions",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "101",
+      "player": "Sam LaPorta",
+      "team": "Detroit Lions",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "102",
+      "player": "Aidan Hutchinson",
+      "team": "Detroit Lions",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "103",
+      "player": "Jack Campbell",
+      "team": "Detroit Lions",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "104",
+      "player": "Brian Branch",
+      "team": "Detroit Lions",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "105",
+      "player": "Jordan Love",
+      "team": "Green Bay Packers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "106",
+      "player": "Josh Jacobs",
+      "team": "Green Bay Packers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "107",
+      "player": "Christian Watson",
+      "team": "Green Bay Packers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "108",
+      "player": "Matthew Golden",
+      "team": "Green Bay Packers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "109",
+      "player": "Jayden Reed",
+      "team": "Green Bay Packers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "110",
+      "player": "Savion Williams",
+      "team": "Green Bay Packers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "111",
+      "player": "Tucker Kraft",
+      "team": "Green Bay Packers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "112",
+      "player": "Edgerrin Cooper",
+      "team": "Green Bay Packers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "113",
+      "player": "Micah Parsons",
+      "team": "Green Bay Packers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "114",
+      "player": "Xavier McKinney",
+      "team": "Green Bay Packers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "115",
+      "player": "CJ Stroud",
+      "team": "Houston Texans",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "116",
+      "player": "David Montgomery",
+      "team": "Houston Texans",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "117",
+      "player": "Woody Marks",
+      "team": "Houston Texans",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "118",
+      "player": "Nico Collins",
+      "team": "Houston Texans",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "119",
+      "player": "Jayden Higgins",
+      "team": "Houston Texans",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "120",
+      "player": "Dalton Schultz",
+      "team": "Houston Texans",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "121",
+      "player": "Will Anderson Jr.",
+      "team": "Houston Texans",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "122",
+      "player": "Derek Stingley Jr.",
+      "team": "Houston Texans",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "123",
+      "player": "Kamari Lassiter",
+      "team": "Houston Texans",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "124",
+      "player": "Reed Blankenship",
+      "team": "Houston Texans",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "125",
+      "player": "Daniel Jones",
+      "team": "Indianapolis Colts",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "126",
+      "player": "Riley Leonard",
+      "team": "Indianapolis Colts",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "127",
+      "player": "Jonathan Taylor",
+      "team": "Indianapolis Colts",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "128",
+      "player": "Alec Pierce",
+      "team": "Indianapolis Colts",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "129",
+      "player": "Josh Downs",
+      "team": "Indianapolis Colts",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "130",
+      "player": "Tyler Warren",
+      "team": "Indianapolis Colts",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "131",
+      "player": "Quenton Nelson",
+      "team": "Indianapolis Colts",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "132",
+      "player": "DeForest Buckner",
+      "team": "Indianapolis Colts",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "133",
+      "player": "Laiatu Latu",
+      "team": "Indianapolis Colts",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "134",
+      "player": "Sauce Gardner",
+      "team": "Indianapolis Colts",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "135",
+      "player": "Trevor Lawrence",
+      "team": "Jacksonville Jaguars",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "136",
+      "player": "Bhayshul Tuten",
+      "team": "Jacksonville Jaguars",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "137",
+      "player": "Brian Thomas Jr.",
+      "team": "Jacksonville Jaguars",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "138",
+      "player": "Jakobi Meyers",
+      "team": "Jacksonville Jaguars",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "139",
+      "player": "Travis Hunter",
+      "team": "Jacksonville Jaguars",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "140",
+      "player": "Brenton Strange",
+      "team": "Jacksonville Jaguars",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "141",
+      "player": "Travon Walker",
+      "team": "Jacksonville Jaguars",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "142",
+      "player": "Josh Hines-Allen",
+      "team": "Jacksonville Jaguars",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "143",
+      "player": "Cam Little",
+      "team": "Jacksonville Jaguars",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "144",
+      "player": "Patrick Mahomes II",
+      "team": "Kansas City Chiefs",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "145",
+      "player": "Kenneth Walker III",
+      "team": "Kansas City Chiefs",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "146",
+      "player": "Xavier Worthy",
+      "team": "Kansas City Chiefs",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "147",
+      "player": "Rashee Rice",
+      "team": "Kansas City Chiefs",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "148",
+      "player": "Tyquan Thornton",
+      "team": "Kansas City Chiefs",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "149",
+      "player": "Travis Kelce",
+      "team": "Kansas City Chiefs",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "150",
+      "player": "Creed Humphrey",
+      "team": "Kansas City Chiefs",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "151",
+      "player": "Chris Jones",
+      "team": "Kansas City Chiefs",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "152",
+      "player": "George Karlaftis",
+      "team": "Kansas City Chiefs",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "153",
+      "player": "Nick Bolton",
+      "team": "Kansas City Chiefs",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "154",
+      "player": "Kirk Cousins",
+      "team": "Las Vegas Raiders",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "155",
+      "player": "Ashton Jeanty",
+      "team": "Las Vegas Raiders",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "156",
+      "player": "Jack Bech",
+      "team": "Las Vegas Raiders",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "157",
+      "player": "Tre Tucker",
+      "team": "Las Vegas Raiders",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "158",
+      "player": "Dont'e Thornton Jr.",
+      "team": "Las Vegas Raiders",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "159",
+      "player": "Brock Bowers",
+      "team": "Las Vegas Raiders",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "160",
+      "player": "Maxx Crosby",
+      "team": "Las Vegas Raiders",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "161",
+      "player": "Quay Walker",
+      "team": "Las Vegas Raiders",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "162",
+      "player": "Nakobe Dean",
+      "team": "Las Vegas Raiders",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "163",
+      "player": "Jeremy Chinn",
+      "team": "Las Vegas Raiders",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "164",
+      "player": "Justin Herbert",
+      "team": "Los Angeles Chargers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "165",
+      "player": "Omarion Hampton",
+      "team": "Los Angeles Chargers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "166",
+      "player": "Quentin Johnston",
+      "team": "Los Angeles Chargers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "167",
+      "player": "Tre Harris III",
+      "team": "Los Angeles Chargers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "168",
+      "player": "Ladd McConkey",
+      "team": "Los Angeles Chargers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "169",
+      "player": "Oronde Gadsden",
+      "team": "Los Angeles Chargers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "170",
+      "player": "Joe Alt",
+      "team": "Los Angeles Chargers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "171",
+      "player": "Khalil Mack",
+      "team": "Los Angeles Chargers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "172",
+      "player": "Derwin James",
+      "team": "Los Angeles Chargers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "173",
+      "player": "Cameron Dicker",
+      "team": "Los Angeles Chargers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "174",
+      "player": "Matthew Stafford",
+      "team": "Los Angeles Rams",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "175",
+      "player": "Kyren Williams",
+      "team": "Los Angeles Rams",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "176",
+      "player": "Blake Corum",
+      "team": "Los Angeles Rams",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "177",
+      "player": "Davante Adams",
+      "team": "Los Angeles Rams",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "178",
+      "player": "Puka Nacua",
+      "team": "Los Angeles Rams",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "179",
+      "player": "Jordan Whittington",
+      "team": "Los Angeles Rams",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "180",
+      "player": "Terrance Ferguson",
+      "team": "Los Angeles Rams",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "181",
+      "player": "Byron Young",
+      "team": "Los Angeles Rams",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "182",
+      "player": "Trent McDuffie",
+      "team": "Los Angeles Rams",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "183",
+      "player": "Malik Willis",
+      "team": "Miami Dolphins",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "184",
+      "player": "Quinn Ewers",
+      "team": "Miami Dolphins",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "185",
+      "player": "De'Von Achane",
+      "team": "Miami Dolphins",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "186",
+      "player": "Jaylen Wright",
+      "team": "Miami Dolphins",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "187",
+      "player": "Malik Washington",
+      "team": "Miami Dolphins",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "188",
+      "player": "Ollie Gordon II",
+      "team": "Miami Dolphins",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "189",
+      "player": "Kenneth Grant",
+      "team": "Miami Dolphins",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "190",
+      "player": "Chop Robinson",
+      "team": "Miami Dolphins",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "191",
+      "player": "Kyler Murray",
+      "team": "Minnesota Vikings",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "192",
+      "player": "JJ McCarthy",
+      "team": "Minnesota Vikings",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "193",
+      "player": "Aaron Jones Sr.",
+      "team": "Minnesota Vikings",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "194",
+      "player": "Justin Jefferson",
+      "team": "Minnesota Vikings",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "195",
+      "player": "Jordan Addison",
+      "team": "Minnesota Vikings",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "196",
+      "player": "Jauan Jennings",
+      "team": "Minnesota Vikings",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "197",
+      "player": "TJ Hockenson",
+      "team": "Minnesota Vikings",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "198",
+      "player": "Dallas Turner",
+      "team": "Minnesota Vikings",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "199",
+      "player": "Byron Murphy Jr.",
+      "team": "Minnesota Vikings",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "200",
+      "player": "Drake Maye",
+      "team": "New England Patriots",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "201",
+      "player": "Rhamondre Stevenson",
+      "team": "New England Patriots",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "202",
+      "player": "TreVeyon Henderson",
+      "team": "New England Patriots",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "203",
+      "player": "Kayshon Boutte",
+      "team": "New England Patriots",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "204",
+      "player": "Kyle Williams",
+      "team": "New England Patriots",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "205",
+      "player": "Mack Hollins",
+      "team": "New England Patriots",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "206",
+      "player": "Hunter Henry",
+      "team": "New England Patriots",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "207",
+      "player": "Robert Spillane",
+      "team": "New England Patriots",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "208",
+      "player": "Christian Gonzalez",
+      "team": "New England Patriots",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "209",
+      "player": "Tyler Shough",
+      "team": "New Orleans Saints",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "210",
+      "player": "Spencer Rattler",
+      "team": "New Orleans Saints",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "211",
+      "player": "Travis Etienne Jr.",
+      "team": "New Orleans Saints",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "212",
+      "player": "Alvin Kamara",
+      "team": "New Orleans Saints",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "213",
+      "player": "Chris Olave",
+      "team": "New Orleans Saints",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "214",
+      "player": "Juwan Johnson",
+      "team": "New Orleans Saints",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "215",
+      "player": "Taysom Hill",
+      "team": "New Orleans Saints",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "216",
+      "player": "Bryan Bresee",
+      "team": "New Orleans Saints",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "217",
+      "player": "Kool-Aid McKinstry",
+      "team": "New Orleans Saints",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "218",
+      "player": "Jaxson Dart",
+      "team": "New York Giants",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "219",
+      "player": "Cam Skattebo",
+      "team": "New York Giants",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "220",
+      "player": "Tyrone Tracy Jr.",
+      "team": "New York Giants",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "221",
+      "player": "Malik Nabers",
+      "team": "New York Giants",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "222",
+      "player": "Darius Slayton",
+      "team": "New York Giants",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "223",
+      "player": "Isaiah Likely",
+      "team": "New York Giants",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "224",
+      "player": "Theo Johnson",
+      "team": "New York Giants",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "225",
+      "player": "Brian Burns",
+      "team": "New York Giants",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "226",
+      "player": "Abdul Carter",
+      "team": "New York Giants",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "227",
+      "player": "Geno Smith",
+      "team": "New York Jets",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "228",
+      "player": "Breece Hall",
+      "team": "New York Jets",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "229",
+      "player": "Braelon Allen",
+      "team": "New York Jets",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "230",
+      "player": "Adonai Mitchell",
+      "team": "New York Jets",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "231",
+      "player": "Garrett Wilson",
+      "team": "New York Jets",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "232",
+      "player": "Mason Taylor",
+      "team": "New York Jets",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "233",
+      "player": "T'Vondre Sweat",
+      "team": "New York Jets",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "234",
+      "player": "Demario Davis",
+      "team": "New York Jets",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "235",
+      "player": "Minkah Fitzpatrick",
+      "team": "New York Jets",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "236",
+      "player": "Jalen Hurts",
+      "team": "Philadelphia Eagles",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "237",
+      "player": "Saquon Barkley",
+      "team": "Philadelphia Eagles",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "238",
+      "player": "Tank Bigsby",
+      "team": "Philadelphia Eagles",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "239",
+      "player": "DeVonta Smith",
+      "team": "Philadelphia Eagles",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "240",
+      "player": "Dallas Goedert",
+      "team": "Philadelphia Eagles",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "241",
+      "player": "Jordan Mailata",
+      "team": "Philadelphia Eagles",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "242",
+      "player": "Jalen Carter",
+      "team": "Philadelphia Eagles",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "243",
+      "player": "Jihaad Campbell",
+      "team": "Philadelphia Eagles",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "244",
+      "player": "Cooper DeJean",
+      "team": "Philadelphia Eagles",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "245",
+      "player": "Aaron Rodgers",
+      "team": "Pittsburgh Steelers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "246",
+      "player": "Will Howard",
+      "team": "Pittsburgh Steelers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "247",
+      "player": "Jaylen Warren",
+      "team": "Pittsburgh Steelers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "248",
+      "player": "Kaleb Johnson",
+      "team": "Pittsburgh Steelers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "249",
+      "player": "DK Metcalf",
+      "team": "Pittsburgh Steelers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "250",
+      "player": "Pat Freiermuth",
+      "team": "Pittsburgh Steelers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "251",
+      "player": "Cameron Heyward",
+      "team": "Pittsburgh Steelers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "252",
+      "player": "TJ Watt",
+      "team": "Pittsburgh Steelers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "253",
+      "player": "Joey Porter Jr.",
+      "team": "Pittsburgh Steelers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "254",
+      "player": "Brock Purdy",
+      "team": "San Francisco 49ers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "255",
+      "player": "Christian McCaffrey",
+      "team": "San Francisco 49ers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "256",
+      "player": "Kyle Juszczyk",
+      "team": "San Francisco 49ers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "257",
+      "player": "Mike Evans",
+      "team": "San Francisco 49ers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "258",
+      "player": "Christian Kirk",
+      "team": "San Francisco 49ers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "259",
+      "player": "Ricky Pearsall",
+      "team": "San Francisco 49ers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "260",
+      "player": "George Kittle",
+      "team": "San Francisco 49ers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "261",
+      "player": "Trent Williams",
+      "team": "San Francisco 49ers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "262",
+      "player": "Nick Bosa",
+      "team": "San Francisco 49ers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "263",
+      "player": "Fred Warner",
+      "team": "San Francisco 49ers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "264",
+      "player": "Sam Darnold",
+      "team": "Seattle Seahawks",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "265",
+      "player": "Zach Charbonnet",
+      "team": "Seattle Seahawks",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "266",
+      "player": "Jaxon Smith-Njigba",
+      "team": "Seattle Seahawks",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "267",
+      "player": "Rashid Shaheed",
+      "team": "Seattle Seahawks",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "268",
+      "player": "Cooper Kupp",
+      "team": "Seattle Seahawks",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "269",
+      "player": "AJ Barner",
+      "team": "Seattle Seahawks",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "270",
+      "player": "Byron Murphy II",
+      "team": "Seattle Seahawks",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "271",
+      "player": "Devon Witherspoon",
+      "team": "Seattle Seahawks",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "272",
+      "player": "Nick Emmanwori",
+      "team": "Seattle Seahawks",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "273",
+      "player": "Baker Mayfield",
+      "team": "Tampa Bay Buccaneers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "274",
+      "player": "Bucky Irving",
+      "team": "Tampa Bay Buccaneers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "275",
+      "player": "Kenneth Gainwell",
+      "team": "Tampa Bay Buccaneers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "276",
+      "player": "Emeka Egbuka",
+      "team": "Tampa Bay Buccaneers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "277",
+      "player": "Jalen McMillan",
+      "team": "Tampa Bay Buccaneers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "278",
+      "player": "Chris Godwin",
+      "team": "Tampa Bay Buccaneers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "279",
+      "player": "Tez Johnson",
+      "team": "Tampa Bay Buccaneers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "280",
+      "player": "Cade Otton",
+      "team": "Tampa Bay Buccaneers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "281",
+      "player": "Vita Vea",
+      "team": "Tampa Bay Buccaneers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "282",
+      "player": "Antoine Winfield Jr.",
+      "team": "Tampa Bay Buccaneers",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "283",
+      "player": "Cam Ward",
+      "team": "Tennessee Titans",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "284",
+      "player": "Tony Pollard",
+      "team": "Tennessee Titans",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "285",
+      "player": "Tyjae Spears",
+      "team": "Tennessee Titans",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "286",
+      "player": "Calvin Ridley",
+      "team": "Tennessee Titans",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "287",
+      "player": "Elic Ayomanor",
+      "team": "Tennessee Titans",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "288",
+      "player": "Gunnar Helm",
+      "team": "Tennessee Titans",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "289",
+      "player": "Jeffery Simmons",
+      "team": "Tennessee Titans",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "290",
+      "player": "Kevin Winston Jr.",
+      "team": "Tennessee Titans",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "291",
+      "player": "Chimere Dike",
+      "team": "Tennessee Titans",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "292",
+      "player": "Jayden Daniels",
+      "team": "Washington Commanders",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "293",
+      "player": "Jacory Croskey-Merritt",
+      "team": "Washington Commanders",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "294",
+      "player": "Rachaad White",
+      "team": "Washington Commanders",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "295",
+      "player": "Terry McLaurin",
+      "team": "Washington Commanders",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "296",
+      "player": "Luke McCaffrey",
+      "team": "Washington Commanders",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "297",
+      "player": "Chig Okonkwo",
+      "team": "Washington Commanders",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "298",
+      "player": "Laremy Tunsil",
+      "team": "Washington Commanders",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "299",
+      "player": "K'Lavon Chaisson",
+      "team": "Washington Commanders",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "300",
+      "player": "Mike Sainristil",
+      "team": "Washington Commanders",
+      "rookie": false,
+      "subset": "Base"
+    },
+    {
+      "card_number": "301",
+      "player": "Carson Beck",
+      "team": "Arizona Cardinals",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "302",
+      "player": "Jeremiyah Love",
+      "team": "Arizona Cardinals",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "303",
+      "player": "Reggie Virgil",
+      "team": "Arizona Cardinals",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "304",
+      "player": "Zachariah Branch",
+      "team": "Atlanta Falcons",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "305",
+      "player": "Avieon Terrell",
+      "team": "Atlanta Falcons",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "306",
+      "player": "Harold Perkins Jr.",
+      "team": "Atlanta Falcons",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "307",
+      "player": "Ja'Kobi Lane",
+      "team": "Baltimore Ravens",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "308",
+      "player": "Elijah Sarratt",
+      "team": "Baltimore Ravens",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "309",
+      "player": "Zion Young",
+      "team": "Baltimore Ravens",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "310",
+      "player": "Skyler Bell",
+      "team": "Buffalo Bills",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "311",
+      "player": "TJ Parker",
+      "team": "Buffalo Bills",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "312",
+      "player": "Davison Igbinosun",
+      "team": "Buffalo Bills",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "313",
+      "player": "Chris Brazzell II",
+      "team": "Carolina Panthers",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "314",
+      "player": "Lee Hunter",
+      "team": "Carolina Panthers",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "315",
+      "player": "Will Lee III",
+      "team": "Carolina Panthers",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "316",
+      "player": "Zavion Thomas",
+      "team": "Chicago Bears",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "317",
+      "player": "Sam Roush",
+      "team": "Chicago Bears",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "318",
+      "player": "Dillon Thieneman",
+      "team": "Chicago Bears",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "319",
+      "player": "Colbie Young",
+      "team": "Cincinnati Bengals",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "320",
+      "player": "Cashius Howell",
+      "team": "Cincinnati Bengals",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "321",
+      "player": "Tacario Davis",
+      "team": "Cincinnati Bengals",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "322",
+      "player": "Taylen Green",
+      "team": "Cleveland Browns",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "323",
+      "player": "KC Concepcion",
+      "team": "Cleveland Browns",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "324",
+      "player": "Denzel Boston",
+      "team": "Cleveland Browns",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "325",
+      "player": "Emmanuel McNeil-Warren",
+      "team": "Cleveland Browns",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "326",
+      "player": "Malachi Lawrence",
+      "team": "Dallas Cowboys",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "327",
+      "player": "Jaishawn Barham",
+      "team": "Dallas Cowboys",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "328",
+      "player": "Caleb Downs",
+      "team": "Dallas Cowboys",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "329",
+      "player": "Jonah Coleman",
+      "team": "Denver Broncos",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "330",
+      "player": "Justin Joly",
+      "team": "Denver Broncos",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "331",
+      "player": "Dallen Bentley",
+      "team": "Denver Broncos",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "332",
+      "player": "Kendrick Law",
+      "team": "Detroit Lions",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "333",
+      "player": "Derrick Moore",
+      "team": "Detroit Lions",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "334",
+      "player": "Keith Abney II",
+      "team": "Detroit Lions",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "335",
+      "player": "Chris McClellan",
+      "team": "Green Bay Packers",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "336",
+      "player": "Dani Dennis-Sutton",
+      "team": "Green Bay Packers",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "337",
+      "player": "Brandon Cisse",
+      "team": "Green Bay Packers",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "338",
+      "player": "Marlin Klein",
+      "team": "Houston Texans",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "339",
+      "player": "Keylan Rutledge",
+      "team": "Houston Texans",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "340",
+      "player": "Kayden McDonald",
+      "team": "Houston Texans",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "341",
+      "player": "Deion Burks",
+      "team": "Indianapolis Colts",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "342",
+      "player": "CJ Allen",
+      "team": "Indianapolis Colts",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "343",
+      "player": "AJ Haulcy",
+      "team": "Indianapolis Colts",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "344",
+      "player": "Josh Cameron",
+      "team": "Jacksonville Jaguars",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "345",
+      "player": "Nate Boerkircher",
+      "team": "Jacksonville Jaguars",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "346",
+      "player": "Albert Regis",
+      "team": "Jacksonville Jaguars",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "347",
+      "player": "Garrett Nussmeier",
+      "team": "Kansas City Chiefs",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "348",
+      "player": "Emmett Johnson",
+      "team": "Kansas City Chiefs",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "349",
+      "player": "Peter Woods",
+      "team": "Kansas City Chiefs",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "350",
+      "player": "Mansoor Delane",
+      "team": "Kansas City Chiefs",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "351",
+      "player": "Fernando Mendoza",
+      "team": "Las Vegas Raiders",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "352",
+      "player": "Mike Washington Jr.",
+      "team": "Las Vegas Raiders",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "353",
+      "player": "Jermod McCoy",
+      "team": "Las Vegas Raiders",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "354",
+      "player": "Brenen Thompson",
+      "team": "Los Angeles Chargers",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "355",
+      "player": "Akheem Mesidor",
+      "team": "Los Angeles Chargers",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "356",
+      "player": "Genesis Smith",
+      "team": "Los Angeles Chargers",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "357",
+      "player": "Ty Simpson",
+      "team": "Los Angeles Rams",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "358",
+      "player": "CJ Daniels",
+      "team": "Los Angeles Rams",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "359",
+      "player": "Max Klare",
+      "team": "Los Angeles Rams",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "360",
+      "player": "Caleb Douglas",
+      "team": "Miami Dolphins",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "361",
+      "player": "Jacob Rodriguez",
+      "team": "Miami Dolphins",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "362",
+      "player": "Chris Bell",
+      "team": "Miami Dolphins",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "363",
+      "player": "Demond Claiborne",
+      "team": "Minnesota Vikings",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "364",
+      "player": "Caleb Banks",
+      "team": "Minnesota Vikings",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "365",
+      "player": "Jake Golday",
+      "team": "Minnesota Vikings",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "366",
+      "player": "Behren Morton",
+      "team": "New England Patriots",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "367",
+      "player": "Eli Raridon",
+      "team": "New England Patriots",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "368",
+      "player": "Caleb Lomu",
+      "team": "New England Patriots",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "369",
+      "player": "Jordyn Tyson",
+      "team": "New Orleans Saints",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "370",
+      "player": "Bryce Lance",
+      "team": "New Orleans Saints",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "371",
+      "player": "Christen Miller",
+      "team": "New Orleans Saints",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "372",
+      "player": "Malachi Fields",
+      "team": "New York Giants",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "373",
+      "player": "Francis Mauigoa",
+      "team": "New York Giants",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "374",
+      "player": "Arvell Reese",
+      "team": "New York Giants",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "375",
+      "player": "Colton Hood",
+      "team": "New York Giants",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "376",
+      "player": "Cade Klubnik",
+      "team": "New York Jets",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "377",
+      "player": "Omar Cooper Jr.",
+      "team": "New York Jets",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "378",
+      "player": "Kenyon Sadiq",
+      "team": "New York Jets",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "379",
+      "player": "David Bailey",
+      "team": "New York Jets",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "380",
+      "player": "Cole Payton",
+      "team": "Philadelphia Eagles",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "381",
+      "player": "Makai Lemon",
+      "team": "Philadelphia Eagles",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "382",
+      "player": "Eli Stowers",
+      "team": "Philadelphia Eagles",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "383",
+      "player": "Drew Allar",
+      "team": "Pittsburgh Steelers",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "384",
+      "player": "Germie Bernard",
+      "team": "Pittsburgh Steelers",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "385",
+      "player": "Daylen Everette",
+      "team": "Pittsburgh Steelers",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "386",
+      "player": "Kaelon Black",
+      "team": "San Francisco 49ers",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "387",
+      "player": "De'Zhaun Stribling",
+      "team": "San Francisco 49ers",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "388",
+      "player": "Romello Height",
+      "team": "San Francisco 49ers",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "389",
+      "player": "Jadarian Price",
+      "team": "Seattle Seahawks",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "390",
+      "player": "Julian Neal",
+      "team": "Seattle Seahawks",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "391",
+      "player": "Bud Clark",
+      "team": "Seattle Seahawks",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "392",
+      "player": "Ted Hurst",
+      "team": "Tampa Bay Buccaneers",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "393",
+      "player": "Rueben Bain Jr.",
+      "team": "Tampa Bay Buccaneers",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "394",
+      "player": "Josiah Trotter",
+      "team": "Tampa Bay Buccaneers",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "395",
+      "player": "Nick Singleton",
+      "team": "Tennessee Titans",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "396",
+      "player": "Carnell Tate",
+      "team": "Tennessee Titans",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "397",
+      "player": "Keldric Faulk",
+      "team": "Tennessee Titans",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "398",
+      "player": "Kaytron Allen",
+      "team": "Washington Commanders",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "399",
+      "player": "Antonio Williams",
+      "team": "Washington Commanders",
+      "rookie": true,
+      "subset": "Base Rookies"
+    },
+    {
+      "card_number": "400",
+      "player": "Sonny Styles",
+      "team": "Washington Commanders",
+      "rookie": true,
+      "subset": "Base Rookies"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+set_id,format_code,name,packs_per_box,cards_per_pack,boxes_per_case,guaranteed,msrp_usd
+2026-topps-chrome-football,hobby,Hobby Box,20,4,12,1 auto,439.99
+2026-topps-chrome-football,jumbo,Jumbo Box,12,11,,2 autos,789.99
+2026-topps-chrome-football,fdi_jumbo,First Day Issue Jumbo,12,11,,"1 Molten Mercury auto, 2 other autos, 2 Molten Mercury parallels",
+2026-topps-chrome-football,breaker_delight,Breaker's Delight,1,12,,1 Geometric auto + 1 other auto,
+2026-topps-chrome-football,mega,Mega Box,6,7,,,79.99
+2026-topps-chrome-football,value_blaster,Value Blaster,7,4,,,44.99
+2026-topps-chrome-football,hanger,Hanger Box,1,14,,,19.99
+2026-topps-chrome-football,fanatics_mega,Fanatics Mega,,,,,
+2025-26-topps-stadium-club-basketball,hobby,Hobby Box,16,8,12,1 auto,
+2025-26-topps-stadium-club-basketball,mega,Mega Box,10,10,20,,
+2025-26-topps-stadium-club-basketball,value,Value Box,6,10,40,,
+2025-26-topps-stadium-club-basketball,members_only,Members Only Box,3,5,6,2 autos,
+2025-26-topps-stadium-club-basketball,fat_pack,Fat Pack,1,24,108,,
