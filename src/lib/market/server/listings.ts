@@ -1,5 +1,6 @@
 import "server-only";
 import { and, desc, eq, gt, isNull, sql } from "drizzle-orm";
+import { revalidatePath } from "next/cache";
 import { db, schema as s } from "@/db";
 import { marketCardHref } from "@/lib/market/catalog";
 import { round2 } from "@/lib/market/config";
@@ -168,16 +169,64 @@ export async function createListing(user: AppUser, i: ListingInput) {
       photos: i.photos,
     })
     .returning({ id: s.listings.id });
-  if (i.photos.length) await onListingPhotosSaved(row.id);
+  // The listing is saved either way; a failed catalog-image copy shouldn't fail the request.
+  if (i.photos.length) await onListingPhotosSaved(row.id).catch((err) => console.error("card image from listing", err));
   return row.id;
 }
 
 /**
- * Hook for the card images work: copy a seller's photos into card_images (source "seller")
- * when the card has no image yet. Filled in by the card-images change.
+ * Give the catalog a picture from a seller's listing: the listing's front photo (and back, if
+ * there is a second one) becomes the card's image for that version when it has none yet. Sellers
+ * grant this through the photo licence in the upload terms on the sell form. listings.photos paths
+ * are relative to the public listing-photos bucket, which NEXT_PUBLIC_IMAGE_BASE_URL points at, so
+ * they are stored as they are.
  */
 export async function onListingPhotosSaved(listingId: number) {
-  void listingId;
+  const [l] = await db
+    .select({
+      photos: s.listings.photos,
+      cardId: s.variants.cardId,
+      parallelId: s.variants.parallelId,
+      seller: s.users.handle,
+      setSlug: s.sets.slug,
+      subsetSlug: s.subsets.slug,
+    })
+    .from(s.listings)
+    .innerJoin(s.users, eq(s.users.id, s.listings.sellerId))
+    .innerJoin(s.variants, eq(s.variants.id, s.listings.variantId))
+    .innerJoin(s.cards, eq(s.cards.id, s.variants.cardId))
+    .innerJoin(s.subsets, eq(s.subsets.id, s.cards.subsetId))
+    .innerJoin(s.sets, eq(s.sets.id, s.subsets.setId))
+    .where(eq(s.listings.id, listingId));
+  if (!l?.photos.length) return;
+
+  const sides = (["front", "back"] as const).flatMap((side, i) => (l.photos[i] ? [{ side, url: l.photos[i] }] : []));
+  const added = await db
+    .insert(s.cardImages)
+    .values(
+      sides.map(({ side, url }) => ({
+        cardId: l.cardId,
+        parallelId: l.parallelId,
+        side,
+        url,
+        source: "seller",
+        credit: `Photo: ${l.seller}`,
+        license: "Uploaded under site terms",
+      })),
+    )
+    .onConflictDoNothing({ target: [s.cardImages.cardId, s.cardImages.parallelId, s.cardImages.side] })
+    .returning({ id: s.cardImages.id });
+  if (!added.length) return;
+
+  // Catalog pages are prerendered; refresh the ones that show this card.
+  const players = await db
+    .select({ slug: s.players.slug })
+    .from(s.cardPlayers)
+    .innerJoin(s.players, eq(s.players.id, s.cardPlayers.playerId))
+    .where(eq(s.cardPlayers.cardId, l.cardId));
+  revalidatePath(`/cards/${l.cardId}`);
+  revalidatePath(`/sets/${l.setSlug}/${l.subsetSlug}`);
+  players.forEach((p) => revalidatePath(`/players/${p.slug}`));
 }
 
 export async function updateListing(user: AppUser, id: number, patch: { price?: number; quantity?: number; comment?: string | null }) {
