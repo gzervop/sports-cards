@@ -231,6 +231,37 @@ export const cardPlayers = pgTable(
 );
 
 /**
+ * Pictures of a card. Files are hosted outside this repo (object storage / CDN), so only URLs are
+ * stored: absolute (https://...) or a path relative to NEXT_PUBLIC_IMAGE_BASE_URL.
+ * parallel_id null = the base version. Loaded by the seed from data/images/<set>.json.
+ */
+export const cardImages = pgTable(
+  "card_images",
+  {
+    id: serial("id").primaryKey(),
+    cardId: integer("card_id")
+      .notNull()
+      .references(() => cards.id, { onDelete: "cascade" }),
+    parallelId: integer("parallel_id").references(() => parallels.id, { onDelete: "cascade" }),
+    /** "front" | "back". */
+    side: text("side").notNull().default("front"),
+    url: text("url").notNull(),
+    /** Small version for list rows; falls back to url. */
+    thumbUrl: text("thumb_url"),
+    width: integer("width"),
+    height: integer("height"),
+    /** Where the picture came from: "official" | "licensed" | "seller" | "user". */
+    source: text("source").notNull(),
+    /** Shown under the image, e.g. "© Topps" or "Photo: @seller". */
+    credit: text("credit"),
+    /** The permission it is shown under, e.g. "Topps press kit" or "Uploaded under site terms". */
+    license: text("license"),
+    createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
+  },
+  (t) => [unique("card_images_card_parallel_side").on(t.cardId, t.parallelId, t.side).nullsNotDistinct()],
+);
+
+/**
  * What users own, want and (Phase 2) sell: card + parallel. parallel_id null = base version.
  * Created lazily when first referenced.
  */

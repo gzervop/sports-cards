@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { CardImage } from "@/components/card-image";
 import { Badge, Breadcrumbs, Table, Td } from "@/components/ui";
 import { cardHref } from "@/lib/env";
 import { allPlayerSlugs, getPlayer, printRunLabel, SUBSET_TYPE_LABELS } from "@/lib/catalog";
@@ -33,9 +34,15 @@ export default async function PlayerPage({ params }: PageProps<"/players/[slug]"
               {cards[0].setName}
             </Link>
           </h2>
-          <Table head={["Subset", "#", "Card", "Numbered", "Parallels"]}>
+          <Table head={["", "Subset", "#", "Card", "Numbered", "Parallels"]}>
             {cards.map((c) => (
               <tr key={c.id}>
+                <Td className="w-12">
+                  <CardImage
+                    src={c.image && (c.image.thumbUrl ?? c.image.url)}
+                    alt={`${c.playerLabel} #${c.cardNumber}`}
+                  />
+                </Td>
                 <Td>
                   <Link href={`/sets/${setSlug}/${c.subsetSlug}`} className="link">
                     {c.subsetName}
