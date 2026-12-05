@@ -7,7 +7,8 @@
  */
 import { useSyncExternalStore } from "react";
 import { round2, SELLER_FEE_RATE } from "./config";
-import type { Offer } from "./types";
+import { LIVE } from "./mode";
+import type { Offer, Seller } from "./types";
 
 export type Address = { name: string; line1: string; line2: string; city: string; postcode: string; country: string };
 export type CartLine = { offer: Offer; qty: number; title: string; href: string };
@@ -35,6 +36,10 @@ export type Profile = { handle: string; name: string; country: string; bio: stri
 export type MarketState = State;
 type State = {
   v: 1;
+  /** Live mode only: who is signed in and whether they can sell. */
+  account?: { signedIn: boolean; payouts: "none" | "pending" | "active"; loading: boolean };
+  /** Live mode only: profiles of sellers seen in offer lists. */
+  sellers?: Record<string, Seller>;
   profile: Profile;
   listings: Offer[];
   cart: CartLine[];
@@ -60,6 +65,11 @@ const listeners = new Set<() => void>();
 function load() {
   if (loaded || typeof window === "undefined") return;
   loaded = true;
+  if (LIVE) {
+    state = { ...EMPTY, account: { signedIn: false, payouts: "none", loading: true } };
+    void refreshLive();
+    return;
+  }
   try {
     const raw = localStorage.getItem(KEY);
     if (raw) state = { ...EMPTY, ...(JSON.parse(raw) as State) };
@@ -71,6 +81,10 @@ function load() {
 
 function save(next: State) {
   state = next;
+  if (LIVE) {
+    listeners.forEach((l) => l());
+    return;
+  }
   try {
     localStorage.setItem(KEY, JSON.stringify(next));
   } catch (e) {
@@ -85,7 +99,7 @@ function save(next: State) {
 function subscribe(l: () => void) {
   listeners.add(l);
   const onStorage = (e: StorageEvent) => {
-    if (e.key !== KEY) return;
+    if (LIVE || e.key !== KEY) return;
     loaded = false;
     load();
     l();
@@ -128,7 +142,7 @@ function advance(o: Order): Order {
   }
   return o;
 }
-export function refreshOrders() {
+function demo_refreshOrders() {
   const s = get();
   const orders = s.orders.map(advance);
   if (orders.some((o, i) => o !== s.orders[i])) save({ ...s, orders });
@@ -148,22 +162,22 @@ export function withSold(offers: Offer[], s: State = get()) {
   return offers.map((o) => (s.sold[o.id] ? { ...o, quantity: Math.max(0, o.quantity - s.sold[o.id]) } : o)).filter((o) => o.quantity > 0);
 }
 
-export function addListing(o: Omit<Offer, "id" | "seller" | "listedAt" | "demo">) {
+function demo_addListing(o: Omit<Offer, "id" | "seller" | "listedAt" | "demo">) {
   const s = get();
   const listing: Offer = { ...o, id: uid("u"), seller: s.profile.handle, listedAt: new Date().toISOString(), demo: false };
   save({ ...s, listings: [listing, ...s.listings] });
   return listing;
 }
-export function updateListing(id: string, patch: Partial<Pick<Offer, "price" | "quantity" | "comment">>) {
+function demo_updateListing(id: string, patch: Partial<Pick<Offer, "price" | "quantity" | "comment">>) {
   const s = get();
   save({ ...s, listings: s.listings.map((o) => (o.id === id ? { ...o, ...patch } : o)) });
 }
-export function removeListing(id: string) {
+function demo_removeListing(id: string) {
   const s = get();
   save({ ...s, listings: s.listings.filter((o) => o.id !== id), cart: s.cart.filter((l) => l.offer.id !== id) });
 }
 
-export function updateProfile(patch: Partial<Profile>) {
+function demo_updateProfile(patch: Partial<Profile>) {
   const s = get();
   const handle = patch.handle ?? s.profile.handle;
   save({
@@ -175,7 +189,7 @@ export function updateProfile(patch: Partial<Profile>) {
 
 // --- Cart ----------------------------------------------------------------------------
 
-export function addToCart(line: CartLine) {
+function demo_addToCart(line: CartLine) {
   const s = get();
   const existing = s.cart.find((l) => l.offer.id === line.offer.id);
   const cart = existing
@@ -183,7 +197,7 @@ export function addToCart(line: CartLine) {
     : [...s.cart, { ...line, qty: Math.min(line.offer.quantity, line.qty) }];
   save({ ...s, cart });
 }
-export function setCartQty(offerId: string, qty: number) {
+function demo_setCartQty(offerId: string, qty: number) {
   const s = get();
   save({
     ...s,
@@ -196,7 +210,7 @@ export const cartCount = (s: State) => s.cart.reduce((a, l) => a + l.qty, 0);
  * Pay for the cart: one order per seller, like a real checkout would create. Payment is
  * simulated; with a payments provider this is where the payment intent gets confirmed.
  */
-export function checkout(address: Address, shippingBySeller: Record<string, Order["shipping"]>) {
+function demo_checkout(address: Address, shippingBySeller: Record<string, Order["shipping"]>) {
   const s = get();
   const bySeller = Map.groupBy(s.cart, (l) => l.offer.seller);
   const now = new Date().toISOString();
@@ -227,15 +241,15 @@ export function checkout(address: Address, shippingBySeller: Record<string, Orde
   return orders;
 }
 
-export function confirmDelivery(orderId: string) {
+function demo_confirmDelivery(orderId: string) {
   const s = get();
   save({ ...s, orders: s.orders.map((o) => (o.id === orderId ? { ...o, status: "delivered", deliveredAt: new Date().toISOString() } : o)) });
 }
-export function rateOrder(orderId: string, rating: Omit<Rating, "at">) {
+function demo_rateOrder(orderId: string, rating: Omit<Rating, "at">) {
   const s = get();
   save({ ...s, orders: s.orders.map((o) => (o.id === orderId ? { ...o, rating: { ...rating, at: new Date().toISOString() } } : o)) });
 }
-export function cancelOrder(orderId: string) {
+function demo_cancelOrder(orderId: string) {
   const s = get();
   const order = s.orders.find((o) => o.id === orderId);
   if (!order || order.status !== "paid") return;
@@ -247,3 +261,111 @@ export function cancelOrder(orderId: string) {
   }
   save({ ...s, sold, listings, orders: s.orders.map((o) => (o.id === orderId ? { ...o, status: "cancelled" } : o)) });
 }
+
+// --- Live mode: the same actions against the API ----------------------------------------
+
+async function api<T = unknown>(path: string, init?: { method?: string; body?: unknown }): Promise<T> {
+  const r = await fetch(path, {
+    method: init?.method ?? (init?.body ? "POST" : "GET"),
+    headers: init?.body ? { "content-type": "application/json" } : undefined,
+    body: init?.body ? JSON.stringify(init.body) : undefined,
+  });
+  const data = await r.json().catch(() => ({}));
+  if (r.status === 401 && typeof window !== "undefined") {
+    // Full navigation on purpose: the sign-in page reads the session fresh.
+    // eslint-disable-next-line @next/next/no-location-assign-relative-destination
+    window.location.href = `/signin?next=${encodeURIComponent(location.pathname + location.search)}`;
+  }
+  if (!r.ok) throw new Error((data as { error?: string }).error ?? `HTTP ${r.status}`);
+  return data as T;
+}
+
+type Me = {
+  signedIn: boolean;
+  payouts?: "none" | "pending" | "active";
+  profile?: Profile;
+  listings?: Offer[];
+  cart?: CartLine[];
+  orders?: Order[];
+};
+
+export async function refreshLive() {
+  const q = typeof window !== "undefined" && new URLSearchParams(location.search).has("payouts") ? "?payouts=1" : "";
+  try {
+    const me = await api<Me>(`/api/market/me${q}`);
+    save({
+      ...state,
+      account: { signedIn: me.signedIn, payouts: me.payouts ?? "none", loading: false },
+      profile: me.profile ? { ...me.profile, address: state.profile.address } : EMPTY.profile,
+      listings: me.listings ?? [],
+      cart: me.cart ?? [],
+      orders: me.orders ?? [],
+    });
+  } catch (e) {
+    console.warn("Could not load your account", e);
+    save({ ...state, account: { signedIn: false, payouts: "none", loading: false } });
+  }
+}
+
+const inflight = new Set<string>();
+/** Fetch a seller's public profile once; offer lists re-render when it arrives. */
+export function requestSeller(handle: string) {
+  if (!LIVE || inflight.has(handle) || state.sellers?.[handle]) return;
+  inflight.add(handle);
+  api<{ seller: Seller }>(`/api/market/sellers/${encodeURIComponent(handle)}?brief=1`)
+    .then(({ seller }) => save({ ...state, sellers: { ...state.sellers, [handle]: seller } }))
+    .catch(() => {})
+    .finally(() => inflight.delete(handle));
+}
+
+function live<A extends unknown[]>(fn: (...a: A) => Promise<unknown>) {
+  return async (...a: A) => {
+    await fn(...a);
+    await refreshLive();
+  };
+}
+
+export type NewListing = Omit<Offer, "id" | "seller" | "listedAt" | "demo">;
+
+export async function addListing(o: NewListing): Promise<Offer> {
+  if (!LIVE) return demo_addListing(o);
+  const { id } = await api<{ id: string }>("/api/market/listings", { body: o });
+  await refreshLive();
+  return { ...o, id, seller: state.profile.handle, listedAt: new Date().toISOString(), demo: false };
+}
+export const updateListing = (id: string, patch: Partial<Pick<Offer, "price" | "quantity" | "comment">>) =>
+  LIVE ? live(() => api(`/api/market/listings/${id}`, { method: "PATCH", body: patch }))() : Promise.resolve(demo_updateListing(id, patch));
+export const removeListing = (id: string) =>
+  LIVE ? live(() => api(`/api/market/listings/${id}`, { method: "DELETE" }))() : Promise.resolve(demo_removeListing(id));
+export const updateProfile = (patch: Partial<Profile>) => {
+  if (!LIVE) return Promise.resolve(demo_updateProfile(patch));
+  save({ ...state, profile: { ...state.profile, ...patch } });
+  return live(() => api("/api/market/me", { method: "PATCH", body: patch }))();
+};
+export const addToCart = (line: CartLine) =>
+  LIVE ? live(() => api("/api/market/cart", { body: { listingId: line.offer.id, qty: line.qty } }))() : Promise.resolve(demo_addToCart(line));
+export const setCartQty = (offerId: string, qty: number) =>
+  LIVE ? live(() => api("/api/market/cart", { method: "PATCH", body: { listingId: offerId, qty } }))() : Promise.resolve(demo_setCartQty(offerId, qty));
+
+/**
+ * Pay for the cart. Demo: orders are created here. Live: the server holds the stock and returns
+ * a Stripe Checkout URL to send the buyer to.
+ */
+export async function checkout(address: Address, shippingBySeller: Record<string, Order["shipping"]>): Promise<{ redirect: string }> {
+  if (!LIVE) {
+    demo_checkout(address, shippingBySeller);
+    return { redirect: "/market/orders?placed=1" };
+  }
+  save({ ...state, profile: { ...state.profile, address } });
+  const methods = Object.fromEntries(Object.entries(shippingBySeller).map(([k, v]) => [k, v.code]));
+  const { url } = await api<{ url: string }>("/api/market/checkout", { body: { address, methods } });
+  return { redirect: url };
+}
+
+const orderAction = (id: string, body: Record<string, unknown>) => live(() => api(`/api/market/orders/${id}`, { body }))();
+export const confirmDelivery = (id: string) => (LIVE ? orderAction(id, { action: "deliver" }) : Promise.resolve(demo_confirmDelivery(id)));
+export const rateOrder = (id: string, rating: Omit<Rating, "at">) => (LIVE ? orderAction(id, { action: "rate", rating }) : Promise.resolve(demo_rateOrder(id, rating)));
+export const cancelOrder = (id: string) => (LIVE ? orderAction(id, { action: "cancel" }) : Promise.resolve(demo_cancelOrder(id)));
+/** Live only: the seller marks an order shipped. */
+export const shipOrder = (id: string, tracking: string) => orderAction(id, { action: "ship", tracking });
+export const refreshOrders = () => (LIVE ? refreshLive() : Promise.resolve(demo_refreshOrders()));

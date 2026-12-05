@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Geist, Geist_Mono } from "next/font/google";
+import { AccountLink } from "@/components/market/account-link";
 import { CartLink } from "@/components/market/cart-link";
 import { SearchBox } from "@/components/search-box";
 import "./globals.css";
@@ -38,11 +39,12 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
               Orders
             </Link>
             <CartLink />
+            <AccountLink />
           </div>
         </header>
         <main className="mx-auto w-full max-w-6xl flex-1 px-4 py-8">{children}</main>
         <footer className="mx-auto w-full max-w-6xl px-4 py-6 text-xs text-black/50 dark:text-white/50">
-          Checklist data from official manufacturer checklists. Not affiliated with any manufacturer or league. Marketplace offers and prices are demo data.
+          Checklist data from official manufacturer checklists. Not affiliated with any manufacturer or league.{process.env.NEXT_PUBLIC_MARKET_MODE !== "live" && " Marketplace offers and prices are demo data."}
         </footer>
       </body>
     </html>

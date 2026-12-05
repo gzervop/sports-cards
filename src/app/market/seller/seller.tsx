@@ -10,7 +10,8 @@ import { marketCardHref } from "@/lib/market/catalog";
 import { countryName, flag } from "@/lib/market/countries";
 import { demoReviews } from "@/lib/market/demo";
 import { addToCart, useHydrated, useMarket, withSold } from "@/lib/market/store";
-import type { Offer } from "@/lib/market/types";
+import { LIVE } from "@/lib/market/mode";
+import type { Offer, Seller } from "@/lib/market/types";
 
 /** Same shape as OfferRow in src/lib/market-highlights.ts. */
 type Row = { offer: Offer; title: string; setName: string; href: string; printRun: number | null };
@@ -20,8 +21,39 @@ export function SellerView() {
   const hydrated = useHydrated();
   const seller = useSeller(handle);
   if (!hydrated) return <Loading />;
+  if (LIVE) return <LiveSeller key={handle} handle={handle} />;
   if (!seller) return <p>Seller not found.</p>;
+  return (
+    <>
+      <SellerHeader seller={seller} />
+      {seller.demo && <DemoNote className="mt-6" />}
+      {seller.demo ? <DemoStock handle={handle} /> : <OwnStock />}
+      {seller.demo && <ReviewList reviews={demoReviews(seller)} />}
+    </>
+  );
+}
 
+type Review = { buyer: string; overall: number; comment: string; date: string };
+
+function LiveSeller({ handle }: { handle: string }) {
+  const [data, setData] = useState<{ seller: Seller; offers: Row[]; reviews: Review[] } | null | "missing">(null);
+  useEffect(() => {
+    fetch(`/api/market/sellers/${encodeURIComponent(handle)}`)
+      .then((r) => (r.ok ? r.json() : "missing"))
+      .then(setData, () => setData("missing"));
+  }, [handle]);
+  if (data === "missing") return <p>Seller not found.</p>;
+  if (!data) return <Loading />;
+  return (
+    <>
+      <SellerHeader seller={data.seller} />
+      <Stock rows={data.offers} total={data.offers.length} />
+      <ReviewList reviews={data.reviews} />
+    </>
+  );
+}
+
+function SellerHeader({ seller }: { seller: Seller }) {
   const since = seller.since && new Date(`${seller.since}-01`).toLocaleDateString("en-GB", { month: "long", year: "numeric" });
   return (
     <>
@@ -61,9 +93,6 @@ export function SellerView() {
           </div>
         </dl>
       </header>
-      {seller.demo && <DemoNote className="mt-6" />}
-      {seller.demo ? <DemoStock handle={handle} /> : <OwnStock />}
-      {seller.demo && <Reviews handle={handle} />}
     </>
   );
 }
@@ -151,13 +180,11 @@ function Stock({ rows, total }: { rows: Row[]; total: number }) {
   );
 }
 
-function Reviews({ handle }: { handle: string }) {
-  const seller = useSeller(handle);
-  if (!seller) return null;
-  const reviews = demoReviews(seller);
+function ReviewList({ reviews }: { reviews: Review[] }) {
   return (
     <section className="mt-10">
       <h2 className="mb-3 text-lg font-semibold">Recent ratings</h2>
+      {reviews.length === 0 && <p className="text-sm text-black/60 dark:text-white/60">No ratings yet.</p>}
       <ul className="space-y-2 text-sm">
         {reviews.map((r, i) => (
           <li key={i} className="flex gap-3">

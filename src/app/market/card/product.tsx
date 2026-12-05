@@ -8,9 +8,10 @@ import { OffersTable } from "@/components/market/offers-table";
 import { PriceChart } from "@/components/market/price-chart";
 import { Badge, Breadcrumbs, Loading } from "@/components/ui";
 import { marketCardHref, type MarketSetIndex } from "@/lib/market/catalog";
-import { demoHistory, demoOffers, priceGuide } from "@/lib/market/demo";
+import { priceGuide } from "@/lib/market/demo";
 import { loadSet } from "@/lib/market/load";
-import { liveOffers, useMarket } from "@/lib/market/store";
+import { LIVE } from "@/lib/market/mode";
+import { useVariantData, useVersionSummary } from "@/lib/market/offers";
 import { variantName, variantPrintRun, type Variant } from "@/lib/market/types";
 
 const SUBSET_TYPE: Record<string, string> = {
@@ -44,15 +45,16 @@ export function ProductPage() {
 }
 
 function Product({ index, variant }: { index: MarketSetIndex; variant: Variant }) {
-  const market = useMarket();
   const { card, subset, set, parallel } = variant;
-  const variants = index.variantsOf(card.id);
+  const variants = useMemo(() => index.variantsOf(card.id), [index, card.id]);
   const printRun = variantPrintRun(variant);
   const title = `${card.p}${card.n ? ` #${card.n}` : ""} · ${variantName(variant)}`;
   const href = marketCardHref(set.slug, card.id, parallel?.id);
 
-  const offers = useMemo(() => liveOffers(demoOffers(variant), card.id, parallel?.id ?? null, market), [variant, card.id, parallel, market]);
-  const history = useMemo(() => demoHistory(variant), [variant]);
+  const data = useVariantData(variant);
+  const summary = useVersionSummary(variants);
+  const offers = data?.offers ?? [];
+  const history = data?.history ?? [];
   const guide = priceGuide(offers, history);
   const today = useMemo(() => new Date(), []);
 
@@ -145,15 +147,21 @@ function Product({ index, variant }: { index: MarketSetIndex; variant: Variant }
         </aside>
       </div>
 
-      <DemoNote className="mt-6" />
+      {!LIVE && <DemoNote className="mt-6" />}
 
       <section className="mt-6 grid gap-8 lg:grid-cols-[1fr_20rem]">
-        <PriceChart points={history} today={today} label="Average sale price" />
+        {history.length > 1 ? (
+          <PriceChart points={history} today={today} label="Average sale price" demo={!LIVE} />
+        ) : (
+          <div className="flex min-h-40 items-center justify-center rounded-lg border border-dashed border-black/15 text-sm text-black/50 dark:border-white/20 dark:text-white/50">
+            {data ? "No sales recorded yet. The price chart starts with the first sale." : "Loading…"}
+          </div>
+        )}
         <div>
           <h2 className="mb-2 text-sm font-medium">Versions of this card</h2>
           <ul className="max-h-60 overflow-y-auto rounded-lg border border-black/10 text-sm dark:border-white/15">
             {variants.map((v) => {
-              const o = liveOffers(demoOffers(v), card.id, v.parallel?.id ?? null, market);
+              const o = summary?.[String(v.parallel?.id ?? 0)];
               const pr = variantPrintRun(v);
               const active = (v.parallel?.id ?? null) === (parallel?.id ?? null);
               return (
@@ -168,9 +176,9 @@ function Product({ index, variant }: { index: MarketSetIndex; variant: Variant }
                       {pr != null && <span className="ml-1 text-xs text-black/50 dark:text-white/50">{pr === 1 ? "1/1" : `/${pr}`}</span>}
                     </span>
                     <span className="shrink-0 text-xs tabular-nums">
-                      {o.length ? (
+                      {o ? (
                         <>
-                          {o.length} · from <Price value={Math.min(...o.map((x) => x.price))} />
+                          {o.n} · from <Price value={o.from} />
                         </>
                       ) : (
                         <span className="text-black/40 dark:text-white/40">no offers</span>
@@ -188,7 +196,7 @@ function Product({ index, variant }: { index: MarketSetIndex; variant: Variant }
         <h2 className="mb-3 text-lg font-semibold">
           Offers <span className="text-sm font-normal text-black/50 dark:text-white/50">({offers.length})</span>
         </h2>
-        <OffersTable offers={offers} printRun={printRun} title={`${title} (${set.name})`} href={href} />
+        {data ? <OffersTable offers={offers} printRun={printRun} title={`${title} (${set.name})`} href={href} /> : <Loading />}
       </section>
     </>
   );

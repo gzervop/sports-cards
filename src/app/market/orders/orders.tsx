@@ -6,7 +6,8 @@ import { useEffect, useState } from "react";
 import { ConditionBadge, Price, SellerTag } from "@/components/market/bits";
 import { Loading } from "@/components/ui";
 import { countryName } from "@/lib/market/countries";
-import { cancelOrder, confirmDelivery, rateOrder, refreshOrders, useHydrated, useMarket, type Order } from "@/lib/market/store";
+import { LIVE } from "@/lib/market/mode";
+import { cancelOrder, confirmDelivery, rateOrder, refreshOrders, shipOrder, useHydrated, useMarket, type Order } from "@/lib/market/store";
 
 const STEPS = [
   { key: "paid", label: "Paid" },
@@ -16,17 +17,23 @@ const STEPS = [
 
 export function OrdersView() {
   const hydrated = useHydrated();
-  const { orders, profile } = useMarket();
+  const { orders, profile, account } = useMarket();
   const placed = useSearchParams().get("placed");
   const [tab, setTab] = useState<"purchases" | "sales">("purchases");
 
   useEffect(() => {
     refreshOrders();
-    const t = setInterval(refreshOrders, 10_000);
+    const t = setInterval(refreshOrders, LIVE ? 60_000 : 10_000);
     return () => clearInterval(t);
   }, []);
 
-  if (!hydrated) return <Loading />;
+  if (!hydrated || account?.loading) return <Loading />;
+  if (LIVE && !account?.signedIn)
+    return (
+      <p className="text-sm">
+        <Link href="/signin?next=/market/orders" className="link">Sign in</Link> to see your orders.
+      </p>
+    );
   const purchases = orders.filter((o) => o.buyer === profile.handle);
   const sales = orders.filter((o) => o.seller === profile.handle);
   const list = tab === "purchases" ? purchases : sales;
@@ -36,7 +43,8 @@ export function OrdersView() {
       <h1 className="mb-4 text-2xl font-semibold tracking-tight">Orders</h1>
       {placed && (
         <p className="mb-4 rounded-md border border-emerald-300 bg-emerald-50 px-3 py-2 text-sm text-emerald-900 dark:border-emerald-800 dark:bg-emerald-950/40 dark:text-emerald-200">
-          Payment received. Each seller has been notified and will ship their part. (Demo sellers mark orders as shipped after about a minute.)
+          Payment received. Each seller has been notified and will ship their part.
+          {!LIVE && " (Demo sellers mark orders as shipped after about a minute.)"}
         </p>
       )}
       <div className="mb-5 flex gap-1 border-b border-black/10 text-sm dark:border-white/15" role="tablist">
@@ -139,6 +147,7 @@ function OrderCard({ order: o, role }: { order: Order; role: "buyer" | "seller" 
         </p>
       </div>
 
+      {role === "seller" && o.status === "paid" && <ShipForm orderId={o.id} tracked={o.shipping.tracked} />}
       {role === "buyer" && (
         <footer className="flex flex-wrap items-center gap-3 border-t border-black/10 px-4 py-2.5 text-sm dark:border-white/15">
           {o.status === "paid" && (
@@ -208,6 +217,32 @@ function RateForm({ orderId }: { orderId: string }) {
         />
         <button className="rounded-md bg-blue-600 px-3 py-1 font-medium text-white hover:bg-blue-700">Submit</button>
       </div>
+    </form>
+  );
+}
+
+function ShipForm({ orderId, tracked }: { orderId: string; tracked: boolean }) {
+  const [tracking, setTracking] = useState("");
+  const [busy, setBusy] = useState(false);
+  return (
+    <form
+      className="flex flex-wrap items-center gap-2 border-t border-black/10 px-4 py-2.5 text-sm dark:border-white/15"
+      onSubmit={async (e) => {
+        e.preventDefault();
+        setBusy(true);
+        await shipOrder(orderId, tracking).finally(() => setBusy(false));
+      }}
+    >
+      <input
+        value={tracking}
+        onChange={(e) => setTracking(e.target.value)}
+        required={tracked}
+        placeholder={tracked ? "Tracking number (required)" : "Tracking number (optional)"}
+        className="w-64 rounded-md border border-black/15 bg-transparent px-2.5 py-1 dark:border-white/20"
+      />
+      <button disabled={busy} className="rounded-md bg-blue-600 px-3 py-1 font-medium text-white hover:bg-blue-700 disabled:opacity-50">
+        Mark as shipped
+      </button>
     </form>
   );
 }

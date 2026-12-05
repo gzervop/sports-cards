@@ -28,3 +28,9 @@ export function shippingOptions(from: string, to: string, opts: { value: number;
   out.push({ code: "parcel", label: "Tracked parcel", tracked: true, price: round2(t.parcel + opts.graded * 0.8), maxValue: null });
   return out;
 }
+
+export const SHIPPING_LABELS: Record<string, { label: string; tracked: boolean }> = {
+  letter: { label: "Standard letter", tracked: false },
+  tracked: { label: "Tracked letter", tracked: true },
+  parcel: { label: "Tracked parcel", tracked: true },
+};

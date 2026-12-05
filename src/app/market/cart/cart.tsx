@@ -6,6 +6,7 @@ import { useState } from "react";
 import { ConditionBadge, DemoNote, Price, resolveSeller, SellerTag } from "@/components/market/bits";
 import { Loading } from "@/components/ui";
 import { formatPrice, round2 } from "@/lib/market/config";
+import { LIVE } from "@/lib/market/mode";
 import { COUNTRIES } from "@/lib/market/countries";
 import { shippingOptions, TRACKED_FROM } from "@/lib/market/shipping";
 import { checkout, setCartQty, useHydrated, useMarket, type Address, type CartLine, type MarketState, type Order } from "@/lib/market/store";
@@ -14,7 +15,7 @@ const input = "w-full rounded-md border border-black/15 bg-transparent px-2.5 py
 
 export function CartView() {
   const hydrated = useHydrated();
-  const { cart, profile } = useMarket();
+  const { cart, profile, account } = useMarket();
   const router = useRouter();
   const [choice, setChoice] = useState<Record<string, string>>({});
   const [address, setAddress] = useState<Address>(
@@ -23,7 +24,16 @@ export function CartView() {
   const [step, setStep] = useState<"cart" | "address">("cart");
   const [error, setError] = useState<string | null>(null);
 
-  if (!hydrated) return <Loading />;
+  if (!hydrated || account?.loading) return <Loading />;
+  if (LIVE && !account?.signedIn)
+    return (
+      <>
+        <h1 className="mb-4 text-2xl font-semibold tracking-tight">Shopping cart</h1>
+        <p className="text-sm">
+          <Link href="/signin?next=/market/cart" className="link">Sign in</Link> to see your cart.
+        </p>
+      </>
+    );
   if (!cart.length)
     return (
       <>
@@ -47,7 +57,7 @@ export function CartView() {
       <p className="mb-4 text-sm text-black/60 dark:text-white/60">
         One shipment per seller. Each seller ships their cards separately and is paid separately.
       </p>
-      <DemoNote className="mb-6" />
+      {!LIVE && <DemoNote className="mb-6" />}
       <div className="grid gap-8 lg:grid-cols-[1fr_20rem]">
         <div className="space-y-5">
           {shipments.map((s) => (
@@ -71,12 +81,17 @@ export function CartView() {
           setAddress={setAddress}
           error={error}
           onNext={() => setStep("address")}
-          onPay={(shipping) => {
+          onPay={async (shipping) => {
             const missing = (["name", "line1", "city", "postcode", "country"] as const).filter((k) => !address[k].trim());
             if (missing.length) return setError("Fill in the name and full address.");
             setError(null);
-            checkout(address, shipping);
-            router.push("/market/orders?placed=1");
+            try {
+              const { redirect } = await checkout(address, shipping);
+              if (redirect.startsWith("http")) window.location.href = redirect;
+              else router.push(redirect);
+            } catch (e) {
+              setError((e as Error).message);
+            }
           }}
         />
       </div>
@@ -163,7 +178,7 @@ function Summary(props: {
   setAddress: (a: Address) => void;
   error: string | null;
   onNext: () => void;
-  onPay: (shipping: Record<string, Order["shipping"]>) => void;
+  onPay: (shipping: Record<string, Order["shipping"]>) => void | Promise<void>;
 }) {
   const { address, setAddress } = props;
   return (
@@ -199,7 +214,9 @@ function Summary(props: {
           </select>
           {props.error && <p className="text-xs text-rose-700 dark:text-rose-400">{props.error}</p>}
           <PayButton {...props} />
-          <p className="text-xs text-black/50 dark:text-white/50">Demo: no card is charged. Orders are created in this browser.</p>
+          <p className="text-xs text-black/50 dark:text-white/50">
+            {LIVE ? "You pay on Stripe's secure page. Each seller gets their share once you confirm the cards arrived." : "Demo: no card is charged. Orders are created in this browser."}
+          </p>
         </form>
       )}
     </aside>
@@ -238,7 +255,7 @@ function Totals(p: Parameters<typeof useAllShipping>[0]) {
   );
 }
 
-function PayButton(p: Parameters<typeof useAllShipping>[0] & { onPay: (s: Record<string, Order["shipping"]>) => void }) {
+function PayButton(p: Parameters<typeof useAllShipping>[0] & { onPay: (s: Record<string, Order["shipping"]>) => void | Promise<void> }) {
   const shipping = useAllShipping(p);
   const total = p.shipments.reduce((a, s) => a + s.value, 0) + Object.values(shipping).reduce((a, s) => a + s.price, 0);
   return (

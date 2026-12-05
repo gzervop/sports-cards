@@ -295,6 +295,8 @@ export const users = pgTable("users", {
   onVacation: boolean("on_vacation").notNull().default(false),
   /** Payment provider account (e.g. Stripe Connect acct_...) once the seller is onboarded. */
   payoutAccountId: text("payout_account_id"),
+  /** True once the payout account can receive transfers. Only then are the seller's offers shown. */
+  payoutsEnabled: boolean("payouts_enabled").notNull().default(false),
   createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
 });
 
@@ -423,15 +425,23 @@ export const orders = pgTable(
     /** Snapshot of the address at checkout: name, line1, line2, city, postcode, country. */
     shippingAddress: jsonb("shipping_address").$type<Record<string, string>>().notNull(),
     trackingNumber: text("tracking_number"),
+    /** Stripe Checkout Session id; all orders from one checkout share it. */
+    checkoutRef: text("checkout_ref"),
     /** Payment provider reference (e.g. Stripe PaymentIntent id). */
     paymentRef: text("payment_ref"),
+    /** Transfer of the seller's share to their payout account. */
+    transferRef: text("transfer_ref"),
     paidAt: timestamp("paid_at", { withTimezone: true }),
     shippedAt: timestamp("shipped_at", { withTimezone: true }),
     deliveredAt: timestamp("delivered_at", { withTimezone: true }),
     cancelledAt: timestamp("cancelled_at", { withTimezone: true }),
     createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
   },
-  (t) => [index("orders_buyer").on(t.buyerId, t.createdAt), index("orders_seller").on(t.sellerId, t.createdAt)],
+  (t) => [
+    index("orders_buyer").on(t.buyerId, t.createdAt),
+    index("orders_seller").on(t.sellerId, t.createdAt),
+    index("orders_checkout").on(t.checkoutRef),
+  ],
 );
 
 export const orderItems = pgTable(

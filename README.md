@@ -22,8 +22,15 @@ Until there is a backend, `/market` runs as a **demo** on the static site:
 - Data for those pages is written at build time to `/market-data/<set>.json` and
   `/market-data/seller-<handle>.json`.
 
+**Live mode** (`NEXT_PUBLIC_MARKET_MODE=live`, deployed on Vercel with Supabase and Stripe Connect)
+uses the same pages against the API in `src/app/api/market/` and `src/lib/market/server/`: Supabase
+sign-in (email link, Google), listings with photo upload to Supabase Storage, a server-side cart,
+Stripe Checkout for the whole cart, and transfers to each seller's connected account when the buyer
+confirms delivery. Setup steps: [docs/GO_LIVE.md](docs/GO_LIVE.md). Server-only files are named
+`*.live.ts` so the static export skips them.
+
 The real tables are already in the schema (`listings`, `cart_items`, `orders`, `order_items`,
-`ratings`, `price_points`, plus seller fields on `users`), migration `drizzle/0001_marketplace.sql`.
+`ratings`, `price_points`, plus seller fields on `users`), migration `drizzle/0002_marketplace.sql`.
 
 ## Stack
 

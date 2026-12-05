@@ -1,0 +1,10 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "crons": [
+    {
+      "path": "/api/cron/price-guide",
+      "schedule": "15 2 * * *"
+    }
+  ],
+  "buildCommand": "npm run db:migrate && npm run build"
+}

@@ -9,9 +9,11 @@ import { marketCardHref, type MarketSetIndex } from "@/lib/market/catalog";
 import { formatPrice, round2, SELLER_FEE_RATE } from "@/lib/market/config";
 import { CONDITIONS, GRADERS, GRADER_CODES } from "@/lib/market/conditions";
 import { COUNTRIES } from "@/lib/market/countries";
-import { demoHistory, demoOffers, priceGuide } from "@/lib/market/demo";
+import { priceGuide } from "@/lib/market/demo";
 import { loadSet, loadSetList, type SetSummary } from "@/lib/market/load";
-import { addListing, liveOffers, removeListing, updateListing, updateProfile, useHydrated, useMarket } from "@/lib/market/store";
+import { LIVE } from "@/lib/market/mode";
+import { useVariantData } from "@/lib/market/offers";
+import { addListing, removeListing, updateListing, updateProfile, useHydrated, useMarket } from "@/lib/market/store";
 import { variantName, variantPrintRun, type Offer } from "@/lib/market/types";
 
 const input = "w-full rounded-md border border-black/15 bg-transparent px-2.5 py-1.5 text-sm dark:border-white/20 dark:bg-neutral-900";
@@ -19,16 +21,32 @@ const label = "mb-1 block text-xs font-medium text-black/60 dark:text-white/60";
 
 export function SellView() {
   const hydrated = useHydrated();
-  if (!hydrated) return <Loading />;
-  return (
+  const { account } = useMarket();
+  if (!hydrated || account?.loading) return <Loading />;
+  const header = (
     <>
       <h1 className="mb-1 text-2xl font-semibold tracking-tight">Sell cards</h1>
       <p className="mb-4 text-sm text-black/60 dark:text-white/60">
         List a specific card and version. Buyers see your offer on the card&apos;s page, sorted by price.
       </p>
-      <DemoNote className="mb-6" />
+    </>
+  );
+  if (LIVE && !account?.signedIn)
+    return (
+      <>
+        {header}
+        <p className="text-sm">
+          <Link href="/signin?next=/market/sell" className="link">Sign in</Link> to start selling.
+        </p>
+      </>
+    );
+  const canList = !LIVE || account?.payouts === "active";
+  return (
+    <>
+      {header}
+      {LIVE ? <PayoutsBanner /> : <DemoNote className="mb-6" />}
       <div className="grid gap-10 lg:grid-cols-[1fr_18rem]">
-        <ListingForm />
+        {canList ? <ListingForm /> : <div />}
         <ProfileForm />
       </div>
       <MyStock />
@@ -169,10 +187,9 @@ function ListingForm() {
 }
 
 function OfferForm({ variant, onCreated }: { variant: NonNullable<ReturnType<MarketSetIndex["variant"]>>; onCreated: (o: Offer) => void }) {
-  const market = useMarket();
   const printRun = variantPrintRun(variant);
-  const offers = liveOffers(demoOffers(variant), variant.card.id, variant.parallel?.id ?? null, market);
-  const guide = priceGuide(offers, demoHistory(variant));
+  const data = useVariantData(variant);
+  const guide = priceGuide(data?.offers ?? [], data?.history ?? []);
   const [graded, setGraded] = useState(false);
   const [condition, setCondition] = useState("NM");
   const [grader, setGrader] = useState("PSA");
@@ -182,7 +199,10 @@ function OfferForm({ variant, onCreated }: { variant: NonNullable<ReturnType<Mar
   const [price, setPrice] = useState(guide.trend ? String(guide.trend) : "");
   const [quantity, setQuantity] = useState(1);
   const [comment, setComment] = useState("");
-  const [photos, setPhotos] = useState<string[]>([]);
+  /** url to show; value to save (a data URL in demo mode, a storage path when live). */
+  const [photos, setPhotos] = useState<{ url: string; value: string }[]>([]);
+  const [uploading, setUploading] = useState(false);
+  const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const unique = printRun != null || graded;
   const p = Number(price);
@@ -190,14 +210,16 @@ function OfferForm({ variant, onCreated }: { variant: NonNullable<ReturnType<Mar
   return (
     <form
       className="mt-6 space-y-5"
-      onSubmit={(e) => {
+      onSubmit={async (e) => {
         e.preventDefault();
+        if (busy) return;
         if (!(p >= 0.02)) return setError("Enter a price of at least €0.02.");
         const s = Number(serial);
         if (printRun != null && printRun > 1 && serial && !(s >= 1 && s <= printRun)) return setError(`Serial must be between 1 and ${printRun}.`);
+        setBusy(true);
         try {
           onCreated(
-            addListing({
+            await addListing({
               setSlug: variant.set.slug,
               cardId: variant.card.id,
               parallelId: variant.parallel?.id ?? null,
@@ -208,11 +230,13 @@ function OfferForm({ variant, onCreated }: { variant: NonNullable<ReturnType<Mar
               price: round2(p),
               quantity: unique ? 1 : quantity,
               comment: [comment.trim(), graded && cert.trim() ? `Cert #${cert.trim()}` : ""].filter(Boolean).join(" · ") || null,
-              photos,
+              photos: photos.map((x) => x.value),
             }),
           );
         } catch (err) {
           setError((err as Error).message);
+        } finally {
+          setBusy(false);
         }
       }}
     >
@@ -304,9 +328,9 @@ function OfferForm({ variant, onCreated }: { variant: NonNullable<ReturnType<Mar
           <input className={input} value={comment} onChange={(e) => setComment(e.target.value)} maxLength={140} placeholder="e.g. Sharp corners, slightly off-center" />
         </div>
         <div className="mt-3">
-          <label className={label}>Photos (front and back, up to 3)</label>
+          <label className={label}>Photos (front and back, up to 3){uploading && " · uploading…"}</label>
           <div className="flex flex-wrap items-center gap-2">
-            {photos.map((src, i) => (
+            {photos.map(({ url: src }, i) => (
               <button key={i} type="button" onClick={() => setPhotos(photos.filter((_, j) => j !== i))} title="Remove photo" className="relative">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img src={src} alt={`Photo ${i + 1}`} className="h-24 w-[4.3rem] rounded object-cover ring-1 ring-black/10" />
@@ -323,7 +347,16 @@ function OfferForm({ variant, onCreated }: { variant: NonNullable<ReturnType<Mar
                   onChange={async (e) => {
                     const f = e.target.files?.[0];
                     e.target.value = "";
-                    if (f) setPhotos([...photos, await shrink(f)]);
+                    if (!f) return;
+                    setUploading(true);
+                    try {
+                      const data = await shrink(f);
+                      setPhotos([...photos, LIVE ? await uploadPhoto(data) : { url: data, value: data }]);
+                    } catch (err) {
+                      setError((err as Error).message);
+                    } finally {
+                      setUploading(false);
+                    }
                   }}
                 />
               </label>
@@ -332,13 +365,51 @@ function OfferForm({ variant, onCreated }: { variant: NonNullable<ReturnType<Mar
         </div>
       </div>
 
+      {photos.length > 0 && (
+        <p className="text-xs text-black/50 dark:text-white/50">
+          Photos must be of the card you&apos;re selling. By uploading them you let the site show them on this listing and on the card&apos;s catalog page.
+        </p>
+      )}
       {error && <p className="text-sm text-rose-700 dark:text-rose-400">{error}</p>}
-      <button className="rounded-md bg-blue-600 px-4 py-2 text-sm font-medium text-white hover:bg-blue-700">Put on sale</button>
+      <button disabled={busy || uploading} className="rounded-md bg-blue-600 px-4 py-2 text-sm font-medium text-white hover:bg-blue-700 disabled:opacity-50">
+        Put on sale
+      </button>
     </form>
   );
 }
 
-/** Downscale a photo to a small JPEG data URL so a few fit in browser storage. */
+async function uploadPhoto(data: string) {
+  const r = await fetch("/api/market/photos", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ data }) });
+  const body = await r.json();
+  if (!r.ok) throw new Error(body.error ?? "Upload failed");
+  return { url: body.url as string, value: body.path as string };
+}
+
+function PayoutsBanner() {
+  const { account, profile } = useMarket();
+  const params = useSearchParams();
+  const err = params.get("payouts_error");
+  if (account?.payouts === "active") return null;
+  return (
+    <div className="mb-6 rounded-lg border border-blue-300 bg-blue-50 p-4 text-sm dark:border-blue-800 dark:bg-blue-950/40">
+      <p className="font-medium">Set up payouts to start selling</p>
+      <p className="mt-1 text-black/70 dark:text-white/70">
+        Buyers pay the marketplace, and your share goes to your bank once they confirm the cards arrived. Stripe handles the
+        identity check and bank details.
+        {account?.payouts === "pending" && " Your setup isn't finished yet."}
+      </p>
+      {!profile.country && <p className="mt-2 text-rose-700 dark:text-rose-400">First pick the country you ship from on the right.</p>}
+      {err && <p className="mt-2 text-rose-700 dark:text-rose-400">{err}</p>}
+      {profile.country && (
+        <a href="/api/market/payouts/onboard" className="mt-3 inline-block rounded-md bg-blue-600 px-3 py-1.5 font-medium text-white hover:bg-blue-700">
+          {account?.payouts === "pending" ? "Continue payout setup" : "Set up payouts"}
+        </a>
+      )}
+    </div>
+  );
+}
+
+/** Downscale a photo to a small JPEG data URL (stored in the browser, or uploaded when live). */
 function shrink(file: File, max = 560): Promise<string> {
   return new Promise((resolve, reject) => {
     const img = new Image();
@@ -357,18 +428,26 @@ function shrink(file: File, max = 560): Promise<string> {
 }
 
 function ProfileForm() {
-  const { profile } = useMarket();
+  const { profile, account } = useMarket();
+  const [error, setError] = useState<string | null>(null);
+  const save = (patch: Parameters<typeof updateProfile>[0]) => updateProfile(patch).then(() => setError(null), (e: Error) => setError(e.message));
   return (
     <aside className="h-fit rounded-lg border border-black/10 p-4 text-sm dark:border-white/15">
       <h2 className="mb-3 font-semibold">Your seller profile</h2>
       <div className="space-y-2.5">
         <div>
           <label className={label}>Display name</label>
-          <input className={input} value={profile.name} onChange={(e) => updateProfile({ name: e.target.value })} />
+          <input className={input} defaultValue={profile.name} key={`n-${profile.name}`} onBlur={(e) => e.target.value !== profile.name && save({ name: e.target.value })} />
         </div>
         <div>
           <label className={label}>Ships from</label>
-          <select className={input} value={profile.country} onChange={(e) => updateProfile({ country: e.target.value })}>
+          <select
+            className={input}
+            value={profile.country}
+            disabled={LIVE && account?.payouts !== "none"}
+            onChange={(e) => save({ country: e.target.value })}
+          >
+            {!profile.country && <option value="">Pick a country</option>}
             {COUNTRIES.map(([code, name]) => (
               <option key={code} value={code}>
                 {name}
@@ -378,8 +457,9 @@ function ProfileForm() {
         </div>
         <div>
           <label className={label}>About</label>
-          <textarea className={input} rows={3} value={profile.bio} onChange={(e) => updateProfile({ bio: e.target.value })} />
+          <textarea className={input} rows={3} defaultValue={profile.bio} key={`b-${profile.bio}`} onBlur={(e) => e.target.value !== profile.bio && save({ bio: e.target.value })} />
         </div>
+        {error && <p className="text-xs text-rose-700 dark:text-rose-400">{error}</p>}
         <Link href={`/market/seller?u=${profile.handle}`} className="link text-xs">
           View your public profile
         </Link>

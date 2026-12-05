@@ -5,7 +5,7 @@ import { formatPrice } from "@/lib/market/config";
 import type { PricePoint } from "@/lib/market/types";
 
 /** Average sale price over time, one line, with a crosshair tooltip. */
-export function PriceChart({ points, today, label }: { points: PricePoint[]; today: Date; label: string }) {
+export function PriceChart({ points, today, label, demo = false }: { points: PricePoint[]; today: Date; label: string; demo?: boolean }) {
   const [hover, setHover] = useState<number | null>(null);
   const W = 560;
   const H = 180;
@@ -28,7 +28,7 @@ export function PriceChart({ points, today, label }: { points: PricePoint[]; tod
     <figure>
       <figcaption className="mb-1 flex items-baseline justify-between text-sm">
         <span className="font-medium">{label}</span>
-        <span className="text-xs text-black/50 dark:text-white/50">Last {points.length - 1} days · demo data</span>
+        <span className="text-xs text-black/50 dark:text-white/50">Last {points[0].daysAgo} days{demo && " · demo data"}</span>
       </figcaption>
       <div className="relative">
         <svg

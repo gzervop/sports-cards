@@ -5,7 +5,8 @@ import { formatPrice } from "@/lib/market/config";
 import { conditionInfo } from "@/lib/market/conditions";
 import { countryName, flag } from "@/lib/market/countries";
 import { demoSeller } from "@/lib/market/demo";
-import { useMarket, type MarketState } from "@/lib/market/store";
+import { LIVE } from "@/lib/market/mode";
+import { requestSeller, useMarket, type MarketState } from "@/lib/market/store";
 import type { Offer, Seller } from "@/lib/market/types";
 
 export function ConditionBadge({ offer }: { offer: Pick<Offer, "condition" | "grader" | "grade"> }) {
@@ -28,6 +29,7 @@ export function resolveSeller(handle: string, state: MarketState): Seller | null
   const { profile, orders } = state;
   if (handle === profile.handle) {
     const rated = orders.filter((o) => o.seller === handle && o.rating);
+    if (LIVE && state.sellers?.[handle]) return { ...state.sellers[handle], name: profile.name || handle, country: profile.country, bio: profile.bio };
     return {
       handle,
       name: profile.name || handle,
@@ -41,6 +43,11 @@ export function resolveSeller(handle: string, state: MarketState): Seller | null
       bio: profile.bio,
       demo: false,
     };
+  }
+  if (LIVE) {
+    const known = state.sellers?.[handle];
+    if (!known) requestSeller(handle);
+    return known ?? null;
   }
   return demoSeller(handle) ?? null;
 }

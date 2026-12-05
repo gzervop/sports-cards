@@ -3,10 +3,9 @@
 import { useMemo, useState } from "react";
 import { CONDITIONS, GRADER_CODES, conditionRank } from "@/lib/market/conditions";
 import { countryName } from "@/lib/market/countries";
-import { demoSeller } from "@/lib/market/demo";
 import { addToCart, useMarket } from "@/lib/market/store";
 import type { Offer } from "@/lib/market/types";
-import { ConditionBadge, Price, SellerTag } from "./bits";
+import { ConditionBadge, Price, resolveSeller, SellerTag } from "./bits";
 
 type Props = {
   offers: Offer[];
@@ -19,7 +18,8 @@ type Props = {
 
 /** Offer list for one variant: filters on top, cheapest first, add to cart per row. */
 export function OffersTable({ offers, printRun, title, href }: Props) {
-  const { profile, cart } = useMarket();
+  const market = useMarket();
+  const { profile, cart } = market;
   const [kind, setKind] = useState<"all" | "raw" | "graded">("all");
   const [minCond, setMinCond] = useState("PO");
   const [grader, setGrader] = useState("");
@@ -28,8 +28,8 @@ export function OffersTable({ offers, printRun, title, href }: Props) {
   const [photo, setPhoto] = useState<string | null>(null);
 
   const countries = useMemo(
-    () => [...new Set(offers.map((o) => (o.seller === profile.handle ? profile.country : demoSeller(o.seller)?.country)).filter(Boolean))].sort() as string[],
-    [offers, profile],
+    () => [...new Set(offers.map((o) => resolveSeller(o.seller, market)?.country).filter(Boolean))].sort() as string[],
+    [offers, market],
   );
 
   const rows = useMemo(() => {
@@ -38,15 +38,16 @@ export function OffersTable({ offers, printRun, title, href }: Props) {
       if (kind === "graded" && !o.grader) return false;
       if (o.condition && conditionRank(o.condition) > conditionRank(minCond)) return false;
       if (grader && o.grader !== grader) return false;
-      const c = o.seller === profile.handle ? profile.country : demoSeller(o.seller)?.country;
+      const c = resolveSeller(o.seller, market)?.country;
       if (country && c !== country) return false;
       return true;
     });
-    if (sort === "rating") out.sort((a, b) => (demoSeller(b.seller)?.rating ?? 0) - (demoSeller(a.seller)?.rating ?? 0) || a.price - b.price);
+    const rating = (h: string) => resolveSeller(h, market)?.rating ?? 0;
+    if (sort === "rating") out.sort((a, b) => rating(b.seller) - rating(a.seller) || a.price - b.price);
     else if (sort === "newest") out.sort((a, b) => b.listedAt.localeCompare(a.listedAt));
     else out.sort((a, b) => a.price - b.price);
     return out;
-  }, [offers, kind, minCond, grader, country, sort, profile]);
+  }, [offers, kind, minCond, grader, country, sort, market]);
 
   const select = "rounded-md border border-black/15 bg-transparent px-2 py-1 text-sm dark:border-white/20 dark:bg-neutral-900";
 

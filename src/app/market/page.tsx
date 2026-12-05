@@ -1,33 +1,19 @@
 import Link from "next/link";
 import { ConditionBadge, DemoNote, Price, SellerTag } from "@/components/market/bits";
 import { marketScan, type OfferRow } from "@/lib/market-highlights";
+import { LiveHome } from "@/components/market/live-home";
 import { DEMO_SELLERS } from "@/lib/market/demo";
+import { LIVE } from "@/lib/market/mode";
 
 export const metadata = { title: "Marketplace" };
 
 export default async function MarketHome() {
+  if (LIVE) return <LiveMarketHome />;
   const scan = await marketScan();
   const topSellers = [...DEMO_SELLERS].sort((a, b) => b.sales - a.sales).slice(0, 6);
   return (
     <>
-      <section className="mb-8 rounded-2xl bg-gradient-to-br from-blue-700 to-indigo-800 px-6 py-8 text-white">
-        <h1 className="text-3xl font-semibold tracking-tight">Marketplace</h1>
-        <p className="mt-2 max-w-2xl text-white/85">
-          Buy and sell exact cards, down to the parallel and serial number. Compare offers from many sellers, check the price
-          trend, and pay once for a cart that ships from each seller separately.
-        </p>
-        <div className="mt-5 flex flex-wrap gap-3 text-sm font-medium">
-          <Link href="/market/sell" className="rounded-md bg-white px-4 py-2 text-blue-800 hover:bg-white/90">
-            Sell a card
-          </Link>
-          <Link href="/" className="rounded-md border border-white/50 px-4 py-2 hover:bg-white/10">
-            Browse sets
-          </Link>
-          <Link href="/market/orders" className="rounded-md border border-white/50 px-4 py-2 hover:bg-white/10">
-            Your orders
-          </Link>
-        </div>
-      </section>
+      <Hero />
       <DemoNote className="mb-8" />
 
       <div className="grid gap-10 lg:grid-cols-2">
@@ -107,5 +93,37 @@ function OfferList({ title, note, rows }: { title: string; note: string; rows: O
         ))}
       </ul>
     </section>
+  );
+}
+
+function Hero() {
+  return (
+    <section className="mb-8 rounded-2xl bg-gradient-to-br from-blue-700 to-indigo-800 px-6 py-8 text-white">
+        <h1 className="text-3xl font-semibold tracking-tight">Marketplace</h1>
+        <p className="mt-2 max-w-2xl text-white/85">
+          Buy and sell exact cards, down to the parallel and serial number. Compare offers from many sellers, check the price
+          trend, and pay once for a cart that ships from each seller separately.
+        </p>
+        <div className="mt-5 flex flex-wrap gap-3 text-sm font-medium">
+          <Link href="/market/sell" className="rounded-md bg-white px-4 py-2 text-blue-800 hover:bg-white/90">
+            Sell a card
+          </Link>
+          <Link href="/" className="rounded-md border border-white/50 px-4 py-2 hover:bg-white/10">
+            Browse sets
+          </Link>
+          <Link href="/market/orders" className="rounded-md border border-white/50 px-4 py-2 hover:bg-white/10">
+            Your orders
+          </Link>
+        </div>
+      </section>
+  );
+}
+
+function LiveMarketHome() {
+  return (
+    <>
+      <Hero />
+      <LiveHome />
+    </>
   );
 }

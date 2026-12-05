@@ -7,6 +7,7 @@ import { cardHref } from "@/lib/env";
 import { imageSrc } from "@/lib/images";
 import { formatPrice } from "@/lib/market/config";
 import { demoOffers } from "@/lib/market/demo";
+import { LIVE } from "@/lib/market/mode";
 import type { Variant } from "@/lib/market/types";
 import { allSubsetParams, getSubset, printRunLabel, SUBSET_TYPE_LABELS } from "@/lib/catalog";
 
@@ -40,6 +41,7 @@ export default async function SubsetPage({ params }: PageProps<"/sets/[set]/[sub
       card: { id: c.id, n: c.cardNumber, p: c.playerLabel, t: c.teamLabel, rc: c.rookie, s: sub.id },
       parallel: null,
     };
+    if (LIVE) return null;
     const offers = demoOffers(v);
     return offers.length ? { n: offers.length, from: Math.min(...offers.map((o) => o.price)) } : null;
   };
@@ -126,7 +128,7 @@ function MarketCell({ href, offer }: { href: string; offer: { n: number; from: n
           <span className="font-medium tabular-nums">{formatPrice(offer.from)}</span>
         </>
       ) : (
-        <span className="text-black/40 dark:text-white/40">no offers</span>
+        <span className="text-black/40 dark:text-white/40">{LIVE ? "offers" : "no offers"}</span>
       )}
     </Link>
   );
