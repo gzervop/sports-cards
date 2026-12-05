@@ -17,6 +17,7 @@ export const metadata: Metadata = {
 /** Main navigation. */
 const NAV = [
   { href: "/", label: "Marketplace" },
+  { href: "/market/browse", label: "Browse" },
   { href: "/sets", label: "Sets" },
   { href: "/rarities", label: "Rarity guide" },
   { href: "/market/sell", label: "Sell" },
@@ -39,6 +40,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
               ))}
             </nav>
             <SearchBox />
+            <Link href="/market/wants" className="rounded-md px-2 py-1 text-sm hover:bg-black/5 dark:hover:bg-white/10">
+              Wants
+            </Link>
             <Link href="/market/orders" className="rounded-md px-2 py-1 text-sm hover:bg-black/5 dark:hover:bg-white/10">
               Orders
             </Link>

@@ -29,7 +29,7 @@ export async function ensureVariant(cardId: number, parallelId: number | null) {
 }
 
 /** Base select for offers with their card, set and seller. */
-function offerQuery() {
+export function offerQuery() {
   return db
     .select({
       id: s.listings.id,
@@ -91,7 +91,7 @@ export function toRow(r: Raw): LiveOfferRow {
 }
 
 /** Offers buyers can see: active, in stock, seller can be paid and isn't away. */
-const visible = and(eq(s.listings.status, "active"), gt(s.listings.quantity, 0), eq(s.users.payoutsEnabled, true), eq(s.users.onVacation, false));
+export const visible = and(eq(s.listings.status, "active"), gt(s.listings.quantity, 0), eq(s.users.payoutsEnabled, true), eq(s.users.onVacation, false));
 
 export async function offersForVariant(cardId: number, parallelId: number | null) {
   const rows = await offerQuery()

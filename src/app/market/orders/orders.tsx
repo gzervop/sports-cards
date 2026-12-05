@@ -6,6 +6,7 @@ import { useEffect, useState } from "react";
 import { ConditionBadge, Price, SellerTag } from "@/components/market/bits";
 import { Loading } from "@/components/ui";
 import { countryName } from "@/lib/market/countries";
+import { autoReleaseDate } from "@/lib/market/config";
 import { LIVE } from "@/lib/market/mode";
 import { cancelOrder, confirmDelivery, rateOrder, refreshOrders, shipOrder, useHydrated, useMarket, type Order } from "@/lib/market/store";
 
@@ -148,6 +149,11 @@ function OrderCard({ order: o, role }: { order: Order; role: "buyer" | "seller" 
       </div>
 
       {role === "seller" && o.status === "paid" && <ShipForm orderId={o.id} tracked={o.shipping.tracked} />}
+      {role === "seller" && o.status === "shipped" && o.shippedAt && (
+        <footer className="border-t border-black/10 px-4 py-2.5 text-xs text-black/55 dark:border-white/15 dark:text-white/55">
+          You&apos;re paid when the buyer confirms it arrived, or automatically on {autoReleaseDate(o.shippedAt).toLocaleDateString()}.
+        </footer>
+      )}
       {role === "buyer" && (
         <footer className="flex flex-wrap items-center gap-3 border-t border-black/10 px-4 py-2.5 text-sm dark:border-white/15">
           {o.status === "paid" && (
@@ -159,6 +165,11 @@ function OrderCard({ order: o, role }: { order: Order; role: "buyer" | "seller" 
             <button type="button" className="rounded-md bg-blue-600 px-3 py-1 font-medium text-white hover:bg-blue-700" onClick={() => confirmDelivery(o.id)}>
               Confirm it arrived
             </button>
+          )}
+          {o.status === "shipped" && o.shippedAt && (
+            <span className="text-xs text-black/55 dark:text-white/55">
+              If you don&apos;t confirm, the seller is paid automatically on {autoReleaseDate(o.shippedAt).toLocaleDateString()}.
+            </span>
           )}
           {o.status === "delivered" && (o.rating ? <RatingSummary order={o} /> : <RateForm orderId={o.id} />)}
         </footer>

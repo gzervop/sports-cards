@@ -4,6 +4,7 @@ import { myListings } from "@/lib/market/server/listings";
 import { listOrders } from "@/lib/market/server/orders";
 import { refreshPayoutStatus } from "@/lib/market/server/payouts";
 import { updateProfile } from "@/lib/market/server/profile";
+import { listWants } from "@/lib/market/server/wants";
 
 export const dynamic = "force-dynamic";
 
@@ -15,7 +16,7 @@ export const GET = handler(async (req: Request) => {
     await refreshPayoutStatus(user).catch((e) => console.error("payout status", e));
     user = (await currentUser())!;
   }
-  const [listings, cart, orders] = await Promise.all([myListings(user), cartLines(user), listOrders(user)]);
+  const [listings, cart, orders, wants] = await Promise.all([myListings(user), cartLines(user), listOrders(user), listWants(user)]);
   return Response.json({
     signedIn: true,
     payouts: user.payoutsEnabled ? "active" : user.payoutAccountId ? "pending" : "none",
@@ -30,6 +31,7 @@ export const GET = handler(async (req: Request) => {
     listingTitles: Object.fromEntries(listings.map((l) => [l.offer.id, { title: l.title, setName: l.setName }])),
     cart,
     orders,
+    wants,
   });
 });
 
