@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { CardImage } from "@/components/card-image";
 import { ParallelsTable } from "@/components/parallels-table";
 import { Badge, Breadcrumbs } from "@/components/ui";
 import { IS_STATIC_EXPORT } from "@/lib/env";
@@ -23,6 +24,12 @@ export default async function CardPage({ params }: PageProps<"/cards/[id]">) {
   if (!Number.isInteger(cardId) || cardId <= 0) notFound();
   const card = await getCard(cardId);
   if (!card) notFound();
+  const alt = `${card.playerLabel}${card.cardNumber ? ` #${card.cardNumber}` : ""}, ${card.setName}`;
+  const base = (side: string) => card.images.find((i) => i.parallelId == null && i.side === side);
+  const front = base("front");
+  const back = base("back");
+  const parallelName = new Map(card.parallels.map((p) => [p.id, p.name]));
+  const parallelImages = card.images.filter((i) => i.parallelId != null && i.side === "front");
 
   return (
     <>
@@ -34,23 +41,56 @@ export default async function CardPage({ params }: PageProps<"/cards/[id]">) {
           { label: card.cardNumber ? `#${card.cardNumber}` : card.playerLabel },
         ]}
       />
-      <h1 className="text-2xl font-semibold tracking-tight">
-        {card.cardNumber && <span className="font-mono">#{card.cardNumber} </span>}
-        {card.players.map((p, i) => (
-          <span key={p.slug}>
-            {i > 0 && " / "}
-            <Link href={`/players/${p.slug}`} className="link">
-              {p.name}
-            </Link>
-          </span>
-        ))}{" "}
-        {card.rookie && <Badge tone="green">RC</Badge>}
-      </h1>
-      <p className="mt-1 text-sm text-black/60 dark:text-white/60">
-        {card.setName} · {card.subsetName} ({SUBSET_TYPE_LABELS[card.subsetType]})
-        {card.teamLabel && ` · ${card.teamLabel}`}
-      </p>
-      {card.notes && <p className="mt-1 text-sm">{card.notes}</p>}
+      <div className="flex flex-col gap-6 sm:flex-row">
+        <div className="flex shrink-0 gap-3 sm:w-72">
+          <CardImage
+            size="large"
+            src={front?.url}
+            alt={`${alt}, front`}
+            label={card.cardNumber && `#${card.cardNumber}`}
+            credit={front?.credit}
+          />
+          {back && <CardImage size="large" src={back.url} alt={`${alt}, back`} credit={back.credit} />}
+        </div>
+        <div className="min-w-0">
+          <h1 className="text-2xl font-semibold tracking-tight">
+            {card.cardNumber && <span className="font-mono">#{card.cardNumber} </span>}
+            {card.players.map((p, i) => (
+              <span key={p.slug}>
+                {i > 0 && " / "}
+                <Link href={`/players/${p.slug}`} className="link">
+                  {p.name}
+                </Link>
+              </span>
+            ))}{" "}
+            {card.rookie && <Badge tone="green">RC</Badge>}
+          </h1>
+          <p className="mt-1 text-sm text-black/60 dark:text-white/60">
+            {card.setName} · {card.subsetName} ({SUBSET_TYPE_LABELS[card.subsetType]})
+            {card.teamLabel && ` · ${card.teamLabel}`}
+          </p>
+          {card.notes && <p className="mt-1 text-sm">{card.notes}</p>}
+        </div>
+      </div>
+
+      {parallelImages.length > 0 && (
+        <section className="mt-8">
+          <h2 className="mb-2 text-lg font-semibold">Parallel images</h2>
+          <div className="grid grid-cols-3 gap-4 sm:grid-cols-5 lg:grid-cols-6">
+            {parallelImages.map((i) => (
+              <div key={i.parallelId} className="text-xs">
+                <CardImage
+                  size="large"
+                  src={i.url}
+                  alt={`${alt}, ${parallelName.get(i.parallelId!)}`}
+                  credit={i.credit}
+                />
+                <p className="mt-1 font-medium">{parallelName.get(i.parallelId!)}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
 
       <section className="mt-8">
         <h2 className="mb-2 text-lg font-semibold">Variants ({card.parallels.length + 1})</h2>

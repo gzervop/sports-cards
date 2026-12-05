@@ -46,6 +46,8 @@ jobs:
       - run: npm run build:static
         env:
           NEXT_PUBLIC_BASE_PATH: ${{ steps.pages.outputs.base_path }}
+          # Card image host (Settings > Secrets and variables > Actions > Variables). Optional.
+          NEXT_PUBLIC_IMAGE_BASE_URL: ${{ vars.IMAGE_BASE_URL }}
       - run: touch out/.nojekyll
       - uses: actions/upload-pages-artifact@v4
         with:

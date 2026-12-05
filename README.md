@@ -84,8 +84,33 @@ Basketball.
 2. Run the importer (see `tools/importer/README.md`), writing to `data/sets/`.
 3. `npm run db:seed -- data/sets/<new-set>.json`
 
-Don't scrape checklist sites (Beckett, TCDB, etc.); their terms forbid it. Card images are
-copyrighted, so the catalog shows none for now.
+Don't scrape checklist sites (Beckett, TCDB, etc.); their terms forbid it.
+
+### Card images
+
+Card pictures are copyrighted (Topps/Fanatics), so only add images you have permission to show:
+licensed feeds, official press assets, or photos people upload of their own cards. Never copy them
+from checklist or price-guide sites.
+
+- `card_images` holds one row per card × parallel (null = base) × side (`front`/`back`), with
+  `source` (`official` / `licensed` / `seller` / `user`), `credit` and `license`.
+- The files themselves are **not** in this repo or the Pages build. Host them on object storage /
+  a CDN (e.g. Cloudflare R2 or S3 + CloudFront) and store the URL. Relative URLs are resolved
+  against `NEXT_PUBLIC_IMAGE_BASE_URL`, so the bucket can move without rewriting data.
+- `data/images/<set id>.json` lists the images for a set; `npm run db:seed` loads it after the set
+  (see `ImageFile` in `scripts/seed.ts`). Rows are matched by subset name + card number (+ parallel
+  name), and unmatched rows are reported.
+- Cards without an image show a card-shaped placeholder, on subset, player and card pages.
+
+```json
+{
+  "set": "2026-topps-chrome-football",
+  "images": [
+    { "subset": "Base Cards", "card_number": "1", "url": "2026-tcf/base/1-front.webp",
+      "thumb_url": "2026-tcf/base/1-thumb.webp", "source": "licensed", "credit": "© Topps" }
+  ]
+}
+```
 
 ## Scripts
 

@@ -6,11 +6,14 @@
  *
  * Each set is replaced as a whole inside one transaction (delete by slug, then insert), so
  * re-running is safe. Players and teams are shared across sets and upserted by slug.
+ *
+ * Card images come from data/images/<set id>.json when it exists (see ImageFile below). They are
+ * kept apart from the set file so re-running the importer never drops them.
  */
+import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { config } from "dotenv";
 config({ path: [".env.local", ".env"] });
 
-import { readFileSync, readdirSync } from "node:fs";
 import path from "node:path";
 import { eq, inArray } from "drizzle-orm";
 import { drizzle } from "drizzle-orm/postgres-js";
@@ -71,7 +74,27 @@ interface SetFile {
   import_warnings?: string[];
 }
 
+/** data/images/<set id>.json: pictures for cards of one set, matched by subset name + card number. */
+interface ImageFile {
+  set: string;
+  images: {
+    subset: string;
+    card_number: string;
+    /** Parallel name as in the set file; omit for the base card. */
+    parallel?: string | null;
+    side?: "front" | "back";
+    url: string;
+    thumb_url?: string | null;
+    width?: number | null;
+    height?: number | null;
+    source: "official" | "licensed" | "seller" | "user";
+    credit?: string | null;
+    license?: string | null;
+  }[];
+}
+
 const DATA_DIR = path.join(process.cwd(), "data", "sets");
+const IMAGE_DIR = path.join(process.cwd(), "data", "images");
 const CHUNK = 1000;
 
 function chunks<T>(rows: T[], size = CHUNK): T[][] {
@@ -102,6 +125,8 @@ async function main() {
     const started = Date.now();
     let cardTotal = 0;
     let parallelTotal = 0;
+    let imageTotal = 0;
+    const imageWarnings: string[] = [];
 
     await db.transaction(async (tx) => {
       // Manufacturer + brand
@@ -195,6 +220,10 @@ async function main() {
         rows.forEach((r) => playerIds.set(r.slug, r.id));
       }
 
+      // Ids by subset slug, for matching images afterwards
+      const cardIds = new Map<string, number>(); // "<subset slug>|<card number>" -> card id
+      const parallelIds = new Map<string, number>(); // "<subset slug>|<parallel name>" -> parallel id
+
       // Subsets, parallels, cards
       for (const [i, sub] of data.subsets.entries()) {
         const [subset] = await tx
@@ -237,6 +266,7 @@ async function main() {
             (p.exclusive_to_formats ?? []).map((code) => ({ parallelId: pRows[j].id, boxFormatId: fmt(code) })),
           );
           if (links.length) await tx.insert(s.parallelFormats).values(links);
+          sub.parallels.forEach((p, j) => parallelIds.set(`${subset.slug}|${p.name}`, pRows[j].id));
           parallelTotal += pRows.length;
         }
 
@@ -270,14 +300,55 @@ async function main() {
             });
           });
           if (cp.length) await tx.insert(s.cardPlayers).values(cp);
+          part.forEach((c, j) => {
+            const key = `${subset.slug}|${c.card_number ?? ""}`;
+            if (!cardIds.has(key)) cardIds.set(key, cRows[j].id);
+          });
           cardTotal += cRows.length;
         }
+      }
+
+      // Images
+      const imageFile = path.join(IMAGE_DIR, `${data.id}.json`);
+      if (existsSync(imageFile)) {
+        const imgs: ImageFile = JSON.parse(readFileSync(imageFile, "utf8"));
+        const rows = imgs.images.flatMap((img) => {
+          const subsetSlug = slugify(img.subset);
+          const cardId = cardIds.get(`${subsetSlug}|${img.card_number}`);
+          const parallelId = img.parallel ? parallelIds.get(`${subsetSlug}|${img.parallel}`) : null;
+          if (cardId == null || parallelId === undefined) {
+            imageWarnings.push(`no match for ${img.subset} #${img.card_number}${img.parallel ? ` (${img.parallel})` : ""}`);
+            return [];
+          }
+          return [
+            {
+              cardId,
+              parallelId,
+              side: img.side ?? "front",
+              url: img.url,
+              thumbUrl: img.thumb_url ?? null,
+              width: img.width ?? null,
+              height: img.height ?? null,
+              source: img.source,
+              credit: img.credit ?? null,
+              license: img.license ?? null,
+            },
+          ];
+        });
+        for (const part of chunks(rows))
+          await tx
+            .insert(s.cardImages)
+            .values(part)
+            .onConflictDoNothing({ target: [s.cardImages.cardId, s.cardImages.parallelId, s.cardImages.side] });
+        imageTotal = rows.length;
       }
     });
 
     console.log(
-      `${data.id}: ${data.subsets.length} subsets, ${cardTotal} cards, ${parallelTotal} parallels (${Date.now() - started} ms)`,
+      `${data.id}: ${data.subsets.length} subsets, ${cardTotal} cards, ${parallelTotal} parallels, ${imageTotal} images (${Date.now() - started} ms)`,
     );
+    imageWarnings.slice(0, 10).forEach((w) => console.warn(`  image skipped: ${w}`));
+    if (imageWarnings.length > 10) console.warn(`  ...and ${imageWarnings.length - 10} more`);
   }
   await client.end();
 }

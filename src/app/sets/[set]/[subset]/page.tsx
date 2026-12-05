@@ -1,8 +1,10 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { CardImage } from "@/components/card-image";
 import { ParallelsTable } from "@/components/parallels-table";
 import { Badge, Breadcrumbs, Table, Td } from "@/components/ui";
 import { cardHref } from "@/lib/env";
+import { imageSrc } from "@/lib/images";
 import { allSubsetParams, getSubset, printRunLabel, SUBSET_TYPE_LABELS } from "@/lib/catalog";
 
 export async function generateStaticParams() {
@@ -50,9 +52,18 @@ export default async function SubsetPage({ params }: PageProps<"/sets/[set]/[sub
 
       <section className="mt-8">
         <h2 className="mb-2 text-lg font-semibold">Checklist</h2>
-        <Table head={["#", "Player", "Team", ""]}>
+        <Table head={["", "#", "Player", "Team", ""]}>
           {sub.cards.map((c) => (
             <tr key={c.id} id={`card-${c.id}`} className="target:bg-amber-100 dark:target:bg-amber-900/40">
+              <Td className="w-12">
+                {c.image ? (
+                  <a href={imageSrc(c.image.url)} target="_blank" rel="noopener" title="Open full image">
+                    <CardImage src={c.image.thumbUrl ?? c.image.url} alt={`${c.playerLabel} #${c.cardNumber}`} />
+                  </a>
+                ) : (
+                  <CardImage alt="" />
+                )}
+              </Td>
               <Td className="font-mono text-xs whitespace-nowrap">
                 <Link href={cardHref({ id: c.id, setSlug: sub.setSlug, subsetSlug: sub.slug })} className="link">
                   {c.cardNumber || "—"}

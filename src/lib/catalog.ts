@@ -18,6 +18,13 @@ export const SUBSET_TYPE_LABELS: Record<string, string> = {
 };
 export const SUBSET_TYPE_ORDER = Object.keys(SUBSET_TYPE_LABELS);
 
+export type CardThumb = { url: string; thumbUrl: string | null; credit: string | null } | null;
+
+/** Base front image of `cards.id`, as JSON, for list rows. */
+const baseThumb = sql<CardThumb>`(
+  select json_build_object('url', i.url, 'thumbUrl', i.thumb_url, 'credit', i.credit)
+  from card_images i where i.card_id = cards.id and i.parallel_id is null and i.side = 'front')`;
+
 export async function listSets() {
   return db
     .select({
@@ -132,6 +139,7 @@ export const getSubset = cache(async (setSlug: string, subsetSlug: string) => {
         teamLabel: s.cards.teamLabel,
         rookie: s.cards.rookie,
         notes: s.cards.notes,
+        image: baseThumb,
         players: sql<{ name: string; slug: string }[]>`coalesce((
           select json_agg(json_build_object('name', p.name, 'slug', p.slug) order by cp.position)
           from card_players cp join players p on p.id = cp.player_id
@@ -171,7 +179,7 @@ export const getCard = cache(async (id: number) => {
     .innerJoin(s.sets, eq(s.sets.id, s.subsets.setId))
     .where(eq(s.cards.id, id));
   if (!card) return null;
-  const [players, parallels] = await Promise.all([
+  const [players, parallels, images] = await Promise.all([
     db
       .select({ name: s.players.name, slug: s.players.slug, team: s.teams.name })
       .from(s.cardPlayers)
@@ -180,8 +188,21 @@ export const getCard = cache(async (id: number) => {
       .where(eq(s.cardPlayers.cardId, id))
       .orderBy(asc(s.cardPlayers.position)),
     parallelsFor(card.subsetId),
+    db
+      .select({
+        parallelId: s.cardImages.parallelId,
+        side: s.cardImages.side,
+        url: s.cardImages.url,
+        width: s.cardImages.width,
+        height: s.cardImages.height,
+        source: s.cardImages.source,
+        credit: s.cardImages.credit,
+      })
+      .from(s.cardImages)
+      .where(eq(s.cardImages.cardId, id))
+      .orderBy(asc(s.cardImages.side)),
   ]);
-  return { ...card, players, parallels };
+  return { ...card, players, parallels, images };
 });
 
 export const getPlayer = cache(async (slug: string) => {
@@ -194,6 +215,7 @@ export const getPlayer = cache(async (slug: string) => {
       playerLabel: s.cards.playerLabel,
       teamLabel: s.cards.teamLabel,
       rookie: s.cards.rookie,
+      image: baseThumb,
       subsetSlug: s.subsets.slug,
       subsetName: s.subsets.name,
       subsetType: s.subsets.type,
