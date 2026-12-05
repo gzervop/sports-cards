@@ -21,7 +21,7 @@ export default async function SetPage({ params }: PageProps<"/sets/[set]">) {
 
   return (
     <>
-      <Breadcrumbs items={[{ href: "/", label: "Sets" }, { label: set.name }]} />
+      <Breadcrumbs items={[{ href: "/sets", label: "Sets" }, { label: set.name }]} />
       <h1 className="text-2xl font-semibold tracking-tight">{set.name}</h1>
       <p className="mt-1 text-sm text-black/60 dark:text-white/60">
         {set.manufacturer} · {set.brand} · {set.league} {set.season}
