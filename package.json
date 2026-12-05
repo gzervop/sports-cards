@@ -15,12 +15,15 @@
     "build:static": "STATIC_EXPORT=1 next build"
   },
   "dependencies": {
+    "@supabase/ssr": "^0.12.7",
+    "@supabase/supabase-js": "^2.120.0",
     "drizzle-orm": "^0.45.4",
     "next": "16.5.0",
     "postgres": "^4.2.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "server-only": "^0.0.1"
+    "server-only": "^0.0.1",
+    "stripe": "^23.2.0"
   },
   "devDependencies": {
     "@tailwindcss/turbopack": "4.3.3",

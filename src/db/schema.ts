@@ -279,11 +279,24 @@ export const variants = pgTable(
 
 // --- Users & collections (Phase 1, auth provider TBD) ---------------------------------
 
+export const accountType = pgEnum("account_type", ["private", "professional"]);
+
 export const users = pgTable("users", {
   id: serial("id").primaryKey(),
   /** Id from the auth provider (Clerk / Auth0 / Supabase Auth). */
   authId: text("auth_id").notNull().unique(),
   handle: text("handle").notNull().unique(),
+  displayName: text("display_name"),
+  /** ISO 3166-1 alpha-2. Drives shipping costs and the flag next to offers. */
+  country: text("country"),
+  accountType: accountType("account_type").notNull().default("private"),
+  bio: text("bio"),
+  /** Seller is away: their listings stay but are hidden from offer lists. */
+  onVacation: boolean("on_vacation").notNull().default(false),
+  /** Payment provider account (e.g. Stripe Connect acct_...) once the seller is onboarded. */
+  payoutAccountId: text("payout_account_id"),
+  /** True once the payout account can receive transfers. Only then are the seller's offers shown. */
+  payoutsEnabled: boolean("payouts_enabled").notNull().default(false),
   createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
 });
 
@@ -320,4 +333,171 @@ export const wantListItems = pgTable(
     createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
   },
   (t) => [primaryKey({ columns: [t.userId, t.variantId] })],
+);
+
+// --- Marketplace (Phase 2) --------------------------------------------------------------
+
+/** Raw card condition, best to worst. Graded cards use grader + grade instead. */
+export const cardCondition = pgEnum("card_condition", ["MT", "NM", "EX", "VG", "GD", "PL", "PO"]);
+export const listingStatus = pgEnum("listing_status", ["active", "sold_out", "removed"]);
+export const orderStatus = pgEnum("order_status", [
+  "pending_payment",
+  "paid",
+  "shipped",
+  "delivered",
+  "cancelled",
+  "disputed",
+]);
+
+/**
+ * One offer: a seller's copies of one exact variant in one condition/grade at one price.
+ * Like collection items, a listing points at a variant (card x parallel), so offer lists, price
+ * guides and want lists all line up on the same key.
+ */
+export const listings = pgTable(
+  "listings",
+  {
+    id: serial("id").primaryKey(),
+    sellerId: integer("seller_id")
+      .notNull()
+      .references(() => users.id, { onDelete: "cascade" }),
+    variantId: integer("variant_id")
+      .notNull()
+      .references(() => variants.id),
+    /** Raw condition. Null when graded. */
+    condition: cardCondition("condition"),
+    /** Grading company code ("PSA", "BGS", "SGC", "CGC"). Null = raw. */
+    grader: text("grader"),
+    grade: text("grade"),
+    certNumber: text("cert_number"),
+    /** Serial number for numbered parallels, e.g. 17 for 17/50. */
+    serialNumber: integer("serial_number"),
+    price: numeric("price", { precision: 10, scale: 2 }).notNull(),
+    currency: text("currency").notNull().default("EUR"),
+    quantity: integer("quantity").notNull().default(1),
+    comment: text("comment"),
+    /** Photo URLs in object storage, front first. */
+    photos: jsonb("photos").$type<string[]>().notNull().default([]),
+    status: listingStatus("status").notNull().default("active"),
+    createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
+    updatedAt: timestamp("updated_at", { withTimezone: true }).notNull().defaultNow(),
+  },
+  (t) => [
+    index("listings_variant_price").on(t.variantId, t.status, t.price),
+    index("listings_seller").on(t.sellerId, t.status),
+  ],
+);
+
+/** Server-side cart, so it follows the user across devices. One row per listing. */
+export const cartItems = pgTable(
+  "cart_items",
+  {
+    userId: integer("user_id")
+      .notNull()
+      .references(() => users.id, { onDelete: "cascade" }),
+    listingId: integer("listing_id")
+      .notNull()
+      .references(() => listings.id, { onDelete: "cascade" }),
+    quantity: integer("quantity").notNull().default(1),
+    addedAt: timestamp("added_at", { withTimezone: true }).notNull().defaultNow(),
+  },
+  (t) => [primaryKey({ columns: [t.userId, t.listingId] })],
+);
+
+/** One shipment: a checkout creates one order per seller in the cart. */
+export const orders = pgTable(
+  "orders",
+  {
+    id: serial("id").primaryKey(),
+    buyerId: integer("buyer_id")
+      .notNull()
+      .references(() => users.id),
+    sellerId: integer("seller_id")
+      .notNull()
+      .references(() => users.id),
+    status: orderStatus("status").notNull().default("pending_payment"),
+    currency: text("currency").notNull().default("EUR"),
+    itemsTotal: numeric("items_total", { precision: 10, scale: 2 }).notNull(),
+    shippingMethod: text("shipping_method").notNull(),
+    shippingCost: numeric("shipping_cost", { precision: 10, scale: 2 }).notNull(),
+    /** Marketplace commission charged to the seller. */
+    sellerFee: numeric("seller_fee", { precision: 10, scale: 2 }).notNull().default("0"),
+    /** Snapshot of the address at checkout: name, line1, line2, city, postcode, country. */
+    shippingAddress: jsonb("shipping_address").$type<Record<string, string>>().notNull(),
+    trackingNumber: text("tracking_number"),
+    /** Stripe Checkout Session id; all orders from one checkout share it. */
+    checkoutRef: text("checkout_ref"),
+    /** Payment provider reference (e.g. Stripe PaymentIntent id). */
+    paymentRef: text("payment_ref"),
+    /** Transfer of the seller's share to their payout account. */
+    transferRef: text("transfer_ref"),
+    paidAt: timestamp("paid_at", { withTimezone: true }),
+    shippedAt: timestamp("shipped_at", { withTimezone: true }),
+    deliveredAt: timestamp("delivered_at", { withTimezone: true }),
+    cancelledAt: timestamp("cancelled_at", { withTimezone: true }),
+    createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
+  },
+  (t) => [
+    index("orders_buyer").on(t.buyerId, t.createdAt),
+    index("orders_seller").on(t.sellerId, t.createdAt),
+    index("orders_checkout").on(t.checkoutRef),
+  ],
+);
+
+export const orderItems = pgTable(
+  "order_items",
+  {
+    id: serial("id").primaryKey(),
+    orderId: integer("order_id")
+      .notNull()
+      .references(() => orders.id, { onDelete: "cascade" }),
+    listingId: integer("listing_id").references(() => listings.id, { onDelete: "set null" }),
+    variantId: integer("variant_id")
+      .notNull()
+      .references(() => variants.id),
+    quantity: integer("quantity").notNull(),
+    unitPrice: numeric("unit_price", { precision: 10, scale: 2 }).notNull(),
+    /** Condition/grade/serial as listed, kept even if the listing is later edited. */
+    snapshot: jsonb("snapshot").$type<Record<string, string | number | null>>().notNull(),
+  },
+  (t) => [index("order_items_order").on(t.orderId), index("order_items_variant").on(t.variantId)],
+);
+
+/** Buyer's evaluation of a completed order (one per order). Scores are 1 (bad) to 5 (great). */
+export const ratings = pgTable("ratings", {
+  orderId: integer("order_id")
+    .primaryKey()
+    .references(() => orders.id, { onDelete: "cascade" }),
+  raterId: integer("rater_id")
+    .notNull()
+    .references(() => users.id),
+  sellerId: integer("seller_id")
+    .notNull()
+    .references(() => users.id),
+  overall: smallint("overall").notNull(),
+  itemDescription: smallint("item_description").notNull(),
+  packaging: smallint("packaging").notNull(),
+  comment: text("comment"),
+  createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
+});
+
+/**
+ * Daily price guide per variant, rolled up from order_items by a nightly job.
+ * bucket: "raw" or a grader+grade such as "PSA 10", so graded sales don't skew raw prices.
+ */
+export const pricePoints = pgTable(
+  "price_points",
+  {
+    variantId: integer("variant_id")
+      .notNull()
+      .references(() => variants.id, { onDelete: "cascade" }),
+    bucket: text("bucket").notNull().default("raw"),
+    day: date("day").notNull(),
+    sales: integer("sales").notNull(),
+    avgPrice: numeric("avg_price", { precision: 10, scale: 2 }).notNull(),
+    lowPrice: numeric("low_price", { precision: 10, scale: 2 }).notNull(),
+    /** Cheapest active offer at the end of the day. */
+    fromPrice: numeric("from_price", { precision: 10, scale: 2 }),
+  },
+  (t) => [primaryKey({ columns: [t.variantId, t.bucket, t.day] })],
 );

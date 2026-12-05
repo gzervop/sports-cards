@@ -1,0 +1,29 @@
+name: Set up production database
+
+# Run once by hand (Actions > Set up production database > Run workflow) after creating the
+# Supabase project. Needs the repository secret PRODUCTION_DATABASE_URL (Supabase "Session pooler"
+# connection string). Applies migrations and loads every set in data/sets/.
+
+on:
+  workflow_dispatch:
+    inputs:
+      seed:
+        description: "Also load the card catalog (only on an empty database: it replaces whole sets)"
+        type: boolean
+        default: true
+
+jobs:
+  migrate:
+    runs-on: ubuntu-latest
+    env:
+      DATABASE_URL: ${{ secrets.PRODUCTION_DATABASE_URL }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run db:migrate
+      - if: ${{ inputs.seed }}
+        run: npm run db:seed

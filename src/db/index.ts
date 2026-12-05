@@ -12,7 +12,9 @@ function getDb(): DB {
   if (globalForDb.db) return globalForDb.db;
   const url = process.env.DATABASE_URL;
   if (!url) throw new Error("DATABASE_URL is not set. Copy .env.example to .env.local.");
-  globalForDb.db = drizzle(postgres(url, { max: 10 }), { schema });
+  // Supabase's transaction pooler (port 6543) doesn't support prepared statements.
+  const pooled = /:6543\b|pooler\.supabase\.com/.test(url);
+  globalForDb.db = drizzle(postgres(url, { max: pooled ? 1 : 10, prepare: !pooled }), { schema });
   return globalForDb.db;
 }
 
