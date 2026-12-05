@@ -14,6 +14,14 @@ export const metadata: Metadata = {
   description: "Checklists for sports card sets: every subset, insert, autograph and parallel with print runs.",
 };
 
+/** Main navigation. */
+const NAV = [
+  { href: "/", label: "Marketplace" },
+  { href: "/sets", label: "Sets" },
+  { href: "/rarities", label: "Rarity guide" },
+  { href: "/market/sell", label: "Sell" },
+];
+
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}>
@@ -24,18 +32,11 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
               Card Catalog
             </Link>
             <nav className="flex items-center gap-1 text-sm">
-              <Link href="/" className="rounded-md px-2 py-1 hover:bg-black/5 dark:hover:bg-white/10">
-                Sets
-              </Link>
-              <Link href="/rarities" className="rounded-md px-2 py-1 hover:bg-black/5 dark:hover:bg-white/10">
-                Rarity guide
-              </Link>
-              <Link href="/market" className="rounded-md px-2 py-1 hover:bg-black/5 dark:hover:bg-white/10">
-                Marketplace
-              </Link>
-              <Link href="/market/sell" className="rounded-md px-2 py-1 hover:bg-black/5 dark:hover:bg-white/10">
-                Sell
-              </Link>
+              {NAV.map((n) => (
+                <Link key={n.href} href={n.href} className="rounded-md px-2 py-1 hover:bg-black/5 dark:hover:bg-white/10">
+                  {n.label}
+                </Link>
+              ))}
             </nav>
             <SearchBox />
             <Link href="/market/orders" className="rounded-md px-2 py-1 text-sm hover:bg-black/5 dark:hover:bg-white/10">

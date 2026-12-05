@@ -64,7 +64,7 @@ export function OrdersView() {
         <p className="text-sm text-black/60 dark:text-white/60">
           {tab === "purchases" ? (
             <>
-              No purchases yet. <Link href="/market" className="link">Find cards</Link>.
+              No purchases yet. <Link href="/" className="link">Find cards</Link>.
             </>
           ) : (
             <>

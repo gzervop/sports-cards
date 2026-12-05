@@ -35,7 +35,7 @@ export default async function CardPage({ params }: PageProps<"/cards/[id]">) {
     <>
       <Breadcrumbs
         items={[
-          { href: "/", label: "Sets" },
+          { href: "/sets", label: "Sets" },
           { href: `/sets/${card.setSlug}`, label: card.setName },
           { href: `/sets/${card.setSlug}/${card.subsetSlug}`, label: card.subsetName },
           { label: card.cardNumber ? `#${card.cardNumber}` : card.playerLabel },

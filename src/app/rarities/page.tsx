@@ -49,7 +49,7 @@ export default async function GuidePage() {
 
   return (
     <>
-      <Breadcrumbs items={[{ href: "/", label: "Home" }, { label: "Rarity guide" }]} />
+      <Breadcrumbs items={[{ href: "/", label: "Marketplace" }, { label: "Rarity guide" }]} />
       <h1 className="text-2xl font-semibold tracking-tight">Rarity guide</h1>
       <p className="mt-2 max-w-3xl text-black/70 dark:text-white/70">
         Every card in a checklist comes in several versions. They share the player, the photo and the card number, but

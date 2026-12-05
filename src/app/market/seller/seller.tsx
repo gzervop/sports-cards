@@ -57,7 +57,7 @@ function SellerHeader({ seller }: { seller: Seller }) {
   const since = seller.since && new Date(`${seller.since}-01`).toLocaleDateString("en-GB", { month: "long", year: "numeric" });
   return (
     <>
-      <Breadcrumbs items={[{ href: "/market", label: "Marketplace" }, { label: "Sellers" }, { label: seller.name }]} />
+      <Breadcrumbs items={[{ href: "/", label: "Marketplace" }, { label: "Sellers" }, { label: seller.name }]} />
       <header className="flex flex-wrap items-start gap-5">
         <div className="flex h-16 w-16 items-center justify-center rounded-full bg-blue-600 text-2xl font-semibold text-white" aria-hidden>
           {seller.name.slice(0, 1).toUpperCase()}

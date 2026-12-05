@@ -49,7 +49,7 @@ export default async function SubsetPage({ params }: PageProps<"/sets/[set]/[sub
   return (
     <>
       <Breadcrumbs
-        items={[{ href: "/", label: "Sets" }, { href: `/sets/${sub.setSlug}`, label: sub.setName }, { label: sub.name }]}
+        items={[{ href: "/sets", label: "Sets" }, { href: `/sets/${sub.setSlug}`, label: sub.setName }, { label: sub.name }]}
       />
       <h1 className="text-2xl font-semibold tracking-tight">{sub.name}</h1>
       <p className="mt-1 text-sm text-black/60 dark:text-white/60">

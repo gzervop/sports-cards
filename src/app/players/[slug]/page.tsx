@@ -22,7 +22,7 @@ export default async function PlayerPage({ params }: PageProps<"/players/[slug]"
 
   return (
     <>
-      <Breadcrumbs items={[{ href: "/", label: "Sets" }, { label: player.name }]} />
+      <Breadcrumbs items={[{ href: "/sets", label: "Sets" }, { label: player.name }]} />
       <h1 className="text-2xl font-semibold tracking-tight">{player.name}</h1>
       <p className="mt-1 text-sm text-black/60 dark:text-white/60">
         {player.cards.length} cards in {bySet.size} sets
