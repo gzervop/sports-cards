@@ -4,8 +4,26 @@ A catalog of sports card sets down to every variant collectors care about (base,
 autographs, relics, image variations and parallels with print runs), and later a peer-to-peer
 marketplace where listings point at an exact catalog variant.
 
-**Phase 1 (now):** browsable catalog. **Phase 2:** P2P marketplace (listings, checkout via Stripe
-Connect, ratings, disputes). See the project plan for the full roadmap.
+**Phase 1 (done):** browsable catalog. **Phase 2 (in progress):** P2P marketplace in the style of the big
+European card marketplaces: per-card offer lists, price guide, multi-seller cart, orders, ratings.
+
+## Marketplace (demo mode)
+
+Until there is a backend, `/market` runs as a **demo** on the static site:
+
+- **Sellers and offers are invented** from the real checklist by `src/lib/market/demo.ts` (seeded, so
+  every build produces the same offers). Nothing is real market data; every page says so.
+- **Your listings, cart and orders live in `localStorage`** (`src/lib/market/store.ts`). That module is
+  the seam to replace with API calls once accounts and a database host exist.
+- Pages: `/market` (deals, new listings, risers), `/market/card?set=&id=&v=` (a card's versions, price
+  guide, 90-day price chart, offers with condition/grade/country filters), `/market/cart` (one shipment
+  per seller, shipping by route), `/market/orders` (paid, shipped, arrived, rating), `/market/sell`
+  (list a card with condition or grade, serial, price, photos), `/market/seller?u=`.
+- Data for those pages is written at build time to `/market-data/<set>.json` and
+  `/market-data/seller-<handle>.json`.
+
+The real tables are already in the schema (`listings`, `cart_items`, `orders`, `order_items`,
+`ratings`, `price_points`, plus seller fields on `users`), migration `drizzle/0001_marketplace.sql`.
 
 ## Stack
 
@@ -37,8 +55,8 @@ live.
 
 - `npm run build:static` (`STATIC_EXPORT=1`) writes a plain static site to `out/`. That's what
   `.github/workflows/pages.yml` deploys to GitHub Pages, with `NEXT_PUBLIC_BASE_PATH=/sports-cards`.
-  To keep the site small it skips the one-page-per-card routes; card links jump to the card's row in
-  its subset page instead. Search runs in the browser over `search-index.json`.
+  To keep the site small it skips the one-page-per-card routes; card links go to the marketplace card
+  page (`/market/card?...`), one client-rendered page that loads the set's JSON. Search runs in the browser over `search-index.json`.
 - `npm run build && npm start` is the server build with card pages, for when the app moves to a
   host with a server (needed anyway for accounts and the marketplace).
 

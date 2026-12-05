@@ -3,6 +3,9 @@ import { notFound } from "next/navigation";
 import { ParallelsTable } from "@/components/parallels-table";
 import { Badge, Breadcrumbs, Table, Td } from "@/components/ui";
 import { cardHref } from "@/lib/env";
+import { formatPrice } from "@/lib/market/config";
+import { demoOffers } from "@/lib/market/demo";
+import type { Variant } from "@/lib/market/types";
 import { allSubsetParams, getSubset, printRunLabel, SUBSET_TYPE_LABELS } from "@/lib/catalog";
 
 export async function generateStaticParams() {
@@ -19,6 +22,25 @@ export default async function SubsetPage({ params }: PageProps<"/sets/[set]/[sub
   const { set, subset: slug } = await params;
   const sub = await getSubset(set, slug);
   if (!sub) notFound();
+  const marketSubset = {
+    id: sub.id,
+    slug: sub.slug,
+    name: sub.name,
+    type: sub.type,
+    numberedTo: sub.numberedTo,
+    parallels: sub.parallels.map((p) => ({ id: p.id, name: p.name, printRun: p.printRun })),
+  };
+  // Cheapest demo offer for the base version, like a price column in a shop's checklist.
+  const fromPrice = (c: (typeof sub.cards)[number]) => {
+    const v: Variant = {
+      set: { slug: sub.setSlug, name: sub.setName, sport: "" },
+      subset: marketSubset,
+      card: { id: c.id, n: c.cardNumber, p: c.playerLabel, t: c.teamLabel, rc: c.rookie, s: sub.id },
+      parallel: null,
+    };
+    const offers = demoOffers(v);
+    return offers.length ? { n: offers.length, from: Math.min(...offers.map((o) => o.price)) } : null;
+  };
 
   return (
     <>
@@ -50,7 +72,7 @@ export default async function SubsetPage({ params }: PageProps<"/sets/[set]/[sub
 
       <section className="mt-8">
         <h2 className="mb-2 text-lg font-semibold">Checklist</h2>
-        <Table head={["#", "Player", "Team", ""]}>
+        <Table head={["#", "Player", "Team", "", "Offers"]}>
           {sub.cards.map((c) => (
             <tr key={c.id} id={`card-${c.id}`} className="target:bg-amber-100 dark:target:bg-amber-900/40">
               <Td className="font-mono text-xs whitespace-nowrap">
@@ -73,10 +95,28 @@ export default async function SubsetPage({ params }: PageProps<"/sets/[set]/[sub
                 {c.rookie && <Badge tone="green">RC</Badge>}{" "}
                 {c.notes && <span className="text-xs text-black/60 dark:text-white/60">{c.notes}</span>}
               </Td>
+              <Td className="text-right whitespace-nowrap">
+                <MarketCell href={cardHref({ id: c.id, setSlug: sub.setSlug, subsetSlug: sub.slug })} offer={fromPrice(c)} />
+              </Td>
             </tr>
           ))}
         </Table>
       </section>
     </>
+  );
+}
+
+function MarketCell({ href, offer }: { href: string; offer: { n: number; from: number } | null }) {
+  return (
+    <Link href={href} className="text-xs hover:underline">
+      {offer ? (
+        <>
+          <span className="text-black/50 dark:text-white/50">{offer.n} from </span>
+          <span className="font-medium tabular-nums">{formatPrice(offer.from)}</span>
+        </>
+      ) : (
+        <span className="text-black/40 dark:text-white/40">no offers</span>
+      )}
+    </Link>
   );
 }

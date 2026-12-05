@@ -51,6 +51,11 @@ export default async function CardPage({ params }: PageProps<"/cards/[id]">) {
         {card.teamLabel && ` · ${card.teamLabel}`}
       </p>
       {card.notes && <p className="mt-1 text-sm">{card.notes}</p>}
+      <p className="mt-4">
+        <Link href={`/market/card?set=${card.setSlug}&id=${card.id}`} className="rounded-md bg-blue-600 px-3 py-1.5 text-sm font-medium text-white hover:bg-blue-700">
+          See offers
+        </Link>
+      </p>
 
       <section className="mt-8">
         <h2 className="mb-2 text-lg font-semibold">Variants ({card.parallels.length + 1})</h2>

@@ -6,7 +6,7 @@ export function SearchBox() {
   const router = useRouter();
   return (
     <form
-      className="ml-auto w-full max-w-sm"
+      className="ml-auto w-full max-w-xs"
       onSubmit={(e) => {
         e.preventDefault();
         const q = String(new FormData(e.currentTarget).get("q") ?? "").trim();
