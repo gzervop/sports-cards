@@ -11,3 +11,9 @@ export function formatPrice(n: number | null | undefined) {
   return n == null ? "–" : fmt.format(n);
 }
 export const round2 = (n: number) => Math.round(n * 100) / 100;
+/**
+ * Days after shipping when the seller is paid even if the buyer never confirms delivery.
+ * A daily cron (/api/cron/release-payouts) does this in live mode.
+ */
+export const AUTO_RELEASE_DAYS = 21;
+export const autoReleaseDate = (shippedAt: string) => new Date(Date.parse(shippedAt) + AUTO_RELEASE_DAYS * 86_400_000);

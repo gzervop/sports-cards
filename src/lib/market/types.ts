@@ -79,3 +79,18 @@ export type PriceGuide = {
   avg1: number | null;
 };
 export type PricePoint = { daysAgo: number; avg: number; sales: number };
+
+/**
+ * A want-list entry: one variant plus what would make an offer good enough.
+ * minCondition is the worst acceptable raw condition code, "graded" for slabs only, or null for any.
+ */
+export type Want = {
+  setSlug: string;
+  cardId: number;
+  parallelId: number | null;
+  title: string;
+  href: string;
+  maxPrice: number | null;
+  minCondition: string | null;
+  addedAt: string;
+};

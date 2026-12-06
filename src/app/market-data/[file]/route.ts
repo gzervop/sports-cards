@@ -10,6 +10,7 @@ export async function generateStaticParams() {
   const sets = await marketSetSlugs();
   return [
     { file: "sets.json" },
+    { file: "browse.json" },
     ...sets.map((x) => ({ file: `${x.slug}.json` })),
     ...DEMO_SELLERS.map((x) => ({ file: `seller-${x.handle}.json` })),
   ];
@@ -18,6 +19,7 @@ export async function generateStaticParams() {
 export async function GET(_req: Request, { params }: RouteContext<"/market-data/[file]">) {
   const { file } = await params;
   if (file === "sets.json") return Response.json(await marketSetSlugs());
+  if (file === "browse.json") return Response.json((await marketScan()).browse);
   if (file.startsWith("seller-")) {
     const stock = (await marketScan()).bySeller.get(file.slice(7).replace(/\.json$/, ""));
     if (!stock) return new Response("Not found", { status: 404 });

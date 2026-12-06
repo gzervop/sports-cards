@@ -6,9 +6,10 @@
  * same actions become API calls against the listings/cart_items/orders tables.
  */
 import { useSyncExternalStore } from "react";
-import { round2, SELLER_FEE_RATE } from "./config";
+import { autoReleaseDate, round2, SELLER_FEE_RATE } from "./config";
 import { LIVE } from "./mode";
-import type { Offer, Seller } from "./types";
+import type { Offer, Seller, Want } from "./types";
+import { wantKey } from "./wants";
 
 export type Address = { name: string; line1: string; line2: string; city: string; postcode: string; country: string };
 export type CartLine = { offer: Offer; qty: number; title: string; href: string };
@@ -44,6 +45,8 @@ type State = {
   listings: Offer[];
   cart: CartLine[];
   orders: Order[];
+  /** Cards you're looking for, with a price cap and condition floor. */
+  wants: Want[];
   /** Units bought from demo offers, so their stock goes down. */
   sold: Record<string, number>;
 };
@@ -55,6 +58,7 @@ const EMPTY: State = {
   listings: [],
   cart: [],
   orders: [],
+  wants: [],
   sold: {},
 };
 
@@ -140,6 +144,9 @@ function advance(o: Order): Order {
       tracking: o.shipping.tracked ? `RR${Math.floor(1e8 + Math.random() * 9e8)}GR` : undefined,
     };
   }
+  if (o.status === "shipped" && o.shippedAt && autoReleaseDate(o.shippedAt).getTime() < Date.now()) {
+    return { ...o, status: "delivered", deliveredAt: autoReleaseDate(o.shippedAt).toISOString() };
+  }
   return o;
 }
 function demo_refreshOrders() {
@@ -185,6 +192,20 @@ function demo_updateProfile(patch: Partial<Profile>) {
     profile: { ...s.profile, ...patch },
     listings: s.listings.map((o) => ({ ...o, seller: handle })),
   });
+}
+
+// --- Want list ---------------------------------------------------------------------
+
+function demo_saveWant(w: Want) {
+  const s = get();
+  const k = wantKey(w);
+  const exists = s.wants.some((x) => wantKey(x) === k);
+  save({ ...s, wants: exists ? s.wants.map((x) => (wantKey(x) === k ? { ...w, addedAt: x.addedAt } : x)) : [w, ...s.wants] });
+}
+function demo_removeWant(cardId: number, parallelId: number | null) {
+  const s = get();
+  const k = wantKey({ cardId, parallelId });
+  save({ ...s, wants: s.wants.filter((x) => wantKey(x) !== k) });
 }
 
 // --- Cart ----------------------------------------------------------------------------
@@ -287,6 +308,7 @@ type Me = {
   listings?: Offer[];
   cart?: CartLine[];
   orders?: Order[];
+  wants?: Want[];
 };
 
 export async function refreshLive() {
@@ -300,6 +322,7 @@ export async function refreshLive() {
       listings: me.listings ?? [],
       cart: me.cart ?? [],
       orders: me.orders ?? [],
+      wants: me.wants ?? [],
     });
   } catch (e) {
     console.warn("Could not load your account", e);
@@ -344,6 +367,21 @@ export const updateProfile = (patch: Partial<Profile>) => {
 };
 export const addToCart = (line: CartLine) =>
   LIVE ? live(() => api("/api/market/cart", { body: { listingId: line.offer.id, qty: line.qty } }))() : Promise.resolve(demo_addToCart(line));
+/** Add a card to the want list, or update its price cap and condition floor. */
+export const saveWant = (w: Want) =>
+  LIVE
+    ? live(() => api("/api/market/wants", { body: { cardId: w.cardId, parallelId: w.parallelId, maxPrice: w.maxPrice, minCondition: w.minCondition } }))()
+    : Promise.resolve(demo_saveWant(w));
+export const removeWant = (cardId: number, parallelId: number | null) =>
+  LIVE
+    ? live(() => api(`/api/market/wants?card=${cardId}${parallelId ? `&v=${parallelId}` : ""}`, { method: "DELETE" }))()
+    : Promise.resolve(demo_removeWant(cardId, parallelId));
+/** Add several offers to the cart at once (e.g. every best match from the want list). */
+export async function addManyToCart(lines: CartLine[]) {
+  if (!LIVE) return lines.forEach(demo_addToCart);
+  for (const l of lines) await api("/api/market/cart", { body: { listingId: l.offer.id, qty: l.qty } });
+  await refreshLive();
+}
 export const setCartQty = (offerId: string, qty: number) =>
   LIVE ? live(() => api("/api/market/cart", { method: "PATCH", body: { listingId: offerId, qty } }))() : Promise.resolve(demo_setCartQty(offerId, qty));
 

@@ -1,8 +1,8 @@
 import "server-only";
 import { randomUUID } from "node:crypto";
-import { and, desc, eq, inArray, or, sql } from "drizzle-orm";
+import { and, desc, eq, inArray, lt, or, sql } from "drizzle-orm";
 import { db, schema as s } from "@/db";
-import { round2, SELLER_FEE_RATE } from "@/lib/market/config";
+import { AUTO_RELEASE_DAYS, round2, SELLER_FEE_RATE } from "@/lib/market/config";
 import { COUNTRIES } from "@/lib/market/countries";
 import { SHIPPING_LABELS, shippingOptions } from "@/lib/market/shipping";
 import type { Address, CartLine, Order } from "@/lib/market/store";
@@ -185,10 +185,18 @@ export async function shipOrder(user: AppUser, id: number, tracking: string | nu
   await db.update(s.orders).set({ status: "shipped", shippedAt: new Date(), trackingNumber: tracking?.trim().slice(0, 60) || null }).where(eq(s.orders.id, id));
 }
 
-/** Buyer confirms arrival: the seller's share (items − fee + shipping) is transferred. */
+/** Buyer confirms arrival: the seller's share is released. */
 export async function confirmDelivery(user: AppUser, id: number) {
   const o = await ownOrder(user, id, "buyer");
   if (o.status !== "shipped") throw new HttpError(409, "This order hasn't shipped yet");
+  await releaseToSeller(o);
+}
+
+/**
+ * Transfer the seller's share (items − fee + shipping) and mark the order delivered. The transfer
+ * uses an idempotency key per order, so a retry after a crash can't pay twice.
+ */
+async function releaseToSeller(o: typeof s.orders.$inferSelect) {
   const [seller] = await db.select().from(s.users).where(eq(s.users.id, o.sellerId));
   const amount = cents(Number(o.itemsTotal) - Number(o.sellerFee) + Number(o.shippingCost));
   let transferRef = o.transferRef;
@@ -206,7 +214,32 @@ export async function confirmDelivery(user: AppUser, id: number) {
     );
     transferRef = t.id;
   }
-  await db.update(s.orders).set({ status: "delivered", deliveredAt: new Date(), transferRef }).where(eq(s.orders.id, id));
+  await db
+    .update(s.orders)
+    .set({ status: "delivered", deliveredAt: new Date(), transferRef })
+    .where(and(eq(s.orders.id, o.id), eq(s.orders.status, "shipped")));
+}
+
+/**
+ * Daily cron: pay sellers for orders shipped more than AUTO_RELEASE_DAYS ago that the buyer
+ * never confirmed. Disputed orders are not "shipped", so they're left alone.
+ */
+export async function autoReleaseShipped(now = new Date()) {
+  const cutoff = new Date(now.getTime() - AUTO_RELEASE_DAYS * 86_400_000);
+  const due = await db
+    .select()
+    .from(s.orders)
+    .where(and(eq(s.orders.status, "shipped"), lt(s.orders.shippedAt, cutoff)))
+    .limit(200);
+  const failed: { id: number; error: string }[] = [];
+  for (const o of due) {
+    try {
+      await releaseToSeller(o);
+    } catch (e) {
+      failed.push({ id: o.id, error: (e as Error).message });
+    }
+  }
+  return { released: due.length - failed.length, failed };
 }
 
 /** Buyer cancels before shipping: full refund of this seller's part, stock goes back. */

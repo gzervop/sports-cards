@@ -330,6 +330,10 @@ export const wantListItems = pgTable(
     variantId: integer("variant_id")
       .notNull()
       .references(() => variants.id),
+    /** Only offers at or below this price count as a match. Null = any price. */
+    maxPrice: numeric("max_price", { precision: 10, scale: 2 }),
+    /** Worst acceptable raw condition (card_condition code), or "graded" for slabs only. Null = any. */
+    minCondition: text("min_condition"),
     createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
   },
   (t) => [primaryKey({ columns: [t.userId, t.variantId] })],

@@ -79,8 +79,10 @@ When it all works, switch Stripe to live keys and add a live webhook.
 
 One Checkout payment covers every seller in the cart (Stripe "separate charges and transfers").
 Stock is held for 30 minutes while the buyer pays. Each seller's share is transferred when the
-buyer confirms delivery. The marketplace keeps the fee (`SELLER_FEE_RATE` in
+buyer confirms delivery, or automatically 21 days after shipping if they never do
+(`AUTO_RELEASE_DAYS`, run daily by the `/api/cron/release-payouts` cron, which uses the same
+`CRON_SECRET` as the price-guide cron). The marketplace keeps the fee (`SELLER_FEE_RATE` in
 `src/lib/market/config.ts`, 5%) and pays Stripe's processing fees out of it.
 
-Not built yet: automatic release if the buyer never confirms, disputes, messaging between buyer
+Not built yet: disputes, messaging between buyer
 and seller, email notifications, VAT handling for professional sellers.

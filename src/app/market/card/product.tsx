@@ -6,6 +6,7 @@ import { useEffect, useMemo, useState } from "react";
 import { CardArt, DemoNote, Price } from "@/components/market/bits";
 import { OffersTable } from "@/components/market/offers-table";
 import { PriceChart } from "@/components/market/price-chart";
+import { WantButton } from "@/components/market/want-button";
 import { Badge, Breadcrumbs, Loading } from "@/components/ui";
 import { marketCardHref, type MarketSetIndex } from "@/lib/market/catalog";
 import { priceGuide } from "@/lib/market/demo";
@@ -112,6 +113,7 @@ function Product({ index, variant }: { index: MarketSetIndex; variant: Variant }
             >
               Sell this card
             </Link>
+            <WantButton want={{ setSlug: set.slug, cardId: card.id, parallelId: parallel?.id ?? null, title: `${title} (${set.name})`, href }} />
           </div>
         </div>
 

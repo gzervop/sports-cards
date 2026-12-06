@@ -5,6 +5,7 @@ import { db, schema as sc } from "@/db";
 import { allMarketSets } from "@/lib/market-data";
 import { marketCardHref } from "@/lib/market/catalog";
 import { DEMO_SELLERS, demoHistory, demoOffers, demoValue } from "@/lib/market/demo";
+import { SUBSET_TYPES, type BrowseRow } from "@/lib/market/browse";
 import { variantName, variantPrintRun, type Offer, type Variant } from "@/lib/market/types";
 
 /** An offer with enough context to show it outside its card page. */
@@ -62,8 +63,9 @@ export const marketScan = cache(async () => {
   const movers: { v: Variant; change: number; trend: number; from: number }[] = [];
   const sellers: { t: CardTile; sold: number }[] = [];
   const featured: { t: CardTile; value: number; player: string }[] = [];
+  const browse: BrowseRow[] = [];
 
-  for (const idx of sets) {
+  for (const [setIndex, idx] of sets.entries()) {
     const stats = { offers: 0, variantsWithOffers: 0 };
     for (const v of idx.allVariants()) {
       const offers = demoOffers(v);
@@ -72,6 +74,20 @@ export const marketScan = cache(async () => {
       stats.variantsWithOffers++;
       const value = demoValue(v);
       const from = Math.min(...offers.map((o) => o.price));
+      browse.push([
+        setIndex,
+        v.card.id,
+        v.parallel?.id ?? 0,
+        v.card.p,
+        v.card.n,
+        variantName(v),
+        variantPrintRun(v),
+        v.card.rc ? 1 : 0,
+        SUBSET_TYPES.indexOf(v.subset.type as (typeof SUBSET_TYPES)[number]),
+        from,
+        offers.length,
+        offers.some((o) => o.grader) ? 1 : 0,
+      ]);
       const sold = demoHistory(v)
         .filter((p) => p.daysAgo < 30)
         .reduce((a, p) => a + p.sales, 0);
@@ -106,6 +122,7 @@ export const marketScan = cache(async () => {
   return {
     sets: sets.map((i) => ({ ...i.info, cards: i.set.cards.length, ...perSet.get(i.set.slug)! })),
     bySeller,
+    browse: { sets: sets.map((i) => i.info), rows: browse },
     deals: uniqueDeals.slice(0, 8).map((d) => d.r),
     recent: recent.sort((a, b) => b.offer.price - a.offer.price).slice(0, 8),
     bestSellers: sellers.slice(0, TOP_N).map((x) => x.t),
