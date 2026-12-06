@@ -9,6 +9,11 @@ import { useSyncExternalStore } from "react";
 import { autoReleaseDate, round2, SELLER_FEE_RATE } from "./config";
 import { LIVE } from "./mode";
 import type { Offer, Seller, Want } from "./types";
+import { marketCardHref } from "./catalog";
+import { DEMO_SELLERS } from "./demo";
+import { loadSet } from "./load";
+import { shippingOptions } from "./shipping";
+import { variantName } from "./types";
 import { wantKey } from "./wants";
 
 export type Address = { name: string; line1: string; line2: string; city: string; postcode: string; country: string };
@@ -47,6 +52,8 @@ type State = {
   orders: Order[];
   /** Cards you're looking for, with a price cap and condition floor. */
   wants: Want[];
+  /** Demo only: your listings a demo buyer has already bought from. */
+  demoBought?: Record<string, true>;
   /** Units bought from demo offers, so their stock goes down. */
   sold: Record<string, number>;
 };
@@ -144,6 +151,12 @@ function advance(o: Order): Order {
       tracking: o.shipping.tracked ? `RR${Math.floor(1e8 + Math.random() * 9e8)}GR` : undefined,
     };
   }
+  // Demo buyers confirm arrival two minutes after you ship, and leave a rating.
+  if (o.status === "shipped" && o.shippedAt && o.seller === get().profile.handle && DEMO_SELLERS.some((d) => d.handle === o.buyer) && Date.now() - Date.parse(o.shippedAt) > 120_000) {
+    const at = new Date(Date.parse(o.shippedAt) + 120_000).toISOString();
+    const stars = 4 + (hash(o.id) % 2);
+    return { ...o, status: "delivered", deliveredAt: at, rating: { overall: stars, description: stars, packaging: 5, comment: stars === 5 ? "Fast and well packed, thanks!" : "All good.", at } };
+  }
   if (o.status === "shipped" && o.shippedAt && autoReleaseDate(o.shippedAt).getTime() < Date.now()) {
     return { ...o, status: "delivered", deliveredAt: autoReleaseDate(o.shippedAt).toISOString() };
   }
@@ -153,6 +166,63 @@ function demo_refreshOrders() {
   const s = get();
   const orders = s.orders.map(advance);
   if (orders.some((o, i) => o !== s.orders[i])) save({ ...s, orders });
+  void demo_simulateBuyers();
+}
+
+const hash = (str: string) => [...str].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);
+
+/**
+ * Demo buyers: about two thirds of your listings get one copy bought a couple of minutes after
+ * you list them, so selling, shipping and the dashboard can be tried out.
+ */
+let simulating = false;
+async function demo_simulateBuyers() {
+  if (LIVE || simulating) return;
+  const due = get().listings.filter(
+    (o) => o.quantity > 0 && !get().demoBought?.[o.id] && Date.now() - Date.parse(o.listedAt) > 120_000 && hash(o.id) % 3 !== 0,
+  );
+  if (!due.length) return;
+  simulating = true;
+  try {
+    const made: Order[] = [];
+    for (const o of due) {
+      const v = (await loadSet(o.setSlug).catch(() => null))?.variant(o.cardId, o.parallelId);
+      if (!v) continue;
+      const s = get();
+      const buyer = DEMO_SELLERS[hash(o.id) % DEMO_SELLERS.length];
+      const ship = shippingOptions(s.profile.country || "GR", buyer.country, { value: o.price, items: 1, graded: o.grader ? 1 : 0 })[0];
+      const createdAt = new Date(Date.parse(o.listedAt) + 120_000).toISOString();
+      made.push({
+        id: uid("o"),
+        seller: s.profile.handle,
+        buyer: buyer.handle,
+        items: [{ offer: o, qty: 1, title: `${v.card.p}${v.card.n ? ` #${v.card.n}` : ""} · ${variantName(v)} (${v.set.name})`, href: marketCardHref(o.setSlug, o.cardId, o.parallelId) }],
+        itemsTotal: o.price,
+        shipping: { code: ship.code, label: ship.label, price: ship.price, tracked: ship.tracked },
+        total: round2(o.price + ship.price),
+        sellerFee: round2(o.price * SELLER_FEE_RATE),
+        address: { name: buyer.name, line1: "1 Demo Street", line2: "", city: "Demo City", postcode: "00000", country: buyer.country },
+        status: "paid",
+        createdAt,
+      });
+    }
+    if (!made.length) return;
+    const s = get();
+    const ids = new Set(made.map((m) => m.items[0].offer.id));
+    save({
+      ...s,
+      orders: [...made, ...s.orders],
+      demoBought: { ...s.demoBought, ...Object.fromEntries([...ids].map((id) => [id, true as const])) },
+      listings: s.listings.map((o) => (ids.has(o.id) ? { ...o, quantity: o.quantity - 1 } : o)),
+    });
+  } finally {
+    simulating = false;
+  }
+}
+
+function demo_shipOrder(id: string, tracking: string) {
+  const s = get();
+  save({ ...s, orders: s.orders.map((o) => (o.id === id && o.status === "paid" ? { ...o, status: "shipped", shippedAt: new Date().toISOString(), tracking: tracking.trim() || undefined } : o)) });
 }
 
 // --- Offers --------------------------------------------------------------------------
@@ -356,6 +426,19 @@ export async function addListing(o: NewListing): Promise<Offer> {
   await refreshLive();
   return { ...o, id, seller: state.profile.handle, listedAt: new Date().toISOString(), demo: false };
 }
+/** List many raw cards at once (bulk listing from a checklist). */
+export async function addListings(items: NewListing[]): Promise<number> {
+  if (!LIVE) {
+    const s = get();
+    const now = new Date().toISOString();
+    const made: Offer[] = items.map((o) => ({ ...o, id: uid("u"), seller: s.profile.handle, listedAt: now, demo: false }));
+    save({ ...s, listings: [...made, ...s.listings] });
+    return made.length;
+  }
+  const { ids } = await api<{ ids: string[] }>("/api/market/listings/bulk", { body: { items } });
+  await refreshLive();
+  return ids.length;
+}
 export const updateListing = (id: string, patch: Partial<Pick<Offer, "price" | "quantity" | "comment">>) =>
   LIVE ? live(() => api(`/api/market/listings/${id}`, { method: "PATCH", body: patch }))() : Promise.resolve(demo_updateListing(id, patch));
 export const removeListing = (id: string) =>
@@ -404,6 +487,6 @@ const orderAction = (id: string, body: Record<string, unknown>) => live(() => ap
 export const confirmDelivery = (id: string) => (LIVE ? orderAction(id, { action: "deliver" }) : Promise.resolve(demo_confirmDelivery(id)));
 export const rateOrder = (id: string, rating: Omit<Rating, "at">) => (LIVE ? orderAction(id, { action: "rate", rating }) : Promise.resolve(demo_rateOrder(id, rating)));
 export const cancelOrder = (id: string) => (LIVE ? orderAction(id, { action: "cancel" }) : Promise.resolve(demo_cancelOrder(id)));
-/** Live only: the seller marks an order shipped. */
-export const shipOrder = (id: string, tracking: string) => orderAction(id, { action: "ship", tracking });
+/** The seller marks an order shipped. */
+export const shipOrder = (id: string, tracking: string) => (LIVE ? orderAction(id, { action: "ship", tracking }) : Promise.resolve(demo_shipOrder(id, tracking)));
 export const refreshOrders = () => (LIVE ? refreshLive() : Promise.resolve(demo_refreshOrders()));

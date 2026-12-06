@@ -174,6 +174,35 @@ export async function createListing(user: AppUser, i: ListingInput) {
   return row.id;
 }
 
+/** Bulk listing from a checklist: raw cards only, no photos, all validated before any is saved. */
+export async function createListings(user: AppUser, items: ListingInput[]) {
+  if (!user.payoutsEnabled) throw new HttpError(403, "Set up payouts before listing cards");
+  if (!Array.isArray(items) || !items.length) throw new HttpError(400, "Nothing to list");
+  if (items.length > 200) throw new HttpError(400, "List up to 200 cards at a time");
+  const clean = items.map((i) => ({ ...i, grader: null, grade: null, serial: null, photos: [] as string[], comment: i.comment ?? null }));
+  clean.forEach((i, n) => {
+    try {
+      validateListing(i);
+    } catch (e) {
+      throw new HttpError(400, `Row ${n + 1}: ${(e as Error).message}`);
+    }
+  });
+  const values = [];
+  for (const i of clean) {
+    values.push({
+      sellerId: user.id,
+      variantId: await ensureVariant(i.cardId, i.parallelId),
+      condition: i.condition as (typeof s.cardCondition.enumValues)[number],
+      price: round2(i.price).toFixed(2),
+      quantity: i.quantity,
+      comment: i.comment?.slice(0, 140) || null,
+      photos: [],
+    });
+  }
+  const rows = await db.insert(s.listings).values(values).returning({ id: s.listings.id });
+  return rows.map((r) => String(r.id));
+}
+
 /**
  * Give the catalog a picture from a seller's listing: the listing's front photo (and back, if
  * there is a second one) becomes the card's image for that version when it has none yet. Sellers

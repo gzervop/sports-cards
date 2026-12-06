@@ -29,6 +29,14 @@ export function SellView() {
       <p className="mb-4 text-sm text-black/60 dark:text-white/60">
         List a specific card and version. Buyers see your offer on the card&apos;s page, sorted by price.
       </p>
+      <p className="mb-4 flex flex-wrap gap-2 text-sm">
+        <Link href="/market/sell/bulk" className="rounded-md border border-black/15 px-3 py-1 font-medium hover:bg-black/5 dark:border-white/20 dark:hover:bg-white/10">
+          Bulk list from a checklist
+        </Link>
+        <Link href="/market/dashboard" className="rounded-md border border-black/15 px-3 py-1 font-medium hover:bg-black/5 dark:border-white/20 dark:hover:bg-white/10">
+          Seller dashboard
+        </Link>
+      </p>
     </>
   );
   if (LIVE && !account?.signedIn)
@@ -468,7 +476,7 @@ function ProfileForm() {
   );
 }
 
-function MyStock() {
+export function MyStock() {
   const { listings } = useMarket();
   return (
     <section className="mt-12">
@@ -489,7 +497,7 @@ function MyStock() {
             </thead>
             <tbody className="divide-y divide-black/5 dark:divide-white/10">
               {listings.map((o) => (
-                <StockRow key={o.id} offer={o} />
+                <StockRow key={`${o.id}:${o.quantity}:${o.price}`} offer={o} />
               ))}
             </tbody>
           </table>
