@@ -19,8 +19,9 @@ const STEPS = [
 export function OrdersView() {
   const hydrated = useHydrated();
   const { orders, profile, account } = useMarket();
-  const placed = useSearchParams().get("placed");
-  const [tab, setTab] = useState<"purchases" | "sales">("purchases");
+  const params = useSearchParams();
+  const placed = params.get("placed");
+  const [tab, setTab] = useState<"purchases" | "sales">(params.get("tab") === "sales" ? "sales" : "purchases");
 
   useEffect(() => {
     refreshOrders();
